@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>داشبورد ناظر فورواردر اضطراری تلگرام</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --panel: #11192c;
+    --panel-2: #17233c;
+    --border: #243352;
+    --text: #e6edf8;
+    --muted: #8fa3c4;
+    --accent: #10b981;
+    --accent-2: #38bdf8;
+    --warn: #f59e0b;
+    --danger: #f43f5e;
+    --purple: #a78bfa;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, sans-serif;
+    background: radial-gradient(circle at top right, #132241 0%, var(--bg) 55%);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.65;
+  }
+  a { color: var(--accent-2); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  button, input, select, textarea { font-family: inherit; }
+
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: rgba(11, 17, 32, 0.9);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 24px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-logo {
+    width: 40px; height: 40px; border-radius: 12px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    display: grid; place-items: center; font-size: 20px; font-weight: 800; color: #052e22;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.25);
+  }
+  .brand h1 { margin: 0; font-size: 16px; }
+  .brand small { color: var(--muted); font-size: 12px; display: block; }
+  .top-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+  .pill {
+    padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 600;
+    border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .pill.green { background: rgba(16,185,129,.14); border-color: rgba(16,185,129,.4); color: #6ee7b7; }
+  .pill.amber { background: rgba(245,158,11,.14); border-color: rgba(245,158,11,.4); color: #fcd34d; }
+  .pill.red { background: rgba(244,63,94,.14); border-color: rgba(244,63,94,.4); color: #fda4af; }
+  .pill.blue { background: rgba(56,189,248,.14); border-color: rgba(56,189,248,.4); color: #7dd3fc; }
+  .pill.purple { background: rgba(167,139,250,.14); border-color: rgba(167,139,250,.4); color: #ddd6fe; }
+
+  .btn {
+    border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+    padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 600;
+    cursor: pointer; transition: .15s; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .btn:hover { border-color: var(--accent-2); transform: translateY(-1px); }
+  .btn:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+  .btn.primary { background: linear-gradient(135deg, #059669, #10b981); border-color: #10b981; color: #03261c; }
+  .btn.blue { background: linear-gradient(135deg, #0284c7, #38bdf8); border-color: #38bdf8; color: #042131; }
+  .btn.danger { background: rgba(244,63,94,.16); border-color: rgba(244,63,94,.45); color: #fda4af; }
+  .btn.sm { padding: 5px 10px; font-size: 12px; border-radius: 8px; }
+
+  .container { max-width: 1380px; margin: 0 auto; padding: 20px 24px 60px; }
+
+  .tabs {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px;
+    border-bottom: 1px solid var(--border); padding-bottom: 12px;
+  }
+  .tab {
+    padding: 9px 16px; border-radius: 10px; border: 1px solid transparent;
+    background: transparent; color: var(--muted); font-size: 13.5px; font-weight: 600; cursor: pointer;
+  }
+  .tab.active { background: var(--panel-2); border-color: var(--border); color: var(--text); box-shadow: inset 0 -2px 0 var(--accent); }
+  .view { display: none; }
+  .view.active { display: block; }
+
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 20px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 16px; box-shadow: 0 10px 28px rgba(0,0,0,.22);
+  }
+  .kpi-label { font-size: 12px; color: var(--muted); }
+  .kpi-val { font-size: 26px; font-weight: 800; margin: 4px 0; }
+  .kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+  .section-title { font-size: 15px; font-weight: 700; margin: 0 0 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+  .channel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px; margin-bottom: 20px; }
+  .ch-card { display: flex; flex-direction: column; gap: 10px; position: relative; overflow: hidden; }
+  .ch-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  .ch-user { font-size: 15px; font-weight: 800; direction: ltr; display: inline-block; }
+  .ch-title { font-size: 12px; color: var(--muted); }
+  .bar-wrap { background: #0c1426; border: 1px solid var(--border); border-radius: 999px; height: 9px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width .3s; }
+  .ch-meta { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+  .ch-warn { background: rgba(245,158,11,.12); border: 1px solid rgba(245,158,11,.35); color: #fde68a; border-radius: 8px; padding: 6px 9px; font-size: 11.5px; }
+  .ch-err { background: rgba(244,63,94,.12); border: 1px solid rgba(244,63,94,.35); color: #fecdd3; border-radius: 8px; padding: 6px 9px; font-size: 11.5px; }
+
+  .two-col { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; margin-bottom: 20px; }
+  @media (max-width: 960px) { .two-col { grid-template-columns: 1fr; } }
+
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th, td { text-align: right; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 11.5px; }
+  tr:hover td { background: rgba(255,255,255,.02); }
+  .ltr { direction: ltr; unicode-bidi: embed; }
+  .mono { font-family: Consolas, monospace; font-size: 12px; }
+
+  .editor-layout { display: grid; grid-template-columns: 280px 1fr; gap: 16px; }
+  @media (max-width: 900px) { .editor-layout { grid-template-columns: 1fr; } }
+  .ch-list-item {
+    padding: 11px 12px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--panel-2); margin-bottom: 8px; cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .ch-list-item.selected { border-color: var(--accent); background: rgba(16,185,129,.12); }
+
+  .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  label.field { display: flex; flex-direction: column; gap: 5px; font-size: 12px; color: var(--muted); }
+  input[type="text"], input[type="number"], select, textarea {
+    background: #0c1426; border: 1px solid var(--border); color: var(--text);
+    border-radius: 9px; padding: 8px 10px; font-size: 13px; width: 100%;
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent-2); }
+  textarea { min-height: 76px; resize: vertical; }
+
+  .list-row {
+    display: grid; grid-template-columns: 1.2fr 1fr 1fr auto auto; gap: 8px;
+    align-items: center; margin-bottom: 8px; background: #0c1426; padding: 8px;
+    border-radius: 10px; border: 1px solid var(--border);
+  }
+  @media (max-width: 820px) { .list-row { grid-template-columns: 1fr; } }
+  .footer-box {
+    background: #0c1426; border: 1px solid var(--border); border-radius: 10px;
+    padding: 10px; margin-bottom: 10px;
+  }
+  .preview-bubble {
+    background: #142238; border-right: 3px solid var(--accent); padding: 12px 14px;
+    border-radius: 10px; white-space: pre-wrap; font-size: 13px; margin-top: 8px;
+  }
+
+  .check-group { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+  .check-pill {
+    display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px;
+    border-radius: 8px; background: #0c1426; border: 1px solid var(--border); font-size: 12px; cursor: pointer;
+  }
+
+  .toast {
+    position: fixed; bottom: 20px; left: 20px; z-index: 60;
+    background: #172540; border: 1px solid var(--accent); color: var(--text);
+    padding: 12px 18px; border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,.45);
+    max-width: 440px; font-size: 13px; display: none;
+  }
+  .toast.error { border-color: var(--danger); background: #2d1220; }
+
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(4, 8, 18, 0.72); z-index: 50;
+    display: none; place-items: center; padding: 16px;
+  }
+  .modal-backdrop.open { display: grid; }
+  .modal { width: 100%; max-width: 500px; }
+
+  .subtabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+  .tag-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .tag {
+    background: var(--panel-2); border: 1px solid var(--border); padding: 4px 10px;
+    border-radius: 999px; font-size: 12px; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .tag button { background: none; border: none; color: #fda4af; cursor: pointer; font-weight: 700; padding: 0; }
+  .muted { color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-logo">⚡</div>
+    <div>
+      <h1>داشبورد ناظر فورواردر اضطراری تلگرام</h1>
+      <small>ریپوی پابلیک امن <span class="ltr mono">matinm4/forwarder-emergency</span> • ضدتبلیغ و فیلتر زمانی هوشمند</small>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span id="clockPill" class="pill blue">🕒 تهران: --:--</span>
+    <span id="quietPill" class="pill green">● فعال</span>
+    <span id="dirtyPill" class="pill amber" style="display:none;">● تغییرات ذخیره/ارسال نشده</span>
+    <button class="btn" onclick="syncPull()">⬇ بروزرسانی (Pull)</button>
+    <button class="btn primary" onclick="saveAndPush()">⬆ ذخیره و ارسال به گیت‌هاب</button>
+    <button class="btn blue" onclick="openRunModal()">▶ اجرای دستی ربات</button>
+  </div>
+</header>
+
+<main class="container">
+  <nav class="tabs">
+    <button class="tab active" data-view="overview" onclick="switchView('overview')">📊 نمای کلی و مانیتورینگ</button>
+    <button class="tab" data-view="channels" onclick="switchView('channels')">📡 مدیریت کانال‌های مقصد و مبدأ</button>
+    <button class="tab" data-view="inspector" onclick="switchView('inspector')">🛡️ بازرس پست‌ها و تست‌گر زنده فیلتر</button>
+    <button class="tab" data-view="settings" onclick="switchView('settings')">⚙️ تنظیمات فیلتر و ساعت سکوت</button>
+  </nav>
+
+  <!-- VIEW 1: OVERVIEW -->
+  <section id="view-overview" class="view active">
+    <div class="kpi-grid" id="kpiGrid"></div>
+
+    <div class="section-title">
+      <span>وضعیت لحظه‌ای کانال‌های مقصد</span>
+      <span class="muted" id="nextRunLabel">اجرای بعدی: --</span>
+    </div>
+    <div class="channel-grid" id="channelCards"></div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="section-title">
+          <span>نمودار عملکرد اجراهای اخیر (ارسال‌شده در برابر ردشده)</span>
+          <span class="muted">آخرین ۱۲ اجرا</span>
+        </div>
+        <div id="runsChart"></div>
+      </div>
+      <div class="card">
+        <div class="section-title">
+          <span>تفکیک دلایل رد شدن پست‌ها</span>
+          <span class="muted">ضدتبلیغ • زمان • تکراری • ساختار</span>
+        </div>
+        <div id="rejectBreakdown"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">
+        <span>آخرین اجراهای GitHub Actions</span>
+        <button class="btn sm" onclick="loadActionsRuns()">🔄 بازخوانی اجراها</button>
+      </div>
+      <div id="actionsRunsBox" class="muted">در حال دریافت...</div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: CHANNELS CRUD -->
+  <section id="view-channels" class="view">
+    <div class="editor-layout">
+      <div class="card">
+        <div class="section-title">
+          <span>کانال‌های مقصد</span>
+          <button class="btn sm primary" onclick="addDestinationChannel()">+ افزودن مقصد</button>
+        </div>
+        <div id="channelList"></div>
+      </div>
+      <div class="card" id="channelEditor"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: INSPECTOR & LIVE TESTER -->
+  <section id="view-inspector" class="view">
+    <div class="subtabs">
+      <button class="btn sm blue" id="subPostedBtn" onclick="switchInspector('posted')">✅ پست‌های ارسال‌شده</button>
+      <button class="btn sm" id="subRejectedBtn" onclick="switchInspector('rejected')">🚫 پست‌های ردشده (ضدتبلیغ/زمانی)</button>
+      <button class="btn sm" id="subTesterBtn" onclick="switchInspector('tester')">🧪 تست‌گر زنده فیلتر و فوتر</button>
+    </div>
+
+    <div id="ins-posted" class="card">
+      <div class="section-title"><span>تاریخچه پست‌های ارسال‌شده توسط ربات</span></div>
+      <div id="postedTable"></div>
+    </div>
+
+    <div id="ins-rejected" class="card" style="display:none;">
+      <div class="section-title">
+        <span>پست‌های ردشده توسط فیلتر هوشمند</span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <select id="rejFilterChannel" style="width:auto;" onchange="renderRejections()"></select>
+          <select id="rejFilterStage" style="width:auto;" onchange="renderRejections()">
+            <option value="">همه مراحل</option>
+            <option value="ad">تبلیغ / اسپم</option>
+            <option value="time">ناهمخوانی ساعت/روز</option>
+            <option value="dedup">تکراری</option>
+            <option value="structural">ساختاری/مدیا/قدیمی</option>
+          </select>
+        </div>
+      </div>
+      <div id="rejectedTable"></div>
+    </div>
+
+    <div id="ins-tester" class="card" style="display:none;">
+      <div class="section-title"><span>تست زنده فیلتر ضدتبلیغ، ساعت و پاک‌سازی فوتر (بدون ارسال به تلگرام)</span></div>
+      <div class="form-grid">
+        <label class="field">کانال مقصد
+          <select id="testDest"></select>
+        </label>
+        <label class="field">آیدی مبدأ (برای تست حذف برندینگ مبدأ)
+          <input type="text" id="testSource" class="ltr" value="@ChizBergerz" />
+        </label>
+        <label class="field">ساعت فرضی تهران (۰ تا ۲۳)
+          <input type="number" id="testHour" min="0" max="23" value="14" />
+        </label>
+        <label class="field">نوع مدیا
+          <select id="testMedia">
+            <option value="text">متن</option>
+            <option value="photo">عکس</option>
+            <option value="video">ویدیو</option>
+            <option value="gif">گیف</option>
+            <option value="album">آلبوم</option>
+            <option value="voice">ویس (مسدود)</option>
+          </select>
+        </label>
+      </div>
+      <label class="field">متن نمونه پست
+        <textarea id="testText" placeholder="مثلاً: سلام صبح بخیر بچه‌ها ☀️&#10;🆔 @ChizBergerz"></textarea>
+      </label>
+      <div class="check-group" style="margin:10px 0;">
+        <label class="check-pill"><input type="checkbox" id="testFwd" /> فورواردی است</label>
+        <label class="check-pill"><input type="checkbox" id="testBtn" /> دکمه شیشه‌ای لینک‌دار دارد</label>
+      </div>
+      <button class="btn primary" onclick="runFilterTest()">🧪 اجرای تست فیلتر</button>
+      <div id="testResultBox" style="margin-top:14px;"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: SETTINGS -->
+  <section id="view-settings" class="view">
+    <div class="card">
+      <div class="section-title">
+        <span>تنظیمات زمان‌بندی، ساعت سکوت و فیلتر هوشمند</span>
+        <button class="btn sm primary" onclick="saveConfigOnly()">💾 ذخیره محلی</button>
+      </div>
+      <div id="settingsForm"></div>
+    </div>
+  </section>
+</main>
+
+<!-- MANUAL RUN MODAL -->
+<div class="modal-backdrop" id="runModal">
+  <div class="card modal">
+    <div class="section-title">
+      <span>▶ اجرای دستی GitHub Actions</span>
+      <button class="btn sm" onclick="closeRunModal()">✕</button>
+    </div>
+    <div class="form-grid" style="grid-template-columns:1fr;">
+      <label class="field">محدود به یک کانال خاص (خالی = همه کانال‌های فعال)
+        <select id="runTargetChannel"></select>
+      </label>
+      <label class="check-pill"><input type="checkbox" id="runDry" checked /> حالت Dry-Run (فقط بررسی و گزارش بدون ارسال واقعی پست)</label>
+      <label class="check-pill"><input type="checkbox" id="runIgnoreInact" /> نادیده‌گرفتن شرط ۴ ساعت (برای تست/ارسال فوری)</label>
+      <label class="check-pill"><input type="checkbox" id="runIgnoreQuiet" /> نادیده‌گرفتن ساعت سکوت ۱ تا ۸ صبح</label>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:14px;">
+      <button class="btn" onclick="closeRunModal()">انصراف</button>
+      <button class="btn blue" onclick="triggerWorkflow()">🚀 شروع اجرا روی گیت‌هاب</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+let state = { config: null, status: null, meta: null, selectedIdx: 0, dirty: false };
+
+const MEDIA_LABELS = {
+  text: "متن", photo: "عکس", video: "ویدیو", gif: "گیف", album: "آلبوم", document_pdf: "فایل PDF"
+};
+const CAT_LABELS = {
+  humor_18: "طنز و مثبت ۱۸+", humor_tweet: "طنز و توییت", gaming: "اخبار گیم",
+  crypto: "اخبار کریپتو", tech_ai: "هوش مصنوعی و کد", general: "عمومی"
+};
+const STATUS_MAP = {
+  healthy: ["سالم (فعال)", "green"],
+  posted: ["پست اضطراری ارسال شد", "blue"],
+  dry_run_ready: ["تست آماده ارسال", "purple"],
+  no_eligible_post: ["پست سالمی یافت نشد", "amber"],
+  disabled: ["غیرفعال", "amber"],
+  error: ["خطا", "red"]
+};
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+}
+
+function showToast(msg, isErr = false) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.className = "toast" + (isErr ? " error" : "");
+  el.style.display = "block";
+  clearTimeout(el._t);
+  el._t = setTimeout(() => { el.style.display = "none"; }, 4500);
+}
+
+function markDirty(val = true) {
+  state.dirty = val;
+  document.getElementById("dirtyPill").style.display = (val || state.meta?.config_dirty) ? "inline-flex" : "none";
+}
+
+function switchView(name) {
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.view === name));
+  document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === "view-" + name));
+}
+
+function switchInspector(name) {
+  ["posted", "rejected", "tester"].forEach(k => {
+    document.getElementById("ins-" + k).style.display = (k === name) ? "block" : "none";
+  });
+  document.getElementById("subPostedBtn").className = "btn sm" + (name === "posted" ? " blue" : "");
+  document.getElementById("subRejectedBtn").className = "btn sm" + (name === "rejected" ? " blue" : "");
+  document.getElementById("subTesterBtn").className = "btn sm" + (name === "tester" ? " blue" : "");
+}
+
+async function loadOverview() {
+  try {
+    const res = await fetch("/api/overview");
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || "خطای سرور");
+    state.config = data.config;
+    state.status = data.status;
+    state.meta = data.meta;
+    if (state.selectedIdx >= state.config.channels.length) state.selectedIdx = 0;
+    renderAll();
+    markDirty(false);
+  } catch (e) {
+    showToast("خطا در بارگذاری وضعیت: " + e.message, true);
+  }
+}
+
+function renderAll() {
+  renderHeader();
+  renderOverview();
+  renderChannelsManager();
+  renderInspector();
+  renderSettings();
+  populateModals();
+}
+
+function renderHeader() {
+  const m = state.meta || {};
+  document.getElementById("clockPill").textContent = "🕒 تهران: " + (m.tehran_clock || "--:--");
+  const qp = document.getElementById("quietPill");
+  if (m.is_quiet) {
+    qp.className = "pill purple";
+    qp.textContent = "🌙 ساعت سکوت (۱ تا ۸ صبح)";
+  } else {
+    qp.className = "pill green";
+    qp.textContent = "● ساعت فعال (پایش برقرار)";
+  }
+  document.getElementById("nextRunLabel").textContent = "اجرای خودکار بعدی: ساعت " + (m.next_run_clock || "--") + " تهران";
+}
+
+function renderOverview() {
+  const cfg = state.config;
+  const st = state.status || {};
+  const lr = st.last_run;
+  const enabledCount = cfg.channels.filter(c => c.enabled).length;
+  const totalSources = cfg.channels.reduce((a, c) => a + c.sources.filter(s => s.enabled).length, 0);
+  const totalBotPosts = Object.values(st.channels || {}).reduce((a, c) => a + (c.total_bot_posts || 0), 0);
+  const blockedCount = (st.recent_rejections || []).length;
+
+  document.getElementById("kpiGrid").innerHTML = `
+    <div class="card">
+      <div class="kpi-label">کانال‌های مقصد فعال</div>
+      <div class="kpi-val" style="color:var(--accent)">${enabledCount} / ${cfg.channels.length}</div>
+      <div class="kpi-sub">${totalSources} کانال مبدأ فعال متصل</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">پست‌های اضطراری ارسال‌شده</div>
+      <div class="kpi-val" style="color:var(--accent-2)">${totalBotPosts}</div>
+      <div class="kpi-sub">${(st.recent_posts || []).length} مورد ثبت‌شده در تاریخچه اخیر</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">پست‌های ردشده توسط فیلتر</div>
+      <div class="kpi-val" style="color:var(--warn)">${blockedCount}</div>
+      <div class="kpi-sub">تبلیغ، ساعت نامناسب، تکراری و غیرمجاز</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">آخرین اجرای ربات</div>
+      <div class="kpi-val" style="font-size:18px;color:${lr ? (lr.errors ? 'var(--danger)' : 'var(--accent)') : 'var(--muted)'}">
+        ${lr ? (lr.quiet_hours_skipped ? "سکوت شبانه" : (lr.errors ? lr.errors + " خطا" : "موفق")) : "هنوز اجرا نشده"}
+      </div>
+      <div class="kpi-sub">${lr ? esc((lr.timestamp_tehran || "").replace("T", " ").slice(0, 16)) : "اولین اجرا با دکمه بالا"}</div>
+    </div>
+  `;
+
+  // Channel Cards
+  const cards = cfg.channels.map(ch => {
+    const info = (st.channels || {})[ch.username] || {};
+    const limit = ch.inactivity_hours ?? cfg.settings.inactivity_hours;
+    const h = info.hours_since_last_post;
+    const pct = (h == null) ? 0 : Math.min(100, Math.round((h / limit) * 100));
+    const barColor = !ch.enabled ? "#475569" : (pct >= 100 ? "var(--danger)" : pct >= 75 ? "var(--warn)" : "var(--accent)");
+    const [stLabel, stTone] = STATUS_MAP[info.status] || [ch.enabled ? "در انتظار اولین بررسی" : "غیرفعال", "amber"];
+    const warns = (info.warnings || []).map(w => `<div class="ch-warn">⚠️ ${esc(w)}</div>`).join("");
+    const err = info.last_error ? `<div class="ch-err">❌ ${esc(info.last_error)}</div>` : "";
+    return `
+      <div class="card ch-card">
+        <div class="ch-head">
+          <div>
+            <div class="ch-user">${esc(ch.username)}</div>
+            <div class="ch-title">${esc(ch.title)}</div>
+          </div>
+          <span class="pill ${stTone}">${esc(stLabel)}</span>
+        </div>
+        <div>
+          <div class="ch-meta">
+            <span>زمان از آخرین پست: <b>${h == null ? "نامشخص" : h + " ساعت"}</b></span>
+            <span>حد آستانه: ${limit} ساعت</span>
+          </div>
+          <div class="bar-wrap"><div class="bar-fill" style="width:${pct}%;background:${barColor}"></div></div>
+        </div>
+        <div class="ch-meta">
+          <span>مبدأها: ${ch.sources.filter(s => s.enabled).length} فعال</span>
+          <span>ارسال ربات: ${info.total_bot_posts || 0}</span>
+          <span>فوترها: ${ch.footers.length}</span>
+        </div>
+        ${warns}${err}
+        <div style="display:flex;gap:8px;margin-top:auto;">
+          <button class="btn sm" onclick="editChannelByUser('${esc(ch.username)}')">✏️ مدیریت</button>
+          <button class="btn sm blue" onclick="openRunModal('${esc(ch.username)}')">▶ تست / اجرا</button>
+        </div>
+      </div>
+    `;
+  }).join("");
+  document.getElementById("channelCards").innerHTML = cards;
+
+  renderRunsChart(st.run_history || []);
+  renderRejectBreakdown(st.recent_rejections || []);
+}
+
+function renderRunsChart(history) {
+  const el = document.getElementById("runsChart");
+  const slice = history.slice(0, 12).reverse();
+  if (!slice.length) {
+    el.innerHTML = `<div class="muted" style="padding:24px 0;text-align:center;">هنوز سابقه‌ای ثبت نشده است. بعد از اولین اجرا نمودار نمایش داده می‌شود.</div>`;
+    return;
+  }
+  const maxVal = Math.max(4, ...slice.map(r => (r.posted || 0) + (r.rejected_candidates || 0)));
+  const W = 560, H = 175, pad = 28;
+  const barW = Math.max(14, Math.floor((W - pad * 2) / slice.length) - 10);
+  const bars = slice.map((r, i) => {
+    const x = pad + i * ((W - pad * 2) / slice.length) + 4;
+    const hRej = Math.round(((r.rejected_candidates || 0) / maxVal) * (H - 50));
+    const hPost = Math.round(((r.posted || 0) / maxVal) * (H - 50));
+    const yRej = H - 28 - hRej;
+    const yPost = yRej - hPost;
+    const lbl = (r.timestamp_tehran || "").slice(11, 16);
+    return `
+      <rect x="${x}" y="${yRej}" width="${barW}" height="${hRej}" rx="4" fill="#f59e0b" opacity="0.75"><title>ردشده: ${r.rejected_candidates || 0}</title></rect>
+      <rect x="${x}" y="${yPost}" width="${barW}" height="${hPost}" rx="4" fill="#10b981"><title>ارسال‌شده: ${r.posted || 0}</title></rect>
+      <text x="${x + barW/2}" y="${H - 10}" fill="#8fa3c4" font-size="10" text-anchor="middle">${esc(lbl)}</text>
+    `;
+  }).join("");
+  el.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;">
+      <line x1="${pad}" y1="${H-28}" x2="${W-pad}" y2="${H-28}" stroke="#243352" />
+      ${bars}
+    </svg>
+    <div style="display:flex;gap:14px;font-size:12px;color:var(--muted);margin-top:6px;">
+      <span><b style="color:#10b981">■</b> پست ارسال‌شده</span>
+      <span><b style="color:#f59e0b">■</b> کاندیدای ردشده توسط فیلتر</span>
+    </div>
+  `;
+}
+
+function renderRejectBreakdown(rejs) {
+  const el = document.getElementById("rejectBreakdown");
+  const counts = { ad: 0, time: 0, dedup: 0, structural: 0 };
+  rejs.forEach(r => { counts[r.stage] = (counts[r.stage] || 0) + 1; });
+  const total = Object.values(counts).reduce((a, b) => a + b, 0);
+  if (!total) {
+    el.innerHTML = `<div class="muted" style="padding:24px 0;text-align:center;">هنوز پست ردشده‌ای ثبت نشده است.</div>`;
+    return;
+  }
+  const rows = [
+    ["تبلیغات و اسپم", counts.ad, "var(--danger)"],
+    ["ناهمخوانی ساعت/روز (صبح‌بخیر/شب‌بخیر)", counts.time, "var(--purple)"],
+    ["تکراری (بین کانال‌ها)", counts.dedup, "var(--accent-2)"],
+    ["ساختاری / فوروارد / قدیمی / مدیا", counts.structural, "var(--warn)"]
+  ];
+  el.innerHTML = rows.map(([name, cnt, col]) => {
+    const pct = Math.round((cnt / total) * 100);
+    return `
+      <div style="margin-bottom:12px;">
+        <div class="ch-meta"><span>${name}</span><b>${cnt} (${pct}%)</b></div>
+        <div class="bar-wrap"><div class="bar-fill" style="width:${pct}%;background:${col}"></div></div>
+      </div>
+    `;
+  }).join("");
+}
+
+function editChannelByUser(username) {
+  const idx = state.config.channels.findIndex(c => c.username === username);
+  if (idx >= 0) state.selectedIdx = idx;
+  renderChannelsManager();
+  switchView("channels");
+}
+
+function renderChannelsManager() {
+  const chs = state.config.channels;
+  document.getElementById("channelList").innerHTML = chs.map((c, idx) => `
+    <div class="ch-list-item ${idx === state.selectedIdx ? 'selected' : ''}" onclick="selectChannel(${idx})">
+      <div>
+        <div class="ltr mono" style="font-weight:700">${esc(c.username)}</div>
+        <div class="muted">${esc(c.title)}</div>
+      </div>
+      <span class="pill ${c.enabled ? 'green' : 'amber'}">${c.enabled ? 'فعال' : 'خاموش'}</span>
+    </div>
+  `).join("");
+
+  const ch = chs[state.selectedIdx];
+  if (!ch) return;
+
+  const mediaChecks = Object.entries(MEDIA_LABELS).map(([k, lbl]) => `
+    <label class="check-pill">
+      <input type="checkbox" ${ch.allowed_media.includes(k) ? "checked" : ""} onchange="toggleMedia('${k}', this.checked)" />
+      ${lbl}
+    </label>
+  `).join("");
+
+  const sourcesHtml = ch.sources.map((s, si) => `
+    <div class="list-row">
+      <input type="text" class="ltr mono" value="${esc(s.target)}" placeholder="@source یا $SECRET:VAR" onchange="updateSource(${si}, 'target', this.value)" />
+      <input type="text" value="${esc(s.label || '')}" placeholder="نام نمایشی (مثلاً دارکوب)" onchange="updateSource(${si}, 'label', this.value)" />
+      <input type="text" value="${esc((s.aliases || []).join(', '))}" placeholder="نام/آیدی مستعار (با ویرگول)" onchange="updateSourceAliases(${si}, this.value)" />
+      <label class="check-pill"><input type="checkbox" ${s.enabled ? "checked" : ""} onchange="updateSource(${si}, 'enabled', this.checked)" /> فعال</label>
+      <button class="btn sm danger" onclick="removeSource(${si})">حذف</button>
+    </div>
+  `).join("");
+
+  const handleRe = new RegExp(`(?<![A-Za-z0-9_])${ch.username.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![A-Za-z0-9_])`, "gi");
+  const footersHtml = ch.footers.map((f, fi) => {
+    const cnt = (f.match(handleRe) || []).length;
+    const badge = cnt === 1
+      ? `<span class="pill green">✓ یک‌بار ${esc(ch.username)}</span>`
+      : `<span class="pill red">⚠️ باید دقیقاً یک‌بار ${esc(ch.username)} داشته باشد (الان: ${cnt})</span>`;
+    return `
+      <div class="footer-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px;">
+          ${badge}
+          <button class="btn sm danger" onclick="removeFooter(${fi})">حذف فوتر</button>
+        </div>
+        <textarea oninput="updateFooter(${fi}, this.value)">${esc(f)}</textarea>
+      </div>
+    `;
+  }).join("");
+
+  const samplePreview = `این یک متن نمونه از پست پاک‌سازی‌شده بدون هیچ نامی از کانال مبدأ است.\n\n${ch.footers[0] || ""}`;
+
+  document.getElementById("channelEditor").innerHTML = `
+    <div class="section-title">
+      <span>ویرایش کانال مقصد: <span class="ltr mono">${esc(ch.username)}</span></span>
+      <div style="display:flex;gap:8px;">
+        <button class="btn sm primary" onclick="saveConfigOnly()">💾 ذخیره محلی</button>
+        ${chs.length > 1 ? `<button class="btn sm danger" onclick="deleteCurrentChannel()">🗑 حذف کانال</button>` : ""}
+      </div>
+    </div>
+
+    <div class="form-grid">
+      <label class="field">یوزرنیم مقصد (با @)
+        <input type="text" class="ltr mono" value="${esc(ch.username)}" onchange="updateChannelField('username', this.value)" />
+      </label>
+      <label class="field">عنوان نمایشی
+        <input type="text" value="${esc(ch.title)}" onchange="updateChannelField('title', this.value)" />
+      </label>
+      <label class="field">دسته‌بندی (برای تنظیم دقت ضدتبلیغ)
+        <select onchange="updateChannelField('category', this.value)">
+          ${Object.entries(CAT_LABELS).map(([k, v]) => `<option value="${k}" ${ch.category === k ? 'selected' : ''}>${v}</option>`).join("")}
+        </select>
+      </label>
+      <label class="field">حد سکوت اختصاصی (ساعت، خالی = پیش‌فرض)
+        <input type="number" step="0.5" min="0.5" value="${ch.inactivity_hours ?? ''}" placeholder="${state.config.settings.inactivity_hours}" onchange="updateChannelField('inactivity_hours', this.value ? Number(this.value) : null)" />
+      </label>
+    </div>
+
+    <div style="margin-bottom:14px;">
+      <label class="check-pill">
+        <input type="checkbox" ${ch.enabled ? "checked" : ""} onchange="updateChannelField('enabled', this.checked)" />
+        این کانال مقصد فعال باشد
+      </label>
+    </div>
+
+    <div style="margin-bottom:16px;">
+      <div class="muted" style="margin-bottom:4px;">مدیاهای مجاز برای این کانال:</div>
+      <div class="check-group">${mediaChecks}</div>
+    </div>
+
+    <div class="section-title" style="margin-top:18px;">
+      <span>کانال‌های مبدأ (${ch.sources.length})</span>
+      <button class="btn sm blue" onclick="addSource()">+ افزودن مبدأ</button>
+    </div>
+    <div class="muted" style="margin-bottom:8px;">برای کانال خصوصی (لینک دعوت) جهت حفظ امنیت ریپوی پابلیک، به جای لینک خام از قالب <span class="ltr mono">$SECRET:SOURCE_NAME</span> استفاده کن و لینک را در GitHub Secrets قرار بده.</div>
+    ${sourcesHtml}
+
+    <div class="section-title" style="margin-top:18px;">
+      <span>فوترهای اختصاصی چرخشی (${ch.footers.length})</span>
+      <button class="btn sm blue" onclick="addFooter()">+ افزودن فوتر</button>
+    </div>
+    ${footersHtml}
+
+    <div class="muted" style="margin-top:12px;">پیش‌نمایش پست نهایی در تلگرام:</div>
+    <div class="preview-bubble">${esc(samplePreview)}</div>
+  `;
+}
+
+function selectChannel(idx) { state.selectedIdx = idx; renderChannelsManager(); }
+
+function updateChannelField(field, val) {
+  const ch = state.config.channels[state.selectedIdx];
+  ch[field] = val;
+  if (field === "username") {
+    ch.id = val.replace(/[^a-zA-Z0-9_]/g, "").toLowerCase() || ch.id;
+  }
+  markDirty(true);
+  renderChannelsManager();
+  renderOverview();
+}
+
+function toggleMedia(key, checked) {
+  const ch = state.config.channels[state.selectedIdx];
+  if (checked && !ch.allowed_media.includes(key)) ch.allowed_media.push(key);
+  if (!checked) ch.allowed_media = ch.allowed_media.filter(x => x !== key);
+  markDirty(true);
+}
+
+function addSource() {
+  state.config.channels[state.selectedIdx].sources.push({ target: "@new_source", label: "مبدأ جدید", aliases: [], enabled: true });
+  markDirty(true); renderChannelsManager();
+}
+function updateSource(si, field, val) {
+  state.config.channels[state.selectedIdx].sources[si][field] = val;
+  markDirty(true);
+}
+function updateSourceAliases(si, raw) {
+  state.config.channels[state.selectedIdx].sources[si].aliases = raw.split(/[,،]/).map(s => s.trim()).filter(Boolean);
+  markDirty(true);
+}
+function removeSource(si) {
+  state.config.channels[state.selectedIdx].sources.splice(si, 1);
+  markDirty(true); renderChannelsManager();
+}
+
+function addFooter() {
+  const ch = state.config.channels[state.selectedIdx];
+  ch.footers.push(`✨ مطالب بیشتر در:\n${ch.username}`);
+  markDirty(true); renderChannelsManager();
+}
+function updateFooter(fi, val) {
+  state.config.channels[state.selectedIdx].footers[fi] = val;
+  markDirty(true);
+}
+function removeFooter(fi) {
+  const ch = state.config.channels[state.selectedIdx];
+  if (ch.footers.length <= 1) return showToast("حداقل یک فوتر لازم است.", true);
+  ch.footers.splice(fi, 1);
+  markDirty(true); renderChannelsManager();
+}
+
+function addDestinationChannel() {
+  const n = state.config.channels.length + 1;
+  state.config.channels.push({
+    id: "channel_" + n,
+    username: "@NewChannel" + n,
+    title: "کانال جدید " + n,
+    category: "general",
+    enabled: true,
+    inactivity_hours: null,
+    allowed_media: ["text", "photo", "video", "gif", "album"],
+    sources: [{ target: "@sample_source", label: "مبدأ نمونه", aliases: [], enabled: true }],
+    footers: [`✨ همراه ما باشید:\n@NewChannel${n}`]
+  });
+  state.selectedIdx = state.config.channels.length - 1;
+  markDirty(true);
+  renderChannelsManager();
+  renderOverview();
+}
+
+function deleteCurrentChannel() {
+  const ch = state.config.channels[state.selectedIdx];
+  if (!confirm(`کانال ${ch.username} حذف شود؟`)) return;
+  state.config.channels.splice(state.selectedIdx, 1);
+  state.selectedIdx = Math.max(0, state.selectedIdx - 1);
+  markDirty(true);
+  renderAll();
+}
+
+function renderInspector() {
+  const posts = state.status?.recent_posts || [];
+  document.getElementById("postedTable").innerHTML = posts.length ? `
+    <table>
+      <thead><tr><th>زمان (تهران)</th><th>مقصد</th><th>مبدأ</th><th>مدیا</th><th>متن ارسال‌شده</th></tr></thead>
+      <tbody>${posts.map(p => `
+        <tr>
+          <td class="ltr mono">${esc((p.timestamp_tehran || "").replace("T", " ").slice(0, 16))}</td>
+          <td class="ltr mono">${p.msg_url ? `<a href="${esc(p.msg_url)}" target="_blank">${esc(p.dest)}</a>` : esc(p.dest)}</td>
+          <td>${esc(p.source_label)}</td>
+          <td><span class="pill blue">${esc(MEDIA_LABELS[p.media_type] || p.media_type)}</span></td>
+          <td>${esc(p.preview)}</td>
+        </tr>`).join("")}
+      </tbody>
+    </table>
+  ` : `<div class="muted" style="padding:18px 0;">هنوز پستی توسط ربات ارسال نشده است.</div>`;
+
+  const sel = document.getElementById("rejFilterChannel");
+  const prev = sel.value;
+  sel.innerHTML = `<option value="">همه کانال‌ها</option>` + state.config.channels.map(c => `<option value="${esc(c.username)}">${esc(c.username)}</option>`).join("");
+  sel.value = prev;
+  renderRejections();
+}
+
+function renderRejections() {
+  const chF = document.getElementById("rejFilterChannel").value;
+  const stF = document.getElementById("rejFilterStage").value;
+  const rows = (state.status?.recent_rejections || []).filter(r => (!chF || r.dest === chF) && (!stF || r.stage === stF));
+  document.getElementById("rejectedTable").innerHTML = rows.length ? `
+    <table>
+      <thead><tr><th>زمان</th><th>مقصد / مبدأ</th><th>امتیاز تبلیغ</th><th>دلایل رد شدن</th><th>خلاصه متن</th></tr></thead>
+      <tbody>${rows.map(r => `
+        <tr>
+          <td class="ltr mono">${esc((r.timestamp_tehran || "").replace("T", " ").slice(0, 16))}</td>
+          <td><div class="ltr mono">${esc(r.dest)}</div><div class="muted">${esc(r.source_label)}</div></td>
+          <td><span class="pill ${r.ad_score >= 50 ? 'red' : 'amber'}">${r.ad_score}</span></td>
+          <td>${(r.reasons || []).map(x => `<div>• ${esc(x)}</div>`).join("")}</td>
+          <td class="muted">${esc(r.snippet)}</td>
+        </tr>`).join("")}
+      </tbody>
+    </table>
+  ` : `<div class="muted" style="padding:18px 0;">موردی برای نمایش وجود ندارد.</div>`;
+}
+
+function renderSettings() {
+  const s = state.config.settings;
+  document.getElementById("settingsForm").innerHTML = `
+    <div class="form-grid">
+      <label class="field">حد سکوت پیش‌فرض کانال‌ها (ساعت)
+        <input type="number" step="0.5" min="0.5" value="${s.inactivity_hours}" onchange="setSetting('inactivity_hours', Number(this.value))" />
+      </label>
+      <label class="field">شروع ساعت سکوت شبانه (تهران)
+        <input type="number" min="0" max="23" value="${s.quiet_hours_start}" onchange="setSetting('quiet_hours_start', parseInt(this.value,10))" />
+      </label>
+      <label class="field">پایان ساعت سکوت شبانه (تهران)
+        <input type="number" min="0" max="23" value="${s.quiet_hours_end}" onchange="setSetting('quiet_hours_end', parseInt(this.value,10))" />
+      </label>
+      <label class="field">حداکثر سن مجاز پست مبدأ (ساعت)
+        <input type="number" step="1" min="1" value="${s.max_source_age_hours}" onchange="setSetting('max_source_age_hours', Number(this.value))" />
+      </label>
+      <label class="field">آستانه امتیاز تبلیغ (پیشنهادی: ۵۰)
+        <input type="number" min="10" max="300" value="${s.ad_score_threshold}" onchange="setSetting('ad_score_threshold', parseInt(this.value,10))" />
+      </label>
+      <label class="field">حداکثر حجم فایل مدیا (MB)
+        <input type="number" min="5" max="200" value="${s.max_media_mb}" onchange="setSetting('max_media_mb', Number(this.value))" />
+      </label>
+    </div>
+    <div class="check-group" style="margin-bottom:16px;">
+      <label class="check-pill"><input type="checkbox" ${s.reject_forwarded ? 'checked' : ''} onchange="setSetting('reject_forwarded', this.checked)" /> رد کردن تمام پست‌های فورواردی</label>
+      <label class="check-pill"><input type="checkbox" ${s.strict_greeting_reject ? 'checked' : ''} onchange="setSetting('strict_greeting_reject', this.checked)" /> رد کردن تمام پست‌های صبح‌بخیر/شب‌بخیر (در هر ساعتی)</label>
+      <label class="check-pill"><input type="checkbox" ${s.auto_join_invites ? 'checked' : ''} onchange="setSetting('auto_join_invites', this.checked)" /> عضویت خودکار در لینک دعوت خصوصی</label>
+    </div>
+
+    <div class="form-grid">
+      <div>
+        <label class="field">افزودن کلیدواژه مسدود تبلیغاتی سفارشی (+50 امتیاز)
+          <div style="display:flex;gap:6px;">
+            <input type="text" id="newAdKw" placeholder="مثلاً: فروشگاه ما" />
+            <button class="btn sm blue" onclick="addTag('extra_ad_keywords', 'newAdKw')">+</button>
+          </div>
+        </label>
+        <div class="tag-list">${(s.extra_ad_keywords || []).map((k, i) => `<span class="tag">${esc(k)}<button onclick="removeTag('extra_ad_keywords', ${i})">×</button></span>`).join("")}</div>
+      </div>
+      <div>
+        <label class="field">دامنه‌های خبری/فنی مجاز (بدون جریمه لینک)
+          <div style="display:flex;gap:6px;">
+            <input type="text" id="newDomain" class="ltr" placeholder="مثلاً: techcrunch.com" />
+            <button class="btn sm blue" onclick="addTag('allowed_domains', 'newDomain')">+</button>
+          </div>
+        </label>
+        <div class="tag-list">${(s.allowed_domains || []).map((d, i) => `<span class="tag ltr mono">${esc(d)}<button onclick="removeTag('allowed_domains', ${i})">×</button></span>`).join("")}</div>
+      </div>
+    </div>
+  `;
+}
+
+function setSetting(k, v) { state.config.settings[k] = v; markDirty(true); }
+function addTag(listKey, inputId) {
+  const inp = document.getElementById(inputId);
+  const val = inp.value.trim();
+  if (!val) return;
+  state.config.settings[listKey] = state.config.settings[listKey] || [];
+  if (!state.config.settings[listKey].includes(val)) state.config.settings[listKey].push(val);
+  inp.value = ""; markDirty(true); renderSettings();
+}
+function removeTag(listKey, idx) {
+  state.config.settings[listKey].splice(idx, 1);
+  markDirty(true); renderSettings();
+}
+
+function populateModals() {
+  const opts = state.config.channels.map(c => `<option value="${esc(c.username)}">${esc(c.username)} — ${esc(c.title)}</option>`).join("");
+  document.getElementById("testDest").innerHTML = opts;
+  document.getElementById("runTargetChannel").innerHTML = `<option value="">همه کانال‌های فعال</option>` + opts;
+}
+
+async function saveConfigOnly() {
+  const res = await fetch("/api/config", {
+    method: "PUT", headers: {"Content-Type": "application/json"}, body: JSON.stringify(state.config)
+  });
+  const data = await res.json();
+  if (!res.ok) return showToast(data.error || "خطا در اعتبارسنجی کانفیگ", true);
+  state.meta = { ...state.meta, ...data.meta };
+  showToast("✅ تنظیمات در config/channels.json ذخیره شد.");
+  markDirty(false);
+  return true;
+}
+
+async function saveAndPush() {
+  const ok = await saveConfigOnly();
+  if (!ok) return;
+  showToast("در حال ارسال تغییرات به گیت‌هاب...");
+  const res = await fetch("/api/sync/push", { method: "POST" });
+  const data = await res.json();
+  if (!res.ok) return showToast("خطا در Push: " + (data.error || ""), true);
+  showToast("🚀 " + (data.output || "تغییرات با موفقیت روی گیت‌هاب ثبت شد."));
+  await loadOverview();
+}
+
+async function syncPull() {
+  showToast("در حال دریافت آخرین وضعیت از گیت‌هاب...");
+  const res = await fetch("/api/sync/pull", { method: "POST" });
+  const data = await res.json();
+  if (!res.ok) return showToast("خطا در Pull: " + (data.error || ""), true);
+  showToast("✅ آخرین گزارش‌ها و وضعیت از گیت‌هاب دریافت شد.");
+  await loadOverview();
+  await loadActionsRuns();
+}
+
+async function runFilterTest() {
+  const payload = {
+    dest_username: document.getElementById("testDest").value,
+    source_username: document.getElementById("testSource").value,
+    tehran_hour: Number(document.getElementById("testHour").value),
+    media_type: document.getElementById("testMedia").value,
+    text: document.getElementById("testText").value,
+    is_forwarded: document.getElementById("testFwd").checked,
+    has_url_buttons: document.getElementById("testBtn").checked
+  };
+  const res = await fetch("/api/filter/test", {
+    method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)
+  });
+  const d = await res.json();
+  if (!res.ok) return showToast(d.error || "خطا", true);
+  document.getElementById("testResultBox").innerHTML = `
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px;">
+      <span class="pill ${d.accepted ? 'green' : 'red'}">${d.accepted ? '✅ تأیید شد و آماده ارسال' : '🚫 رد شد (' + esc(d.stage) + ')'}</span>
+      <span class="pill ${d.ad_score >= d.threshold ? 'red' : 'blue'}">امتیاز تبلیغ: ${d.ad_score} / ${d.threshold}</span>
+      <span class="pill purple">تعداد آیدی مقصد در خروجی: ${d.dest_handle_count}</span>
+    </div>
+    ${d.reasons.length ? `<div class="ch-warn" style="margin-bottom:10px;">${d.reasons.map(r => `<div>• ${esc(r)}</div>`).join("")}</div>` : ""}
+    ${d.cleaned_preview ? `<div class="muted">خروجی نهایی پس از پاک‌سازی و افزودن فوتر:</div><div class="preview-bubble">${esc(d.cleaned_preview)}</div>` : ""}
+  `;
+}
+
+function openRunModal(channelUser = "") {
+  document.getElementById("runTargetChannel").value = channelUser || "";
+  document.getElementById("runModal").classList.add("open");
+}
+function closeRunModal() { document.getElementById("runModal").classList.remove("open"); }
+
+async function triggerWorkflow() {
+  const payload = {
+    target_channel: document.getElementById("runTargetChannel").value,
+    dry_run: document.getElementById("runDry").checked,
+    ignore_inactivity: document.getElementById("runIgnoreInact").checked,
+    ignore_quiet_hours: document.getElementById("runIgnoreQuiet").checked
+  };
+  closeRunModal();
+  showToast("در حال ارسال فرمان اجرا به GitHub Actions...");
+  const res = await fetch("/api/actions/trigger", {
+    method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)
+  });
+  const d = await res.json();
+  if (!res.ok) return showToast("خطا در شروع اجرا: " + (d.error || ""), true);
+  showToast("🚀 " + d.output);
+  setTimeout(loadActionsRuns, 2500);
+}
+
+async function loadActionsRuns() {
+  const box = document.getElementById("actionsRunsBox");
+  const res = await fetch("/api/actions/runs");
+  const d = await res.json();
+  if (!d.ok) {
+    box.innerHTML = `<div class="muted">عدم دسترسی به لیست اجراهای GitHub CLI: ${esc(d.error || "")}</div>`;
+    return;
+  }
+  if (!d.runs.length) {
+    box.innerHTML = `<div class="muted">هنوز اجرایی در GitHub Actions ثبت نشده است.</div>`;
+    return;
+  }
+  box.innerHTML = `
+    <table>
+      <thead><tr><th>شناسه</th><th>رویداد</th><th>وضعیت</th><th>زمان</th><th>لینک</th></tr></thead>
+      <tbody>${d.runs.map(r => {
+        const tone = r.conclusion === "success" ? "green" : r.status !== "completed" ? "blue" : "red";
+        return `<tr>
+          <td class="ltr mono">#${r.databaseId}</td>
+          <td>${esc(r.event)}</td>
+          <td><span class="pill ${tone}">${esc(r.conclusion || r.status)}</span></td>
+          <td class="ltr mono">${esc((r.createdAt || "").replace("T", " ").slice(0, 16))} UTC</td>
+          <td><a href="${esc(r.url)}" target="_blank">مشاهده لاگ ↗</a></td>
+        </tr>`;
+      }).join("")}</tbody>
+    </table>
+  `;
+}
+
+loadOverview().then(loadActionsRuns);
+</script>
+</body>
+</html>

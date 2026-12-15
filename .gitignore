@@ -1,0 +1,19 @@
+# Secrets & local runtime files — NEVER commit to public repo
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+tmp/
+*.tmp

@@ -1,0 +1,79 @@
+name: Emergency Telegram Forwarder
+
+on:
+  schedule:
+    # Active Tehran hours (UTC+03:30): 08:00, 10:00, 12:00, 14:00, 16:00, 18:00, 20:00, 22:00, 00:00
+    # Quiet hours 01:00–08:00 Tehran are skipped in BOTH cron and Python code.
+    - cron: "30 4,6,8,10,12,14,16,18,20 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (check & report without posting to Telegram)"
+        type: boolean
+        default: false
+      target_channel:
+        description: "Optional single destination @username (empty = all enabled)"
+        type: string
+        default: ""
+      ignore_inactivity:
+        description: "Bypass 4-hour inactivity check (force candidate pick)"
+        type: boolean
+        default: false
+      ignore_quiet_hours:
+        description: "Allow manual run during 01:00–08:00 Tehran quiet hours"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: emergency-forwarder
+  cancel-in-progress: false
+
+jobs:
+  forward-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run emergency forwarder
+        env:
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+          TELEGRAM_SESSION_STRING: ${{ secrets.TELEGRAM_SESSION_STRING }}
+          SOURCE_DARKOOB: ${{ secrets.SOURCE_DARKOOB }}
+          EXTRA_SECRETS_JSON: ${{ secrets.EXTRA_SECRETS_JSON }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          TARGET_CHANNEL: ${{ inputs.target_channel || '' }}
+          IGNORE_INACTIVITY: ${{ inputs.ignore_inactivity || 'false' }}
+          IGNORE_QUIET_HOURS: ${{ inputs.ignore_quiet_hours || 'false' }}
+        run: |
+          args=(--trigger "${GITHUB_EVENT_NAME}")
+          if [ "${DRY_RUN}" = "true" ]; then args+=(--dry-run); fi
+          if [ -n "${TARGET_CHANNEL}" ]; then args+=(--target-channel "${TARGET_CHANNEL}"); fi
+          if [ "${IGNORE_INACTIVITY}" = "true" ]; then args+=(--ignore-inactivity); fi
+          if [ "${IGNORE_QUIET_HOURS}" = "true" ]; then args+=(--ignore-quiet-hours); fi
+          python -m src.runner "${args[@]}"
+
+      - name: Commit telemetry & state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json data/status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(telemetry): update forwarder status [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi

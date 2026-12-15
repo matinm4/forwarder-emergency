@@ -1,0 +1,145 @@
+{
+  "settings": {
+    "timezone": "Asia/Tehran",
+    "inactivity_hours": 4.0,
+    "quiet_hours_start": 1,
+    "quiet_hours_end": 8,
+    "max_source_age_hours": 24.0,
+    "source_fetch_limit": 15,
+    "max_media_mb": 45.0,
+    "ad_score_threshold": 50,
+    "reject_forwarded": true,
+    "strict_greeting_reject": false,
+    "auto_join_invites": true,
+    "extra_ad_keywords": [],
+    "allowed_domains": [
+      "github.com",
+      "huggingface.co",
+      "arxiv.org",
+      "openai.com",
+      "anthropic.com",
+      "blog.google",
+      "deepmind.google",
+      "store.steampowered.com",
+      "ign.com",
+      "gamespot.com",
+      "pcgamer.com",
+      "coindesk.com",
+      "cointelegraph.com",
+      "coinmarketcap.com",
+      "tradingview.com",
+      "reuters.com",
+      "bloomberg.com",
+      "techcrunch.com",
+      "theverge.com",
+      "youtu.be",
+      "youtube.com"
+    ]
+  },
+  "channels": [
+    {
+      "id": "digipashm",
+      "username": "@DigiPashm",
+      "title": "دیجی‌پشم — طنز و مثبت ۱۸+",
+      "category": "humor_18",
+      "enabled": true,
+      "inactivity_hours": null,
+      "allowed_media": ["text", "photo", "video", "gif", "album"],
+      "sources": [
+        {"target": "@ChizBergerz", "label": "چیزبرگرز", "aliases": [], "enabled": true},
+        {"target": "@badgram", "label": "بدگرام", "aliases": [], "enabled": true},
+        {"target": "$SECRET:SOURCE_DARKOOB", "label": "دارکوب", "aliases": ["دارکوب"], "enabled": true}
+      ],
+      "footers": [
+        "😂 بقیه سم‌ها اینجاست 👇\n@DigiPashm",
+        "💀 تا پشمات نریخته عضو شو:\n@DigiPashm",
+        "🔥 خنده‌های بی‌پرده فقط اینجا:\n@DigiPashm",
+        "🗿 دوز روزانه سم و طنز:\n@DigiPashm"
+      ]
+    },
+    {
+      "id": "persitweet",
+      "username": "@PersiTweet",
+      "title": "پرسی‌توییت — طنز و پیام طنز",
+      "category": "humor_tweet",
+      "enabled": true,
+      "inactivity_hours": null,
+      "allowed_media": ["text", "photo", "video", "gif", "album"],
+      "sources": [
+        {"target": "@OfficialPersiaTwiter", "label": "پرشیا توییتر", "aliases": [], "enabled": true},
+        {"target": "@TweetyChannel", "label": "توییتی چنل", "aliases": [], "enabled": true},
+        {"target": "@Mozkhrfats", "label": "مزخرفات", "aliases": [], "enabled": true},
+        {"target": "@ChizBergerz", "label": "چیزبرگرز", "aliases": [], "enabled": true},
+        {"target": "@badgram", "label": "بدگرام", "aliases": [], "enabled": true}
+      ],
+      "footers": [
+        "🐦 توییت‌های ناب فارسی اینجاست:\n@PersiTweet",
+        "✍️ بهترین توییت‌های روز رو اینجا بخون:\n@PersiTweet",
+        "😄 حال خوب با توییت‌های فارسی:\n@PersiTweet",
+        "📌 گلچین توییت‌های روز:\n@PersiTweet"
+      ]
+    },
+    {
+      "id": "gameglitchir",
+      "username": "@GameGlitchIR",
+      "title": "BadGameNews — اخبار گیم",
+      "category": "gaming",
+      "enabled": true,
+      "inactivity_hours": null,
+      "allowed_media": ["text", "photo", "video", "gif", "album"],
+      "sources": [
+        {"target": "@gamebadnews", "label": "گیم بد نیوز", "aliases": [], "enabled": true},
+        {"target": "@Games_DL", "label": "گیمز دی‌ال", "aliases": [], "enabled": true}
+      ],
+      "footers": [
+        "🎮 تازه‌ترین اخبار دنیای گیم:\n@GameGlitchIR",
+        "🕹️ نبض خبرهای گیم و گیمینگ:\n@GameGlitchIR",
+        "⚡ آپدیت لحظه‌ای دنیای بازی‌ها:\n@GameGlitchIR",
+        "🔥 همه چیز از دنیای گیم:\n@GameGlitchIR"
+      ]
+    },
+    {
+      "id": "cryptonabze",
+      "username": "@CryptoNabze",
+      "title": "نبض کریپتو — اخبار کریپتو",
+      "category": "crypto",
+      "enabled": true,
+      "inactivity_hours": null,
+      "allowed_media": ["text", "photo", "video", "gif", "album"],
+      "sources": [
+        {"target": "@arz_jo", "label": "ارزجو", "aliases": [], "enabled": true},
+        {"target": "@mihanblockchain", "label": "میهن بلاکچین", "aliases": [], "enabled": true},
+        {"target": "@ramzarznews", "label": "رمزارز نیوز", "aliases": [], "enabled": true}
+      ],
+      "footers": [
+        "📈 نبض لحظه‌ای بازار رمزارز:\n@CryptoNabze",
+        "🪙 تازه‌ترین خبرهای کریپتو و بیت‌کوین:\n@CryptoNabze",
+        "⚡ رصد فوری بازار ارزهای دیجیتال:\n@CryptoNabze",
+        "🌐 اخبار مهم دنیای بلاکچین و کریپتو:\n@CryptoNabze"
+      ]
+    },
+    {
+      "id": "matin_work",
+      "username": "@Matin_Work",
+      "title": "متین ورک — هوش مصنوعی و برنامه‌نویسی",
+      "category": "tech_ai",
+      "enabled": true,
+      "inactivity_hours": null,
+      "allowed_media": ["text", "photo", "video", "gif", "album", "document_pdf"],
+      "sources": [
+        {"target": "@MatinSenPaii", "label": "متین سنپای", "aliases": [], "enabled": true},
+        {"target": "@ITSecurityComputer", "label": "امنیت و کامپیوتر", "aliases": [], "enabled": true},
+        {"target": "@Linuxor", "label": "لینوکسور", "aliases": [], "enabled": true},
+        {"target": "@devtwitter", "label": "دِو توییتر", "aliases": [], "enabled": true},
+        {"target": "@AILearnCamp", "label": "کمپ آموزش AI", "aliases": [], "enabled": true},
+        {"target": "@iFutureAI", "label": "آینده هوش مصنوعی", "aliases": [], "enabled": true}
+      ],
+      "footers": [
+        "🤖 تازه‌های هوش مصنوعی و برنامه‌نویسی:\n@Matin_Work",
+        "💻 دنیای کد، لینوکس و AI:\n@Matin_Work",
+        "⚡ اخبار و ابزارهای هوش مصنوعی و تک:\n@Matin_Work",
+        "🧠 هر روز یک قدم جلوتر در دنیای فناوری:\n@Matin_Work"
+      ]
+    }
+  ]
+}
