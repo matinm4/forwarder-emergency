@@ -61,7 +61,7 @@ def test_rejects_footer_missing_or_duplicating_destination_username():
 
 
 def test_resolve_source_target_from_secret_env(monkeypatch):
-    monkeypatch.setenv("SOURCE_DARKOOB", "https://t.me/+FakeHash999")
+    monkeypatch.setenv("SOURCE_DARKOOB", "\ufeffhttps://t.me/+FakeHash999\n")
     assert resolve_source_target("$SECRET:SOURCE_DARKOOB") == "https://t.me/+FakeHash999"
     assert resolve_source_target("@badgram") == "@badgram"
     monkeypatch.delenv("SOURCE_DARKOOB", raising=False)

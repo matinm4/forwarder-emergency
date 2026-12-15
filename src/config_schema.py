@@ -188,7 +188,7 @@ def resolve_source_target(target: str) -> str | None:
     target = target.strip()
     if target.startswith("$SECRET:"):
         var_name = target.split(":", 1)[1].strip()
-        val = os.environ.get(var_name, "").strip()
+        val = os.environ.get(var_name, "").lstrip("\ufeff").strip()
         return val or None
     return target
 

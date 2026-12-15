@@ -509,9 +509,9 @@ async def _main_async(args: argparse.Namespace) -> int:
     load_dotenv_if_present()
     cfg = load_config(args.config)
 
-    api_id_raw = os.environ.get("TELEGRAM_API_ID", "").strip()
-    api_hash = os.environ.get("TELEGRAM_API_HASH", "").strip()
-    session_str = os.environ.get("TELEGRAM_SESSION_STRING", "").strip()
+    api_id_raw = os.environ.get("TELEGRAM_API_ID", "").lstrip("\ufeff").strip()
+    api_hash = os.environ.get("TELEGRAM_API_HASH", "").lstrip("\ufeff").strip()
+    session_str = os.environ.get("TELEGRAM_SESSION_STRING", "").lstrip("\ufeff").strip()
     if not (api_id_raw and api_hash and session_str):
         raise SystemExit(
             "Missing required secrets: TELEGRAM_API_ID, TELEGRAM_API_HASH, TELEGRAM_SESSION_STRING"
