@@ -1,7 +1,173 @@
 {
-  "last_run": null,
-  "channels": {},
+  "last_run": {
+    "timestamp_tehran": "2026-12-15T20:11:52+03:30",
+    "timestamp_utc": "2026-12-15T16:41:52+00:00",
+    "trigger": "workflow_dispatch",
+    "dry_run": true,
+    "quiet_hours_skipped": false,
+    "next_scheduled_tehran": "2026-12-15T22:00:00+03:30",
+    "duration_sec": 10.49,
+    "checked": 5,
+    "posted": 0,
+    "healthy": 0,
+    "rejected_candidates": 0,
+    "errors": 0
+  },
+  "channels": {
+    "@DigiPashm": {
+      "id": "digipashm",
+      "username": "@DigiPashm",
+      "title": "دیجی‌پشم — طنز و مثبت ۱۸+",
+      "category": "humor_18",
+      "enabled": true,
+      "inactivity_limit_hours": 4.0,
+      "last_post_at_tehran": "2026-12-13T00:05:15+03:30",
+      "hours_since_last_post": 68.11,
+      "sources_count": 3,
+      "total_bot_posts": 0,
+      "signatures_enabled": false,
+      "warnings": [],
+      "last_error": null,
+      "checked_at_tehran": "2026-12-15T20:11:52+03:30",
+      "status": "dry_run_ready",
+      "dry_run_candidate": {
+        "timestamp_tehran": "2026-12-15T20:11:52+03:30",
+        "dest": "@DigiPashm",
+        "source_label": "چیزبرگرز",
+        "media_type": "photo",
+        "ad_score": 0,
+        "footer_index": 0,
+        "dry_run": true,
+        "preview": "خردوغان زنشو شبیه دروازه‌بان فوتبال دستی کرده و برده آمریکا😂😂 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
+      }
+    },
+    "@PersiTweet": {
+      "id": "persitweet",
+      "username": "@PersiTweet",
+      "title": "پرسی‌توییت — طنز و پیام طنز",
+      "category": "humor_tweet",
+      "enabled": true,
+      "inactivity_limit_hours": 4.0,
+      "last_post_at_tehran": "2026-12-12T23:02:26+03:30",
+      "hours_since_last_post": 69.16,
+      "sources_count": 5,
+      "total_bot_posts": 0,
+      "signatures_enabled": false,
+      "warnings": [],
+      "last_error": null,
+      "checked_at_tehran": "2026-12-15T20:11:52+03:30",
+      "status": "dry_run_ready",
+      "dry_run_candidate": {
+        "timestamp_tehran": "2026-12-15T20:11:52+03:30",
+        "dest": "@PersiTweet",
+        "source_label": "پرشیا توییتر",
+        "media_type": "text",
+        "ad_score": 0,
+        "footer_index": 0,
+        "dry_run": true,
+        "preview": "کف پمپ بنزین، بنزین ریخته بود، لیز خوردم و یه ۱۸۰ تمیز زدم و همه تشویقم کردن :))))) شانس آوردم دقیقا ۱۰ دقیقه بعد کلاس یوگام بود • Negin • 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
+      }
+    },
+    "@GameGlitchIR": {
+      "id": "gameglitchir",
+      "username": "@GameGlitchIR",
+      "title": "BadGameNews — اخبار گیم",
+      "category": "gaming",
+      "enabled": true,
+      "inactivity_limit_hours": 4.0,
+      "last_post_at_tehran": "2026-12-13T00:34:46+03:30",
+      "hours_since_last_post": 67.62,
+      "sources_count": 2,
+      "total_bot_posts": 0,
+      "signatures_enabled": false,
+      "warnings": [],
+      "last_error": null,
+      "checked_at_tehran": "2026-12-15T20:11:52+03:30",
+      "status": "dry_run_ready",
+      "dry_run_candidate": {
+        "timestamp_tehran": "2026-12-15T20:11:52+03:30",
+        "dest": "@GameGlitchIR",
+        "source_label": "گیمز دی‌ال",
+        "media_type": "album",
+        "ad_score": 45,
+        "footer_index": 0,
+        "dry_run": true,
+        "preview": "🐺 جزئیات جدیدی از نقش گرالت👨‍🦳 تو 😼The Witcher 4 منتشر شد!🐾 🐺 متاسفانه گرالت 👨‍🦳 شخصیت قابل‌بازی نخواهد بود، اما نقش مهمی در داستان داره و قراره به سیری😍 در مسیر ویچر شدن کمک کنه. ⚫️ داستان اصلیِ سه‌گانه جدید، روی سیری👩…"
+      }
+    },
+    "@CryptoNabze": {
+      "id": "cryptonabze",
+      "username": "@CryptoNabze",
+      "title": "نبض کریپتو — اخبار کریپتو",
+      "category": "crypto",
+      "enabled": true,
+      "inactivity_limit_hours": 4.0,
+      "last_post_at_tehran": "2026-12-12T23:31:08+03:30",
+      "hours_since_last_post": 68.68,
+      "sources_count": 3,
+      "total_bot_posts": 0,
+      "signatures_enabled": false,
+      "warnings": [],
+      "last_error": null,
+      "checked_at_tehran": "2026-12-15T20:11:52+03:30",
+      "status": "dry_run_ready",
+      "dry_run_candidate": {
+        "timestamp_tehran": "2026-12-15T20:11:52+03:30",
+        "dest": "@CryptoNabze",
+        "source_label": "ارزجو",
+        "media_type": "photo",
+        "ad_score": 0,
+        "footer_index": 0,
+        "dry_run": true,
+        "preview": "☄️شرکت Strive میزان سود تقسیمی سهام SATA را به 13.5 درصد افزایش داد، در حالی که قیمت سهام 32 درصد کمتر از ارزش اسمی خود معامله می‌شود. #Strive 📈 نبض لحظه‌ای بازار رمزارز: @CryptoNabze"
+      }
+    },
+    "@Matin_Work": {
+      "id": "matin_work",
+      "username": "@Matin_Work",
+      "title": "متین ورک — هوش مصنوعی و برنامه‌نویسی",
+      "category": "tech_ai",
+      "enabled": true,
+      "inactivity_limit_hours": 4.0,
+      "last_post_at_tehran": "2026-12-15T20:00:47+03:30",
+      "hours_since_last_post": 0.18,
+      "sources_count": 6,
+      "total_bot_posts": 0,
+      "signatures_enabled": true,
+      "warnings": [
+        "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
+      ],
+      "last_error": null,
+      "checked_at_tehran": "2026-12-15T20:11:52+03:30",
+      "status": "dry_run_ready",
+      "dry_run_candidate": {
+        "timestamp_tehran": "2026-12-15T20:11:52+03:30",
+        "dest": "@Matin_Work",
+        "source_label": "کمپ آموزش AI",
+        "media_type": "text",
+        "ad_score": 0,
+        "footer_index": 0,
+        "dry_run": true,
+        "preview": "⭕️ ۱۶ پروژه متن‌باز برای تبدیل Antigravity به یک استودیوی هوش مصنوعی ✍ ترکیب Antigravity، Gemini و Nano Banana می‌تواند فراتر از یک چت‌بات عمل کند. این ۱۶ پروژه قابلیت‌هایی مثل توسعه نرم‌افزار، ساخت بازی، طراحی سه‌بعدی،…"
+      }
+    }
+  },
   "recent_posts": [],
   "recent_rejections": [],
-  "run_history": []
+  "run_history": [
+    {
+      "timestamp_tehran": "2026-12-15T20:11:52+03:30",
+      "timestamp_utc": "2026-12-15T16:41:52+00:00",
+      "trigger": "workflow_dispatch",
+      "dry_run": true,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-15T22:00:00+03:30",
+      "duration_sec": 10.49,
+      "checked": 5,
+      "posted": 0,
+      "healthy": 0,
+      "rejected_candidates": 0,
+      "errors": 0
+    }
+  ]
 }
