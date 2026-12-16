@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-16T12:15:16+03:30",
-    "timestamp_utc": "2026-12-16T08:45:16+00:00",
+    "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+    "timestamp_utc": "2026-12-16T19:59:18+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-16T14:00:00+03:30",
-    "duration_sec": 89.32,
+    "next_scheduled_tehran": "2026-12-17T00:00:00+03:30",
+    "duration_sec": 35.15,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 3,
+    "rejected_candidates": 1,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T12:15:16+03:30",
+      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 1,
+      "total_bot_posts": 2,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T12:15:16+03:30",
+      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T12:15:16+03:30",
+        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
         "dest": "@DigiPashm",
         "source_label": "بدگرام",
-        "media_type": "video",
+        "media_type": "album",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1646,
-        "msg_url": "https://t.me/DigiPashm/1646",
+        "footer_index": 1,
+        "msg_id": 1647,
+        "msg_url": "https://t.me/DigiPashm/1647",
         "dry_run": false,
-        "preview": "یه زوج به اسم علی و نازنین باهم رفتن توی کلاس آنلاین و این صحنه‌هارو حلق کردن: 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
+        "preview": "🔴 جدیدا یه بازی ساخته شده که شما در نقش یکی از نیروهای معترض و مخالف حکومت هستین؛ موافقین نظام و بسیجی‌ها، آخوندها و... مثل زامبی به سمت شما حمله‌ور میشن و شما باید اونارو بکشین! هر چه به مراحل بالاتری برین، با سران بال…"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T12:15:16+03:30",
+      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 1,
+      "total_bot_posts": 2,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T12:15:16+03:30",
+      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T12:15:16+03:30",
+        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
-        "media_type": "video",
+        "media_type": "text",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1930,
-        "msg_url": "https://t.me/PersiTweet/1930",
+        "footer_index": 1,
+        "msg_id": 1931,
+        "msg_url": "https://t.me/PersiTweet/1931",
         "dry_run": false,
-        "preview": "دیشب صداوسیما واسه اولین بار به مردم nude داد : + نام سریال : «نسخه آزمایشی» | 1991 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
+        "preview": "دمتون گرم که شرکت کردید 🔥 ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T12:15:16+03:30",
+      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 1,
+      "total_bot_posts": 2,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T12:15:16+03:30",
+      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T12:15:16+03:30",
+        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
         "dest": "@GameGlitchIR",
-        "source_label": "گیم بد نیوز",
+        "source_label": "گیمز دی‌ال",
         "media_type": "video",
-        "ad_score": 10,
-        "footer_index": 0,
-        "msg_id": 336,
-        "msg_url": "https://t.me/GameGlitchIR/336",
+        "ad_score": 45,
+        "footer_index": 1,
+        "msg_id": 337,
+        "msg_url": "https://t.me/GameGlitchIR/337",
         "dry_run": false,
-        "preview": "لحظاتی در کنار اسطوره: ❤️ پایین ترین قیمت GTA VI | نوبیکس شاپ 🎈 #Pennywise 💀 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
+        "preview": "❤️ گوتی که نشد، ولی اگه جایزه \"بهترین اسکن کف پا\" و \"بهترین بازی فوت فتیشی\" توی گیم اواردز وجود داشت قطعا RE9: Requiem برنده اونها میشد😆 ◀️ری اکشن \"😏\" زیر پست فراموش نشه!! 🏪خرید قانونی بازی های Playstation 🟣#ResidentEvi…"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T12:15:16+03:30",
+      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 1,
+      "total_bot_posts": 2,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T12:15:16+03:30",
+      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T12:15:16+03:30",
+        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
         "dest": "@CryptoNabze",
-        "source_label": "رمزارز نیوز",
+        "source_label": "ارزجو",
         "media_type": "photo",
-        "ad_score": 35,
-        "footer_index": 0,
-        "msg_id": 14494,
-        "msg_url": "https://t.me/CryptoNabze/14494",
+        "ad_score": 0,
+        "footer_index": 1,
+        "msg_id": 14495,
+        "msg_url": "https://t.me/CryptoNabze/14495",
         "dry_run": false,
-        "preview": "🔴 یک قدم مهم برای محافظت از بیت‌کوین در برابر کامپیوترهای کوانتومی! چارچوب امضای دیجیتال پساکوانتومی SHRINCS رسماً شماره پیشنهادی BIP-363 را در فرایند توسعه بیت‌کوین دریافت کرد. این چارچوب با هدف تقویت امنیت امضاهای دیج…"
+        "preview": "💰 دیوار خرید 40 هزار دلاری #بیتکوین، بزرگ‌ترین دیوار خرید طی 4 ماه اخیر است. 🗣 هرچه قیمت #بیتکوین بیشتر کاهش می‌یابد، نهادهای بزرگ تمایل بیشتری به ثبت سفارش خرید در قیمت‌های پایین‌تر نشان می‌دهند. این دیوار خرید، قوی‌تر…"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T12:15:16+03:30",
+      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 1,
+      "total_bot_posts": 2,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T12:15:16+03:30",
+      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T12:15:16+03:30",
+        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
         "dest": "@Matin_Work",
-        "source_label": "لینوکسور",
-        "media_type": "video",
+        "source_label": "امنیت و کامپیوتر",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1175,
-        "msg_url": "https://t.me/Matin_Work/1175",
+        "footer_index": 1,
+        "msg_id": 1176,
+        "msg_url": "https://t.me/Matin_Work/1176",
         "dry_run": false,
-        "preview": "تصور کن یه داشبورد داری که تعداد سفارش‌ها، موجودی انبار یا لایک‌های پست‌ها رو نشون می‌ده. هر بار که اطلاعات دیتابیس تغییر می‌کنه، مجبور نباشی دوباره Query اجرا کنی یا با Polling هر چند ثانیه دیتابیس رو چک کنی. Kyber دقی…"
+        "preview": "برخی از گوشی‌های پرچمدار 2027 با رم دست‌دوم ساخته می شوند! ‏📱 کمبود و گرانی حافظه حالا سازندگان گوشی‌های هوشمند را به راهکاری عجیب رسانده است: جداسازی رم از گوشی‌های قدیمی، بازسازی اتصالات آن و استفاده مجدد از تراشه در …"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "album",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1647,
+      "msg_url": "https://t.me/DigiPashm/1647",
+      "dry_run": false,
+      "preview": "🔴 جدیدا یه بازی ساخته شده که شما در نقش یکی از نیروهای معترض و مخالف حکومت هستین؛ موافقین نظام و بسیجی‌ها، آخوندها و... مثل زامبی به سمت شما حمله‌ور میشن و شما باید اونارو بکشین! هر چه به مراحل بالاتری برین، با سران بال…"
+    },
+    {
+      "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1931,
+      "msg_url": "https://t.me/PersiTweet/1931",
+      "dry_run": false,
+      "preview": "دمتون گرم که شرکت کردید 🔥 ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "video",
+      "ad_score": 45,
+      "footer_index": 1,
+      "msg_id": 337,
+      "msg_url": "https://t.me/GameGlitchIR/337",
+      "dry_run": false,
+      "preview": "❤️ گوتی که نشد، ولی اگه جایزه \"بهترین اسکن کف پا\" و \"بهترین بازی فوت فتیشی\" توی گیم اواردز وجود داشت قطعا RE9: Requiem برنده اونها میشد😆 ◀️ری اکشن \"😏\" زیر پست فراموش نشه!! 🏪خرید قانونی بازی های Playstation 🟣#ResidentEvi…"
+    },
+    {
+      "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 14495,
+      "msg_url": "https://t.me/CryptoNabze/14495",
+      "dry_run": false,
+      "preview": "💰 دیوار خرید 40 هزار دلاری #بیتکوین، بزرگ‌ترین دیوار خرید طی 4 ماه اخیر است. 🗣 هرچه قیمت #بیتکوین بیشتر کاهش می‌یابد، نهادهای بزرگ تمایل بیشتری به ثبت سفارش خرید در قیمت‌های پایین‌تر نشان می‌دهند. این دیوار خرید، قوی‌تر…"
+    },
+    {
+      "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "امنیت و کامپیوتر",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1176,
+      "msg_url": "https://t.me/Matin_Work/1176",
+      "dry_run": false,
+      "preview": "برخی از گوشی‌های پرچمدار 2027 با رم دست‌دوم ساخته می شوند! ‏📱 کمبود و گرانی حافظه حالا سازندگان گوشی‌های هوشمند را به راهکاری عجیب رسانده است: جداسازی رم از گوشی‌های قدیمی، بازسازی اتصالات آن و استفاده مجدد از تراشه در …"
+    },
     {
       "timestamp_tehran": "2026-12-16T12:15:16+03:30",
       "dest": "@DigiPashm",
@@ -226,6 +286,19 @@
   ],
   "recent_rejections": [
     {
+      "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 60,
+      "reasons": [
+        "منشن کانال/آیدی دیگر @alipost12 (+35)",
+        "عبارات دعوت/فروش (پی وی) (+25)"
+      ],
+      "snippet": "🏆 نفر اول کوییز برای دریافت جایزه به پی‌وی @alipost12 پیام بده! 🎁"
+    },
+    {
       "timestamp_tehran": "2026-12-16T12:15:16+03:30",
       "dest": "@DigiPashm",
       "source_label": "دارکوب",
@@ -263,6 +336,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+      "timestamp_utc": "2026-12-16T19:59:18+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-17T00:00:00+03:30",
+      "duration_sec": 35.15,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 1,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-16T12:15:16+03:30",
       "timestamp_utc": "2026-12-16T08:45:16+00:00",
