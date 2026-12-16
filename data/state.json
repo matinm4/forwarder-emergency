@@ -1,5 +1,23 @@
 {
-  "posted_keys": {},
-  "content_hashes": {},
-  "last_footer_index": {}
+  "posted_keys": {
+    "@badgram:m:52919": "2026-12-16T08:45:16+00:00",
+    "@tweetychannel:m:482149": "2026-12-16T08:45:16+00:00",
+    "@gamebadnews:m:52574": "2026-12-16T08:45:16+00:00",
+    "@ramzarznews:m:15825": "2026-12-16T08:45:16+00:00",
+    "@linuxor:m:6663": "2026-12-16T08:45:16+00:00"
+  },
+  "content_hashes": {
+    "8c25048febc3c49c57d0f113": "2026-12-16T08:45:16+00:00",
+    "290f0cb47a1206581f509b12": "2026-12-16T08:45:16+00:00",
+    "9289ab764fadd6da7925bba6": "2026-12-16T08:45:16+00:00",
+    "b493ad291cf6289e222476b0": "2026-12-16T08:45:16+00:00",
+    "8edfe6057351b378774c8ef4": "2026-12-16T08:45:16+00:00"
+  },
+  "last_footer_index": {
+    "@DigiPashm": 0,
+    "@PersiTweet": 0,
+    "@GameGlitchIR": 0,
+    "@CryptoNabze": 0,
+    "@Matin_Work": 0
+  }
 }
