@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-17T04:59:46+03:30",
-    "timestamp_utc": "2026-12-17T01:29:46+00:00",
+    "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+    "timestamp_utc": "2026-12-17T11:08:00+00:00",
     "trigger": "schedule",
     "dry_run": false,
-    "quiet_hours_skipped": true,
-    "next_scheduled_tehran": "2026-12-17T08:00:00+03:30",
-    "duration_sec": 0.0,
-    "checked": 0,
-    "posted": 0,
+    "quiet_hours_skipped": false,
+    "next_scheduled_tehran": "2026-12-17T16:00:00+03:30",
+    "duration_sec": 9.64,
+    "checked": 5,
+    "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 0,
+    "rejected_candidates": 8,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
+      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 2,
+      "total_bot_posts": 3,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
+      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
         "dest": "@DigiPashm",
         "source_label": "بدگرام",
-        "media_type": "album",
+        "media_type": "text",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1647,
-        "msg_url": "https://t.me/DigiPashm/1647",
+        "footer_index": 2,
+        "msg_id": 1650,
+        "msg_url": "https://t.me/DigiPashm/1650",
         "dry_run": false,
-        "preview": "🔴 جدیدا یه بازی ساخته شده که شما در نقش یکی از نیروهای معترض و مخالف حکومت هستین؛ موافقین نظام و بسیجی‌ها، آخوندها و... مثل زامبی به سمت شما حمله‌ور میشن و شما باید اونارو بکشین! هر چه به مراحل بالاتری برین، با سران بال…"
+        "preview": "هوا هوای زیرپا گذاشتن تمام شئونات اخلاقیه. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
+      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 2,
+      "total_bot_posts": 3,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
+      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1931,
-        "msg_url": "https://t.me/PersiTweet/1931",
+        "footer_index": 2,
+        "msg_id": 1932,
+        "msg_url": "https://t.me/PersiTweet/1932",
         "dry_run": false,
-        "preview": "دمتون گرم که شرکت کردید 🔥 ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
+        "preview": "مملکتی که حقوق مردمش به ۷۰ دلار رسیده یعنی 12*70*30=25,200 دلار کل عمر یک نفر در صورتی که شغل پیدا کند 25 هزار دلار قیمت گذاری میشود عمر و وقت و زندگی بی ارزش‌ترین چیز در اینجاست آدم در اینجا مفت است | Thor marvel 😄 حال…"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
+      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 2,
+      "total_bot_posts": 3,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
+      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
-        "media_type": "video",
+        "media_type": "photo",
         "ad_score": 45,
-        "footer_index": 1,
-        "msg_id": 337,
-        "msg_url": "https://t.me/GameGlitchIR/337",
+        "footer_index": 2,
+        "msg_id": 338,
+        "msg_url": "https://t.me/GameGlitchIR/338",
         "dry_run": false,
-        "preview": "❤️ گوتی که نشد، ولی اگه جایزه \"بهترین اسکن کف پا\" و \"بهترین بازی فوت فتیشی\" توی گیم اواردز وجود داشت قطعا RE9: Requiem برنده اونها میشد😆 ◀️ری اکشن \"😏\" زیر پست فراموش نشه!! 🏪خرید قانونی بازی های Playstation 🟣#ResidentEvi…"
+        "preview": "😺😼 هایپ The Witcher IV تمومی نداره ثبت 2 میلیون ویش لیست فقط تنها چند روز بعد انتشار تریلر😏 ❤️ بازی ویچر 4 تا اینجای کار: دریافت جایزه «موردانتظارترین بازی سال» در مراسم گیم اواردز صدرنشینی جدول فعال‌ترین ویش‌لیست‌های ا…"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
+      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 2,
+      "total_bot_posts": 3,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
+      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
         "dest": "@CryptoNabze",
         "source_label": "ارزجو",
-        "media_type": "photo",
+        "media_type": "text",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 14495,
-        "msg_url": "https://t.me/CryptoNabze/14495",
+        "footer_index": 2,
+        "msg_id": 14496,
+        "msg_url": "https://t.me/CryptoNabze/14496",
         "dry_run": false,
-        "preview": "💰 دیوار خرید 40 هزار دلاری #بیتکوین، بزرگ‌ترین دیوار خرید طی 4 ماه اخیر است. 🗣 هرچه قیمت #بیتکوین بیشتر کاهش می‌یابد، نهادهای بزرگ تمایل بیشتری به ثبت سفارش خرید در قیمت‌های پایین‌تر نشان می‌دهند. این دیوار خرید، قوی‌تر…"
+        "preview": "🔴 خروج 7.83 میلیارد دلار سرمایه از ETFهای اسپات بیت‌کوین از ابتدای نوامبر! صندوق‌های قابل معامله بیت‌کوین با موج سنگین خروج سرمایه مواجه شده‌اند؛ نشانه‌ای از کاهش تقاضای سرمایه‌گذاران نهادی در بازار. #Bitcoin #BTC #ETF …"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-16T23:29:18+03:30",
+      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 2,
+      "total_bot_posts": 3,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-16T23:29:18+03:30",
+      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-16T23:29:18+03:30",
+        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
         "dest": "@Matin_Work",
         "source_label": "امنیت و کامپیوتر",
-        "media_type": "photo",
+        "media_type": "gif",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1176,
-        "msg_url": "https://t.me/Matin_Work/1176",
+        "footer_index": 2,
+        "msg_id": 1178,
+        "msg_url": "https://t.me/Matin_Work/1178",
         "dry_run": false,
-        "preview": "برخی از گوشی‌های پرچمدار 2027 با رم دست‌دوم ساخته می شوند! ‏📱 کمبود و گرانی حافظه حالا سازندگان گوشی‌های هوشمند را به راهکاری عجیب رسانده است: جداسازی رم از گوشی‌های قدیمی، بازسازی اتصالات آن و استفاده مجدد از تراشه در …"
+        "preview": "⚡ اخبار و ابزارهای هوش مصنوعی و تک: @Matin_Work"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1650,
+      "msg_url": "https://t.me/DigiPashm/1650",
+      "dry_run": false,
+      "preview": "هوا هوای زیرپا گذاشتن تمام شئونات اخلاقیه. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1932,
+      "msg_url": "https://t.me/PersiTweet/1932",
+      "dry_run": false,
+      "preview": "مملکتی که حقوق مردمش به ۷۰ دلار رسیده یعنی 12*70*30=25,200 دلار کل عمر یک نفر در صورتی که شغل پیدا کند 25 هزار دلار قیمت گذاری میشود عمر و وقت و زندگی بی ارزش‌ترین چیز در اینجاست آدم در اینجا مفت است | Thor marvel 😄 حال…"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "photo",
+      "ad_score": 45,
+      "footer_index": 2,
+      "msg_id": 338,
+      "msg_url": "https://t.me/GameGlitchIR/338",
+      "dry_run": false,
+      "preview": "😺😼 هایپ The Witcher IV تمومی نداره ثبت 2 میلیون ویش لیست فقط تنها چند روز بعد انتشار تریلر😏 ❤️ بازی ویچر 4 تا اینجای کار: دریافت جایزه «موردانتظارترین بازی سال» در مراسم گیم اواردز صدرنشینی جدول فعال‌ترین ویش‌لیست‌های ا…"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 14496,
+      "msg_url": "https://t.me/CryptoNabze/14496",
+      "dry_run": false,
+      "preview": "🔴 خروج 7.83 میلیارد دلار سرمایه از ETFهای اسپات بیت‌کوین از ابتدای نوامبر! صندوق‌های قابل معامله بیت‌کوین با موج سنگین خروج سرمایه مواجه شده‌اند؛ نشانه‌ای از کاهش تقاضای سرمایه‌گذاران نهادی در بازار. #Bitcoin #BTC #ETF …"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "امنیت و کامپیوتر",
+      "media_type": "gif",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1178,
+      "msg_url": "https://t.me/Matin_Work/1178",
+      "dry_run": false,
+      "preview": "⚡ اخبار و ابزارهای هوش مصنوعی و تک: @Matin_Work"
+    },
     {
       "timestamp_tehran": "2026-12-16T23:29:18+03:30",
       "dest": "@DigiPashm",
@@ -286,6 +346,102 @@
   ],
   "recent_rejections": [
     {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف چوچول خوری 😒"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف بکن بکن خالصه 😐"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف لزبین🤩"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "سکس نصف شبی🍒"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "قربون صدقه های تحریکی 😀😀😀"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف مالیدن آلت❤️‍🔥"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف لاپایی 📦"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "gif",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "شرمنده گیفاش یکم زیادی سکسیه و ارضات میکنه😋🙈💜 @GIF-HOT"
+    },
+    {
       "timestamp_tehran": "2026-12-16T23:29:18+03:30",
       "dest": "@PersiTweet",
       "source_label": "توییتی چنل",
@@ -336,6 +492,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+      "timestamp_utc": "2026-12-17T11:08:00+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-17T16:00:00+03:30",
+      "duration_sec": 9.64,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 8,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-17T04:59:46+03:30",
       "timestamp_utc": "2026-12-17T01:29:46+00:00",
