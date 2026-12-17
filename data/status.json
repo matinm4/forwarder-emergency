@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-17T14:38:00+03:30",
-    "timestamp_utc": "2026-12-17T11:08:00+00:00",
+    "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+    "timestamp_utc": "2026-12-17T17:58:58+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-17T16:00:00+03:30",
-    "duration_sec": 9.64,
+    "next_scheduled_tehran": "2026-12-17T22:00:00+03:30",
+    "duration_sec": 35.58,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 8,
+    "rejected_candidates": 5,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
+      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 3,
+      "total_bot_posts": 4,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
+      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
         "dest": "@DigiPashm",
-        "source_label": "بدگرام",
-        "media_type": "text",
+        "source_label": "چیزبرگرز",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1650,
-        "msg_url": "https://t.me/DigiPashm/1650",
+        "footer_index": 3,
+        "msg_id": 1651,
+        "msg_url": "https://t.me/DigiPashm/1651",
         "dry_run": false,
-        "preview": "هوا هوای زیرپا گذاشتن تمام شئونات اخلاقیه. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+        "preview": "🗿 دوز روزانه سم و طنز: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
+      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 3,
+      "total_bot_posts": 4,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
+      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
         "dest": "@PersiTweet",
-        "source_label": "توییتی چنل",
+        "source_label": "پرشیا توییتر",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1932,
-        "msg_url": "https://t.me/PersiTweet/1932",
+        "footer_index": 3,
+        "msg_id": 1933,
+        "msg_url": "https://t.me/PersiTweet/1933",
         "dry_run": false,
-        "preview": "مملکتی که حقوق مردمش به ۷۰ دلار رسیده یعنی 12*70*30=25,200 دلار کل عمر یک نفر در صورتی که شغل پیدا کند 25 هزار دلار قیمت گذاری میشود عمر و وقت و زندگی بی ارزش‌ترین چیز در اینجاست آدم در اینجا مفت است | Thor marvel 😄 حال…"
+        "preview": "فعالیت اصناف کرمان تا ساعت ۲۰ محدود شد 🔹مدیرکل مدیریت بحران استانداری کرمان از اعمال محدودیت زمانی فعالیت واحدهای صنفی این استان از ساعت ۸ صبح تا ۲۰ با هدف مدیریت مصرف انرژی و مقابله با افت دما خبر داد/yjc 》OPT《 📌 گلچین…"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
+      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 3,
+      "total_bot_posts": 4,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
+      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
         "media_type": "photo",
         "ad_score": 45,
-        "footer_index": 2,
-        "msg_id": 338,
-        "msg_url": "https://t.me/GameGlitchIR/338",
+        "footer_index": 3,
+        "msg_id": 339,
+        "msg_url": "https://t.me/GameGlitchIR/339",
         "dry_run": false,
-        "preview": "😺😼 هایپ The Witcher IV تمومی نداره ثبت 2 میلیون ویش لیست فقط تنها چند روز بعد انتشار تریلر😏 ❤️ بازی ویچر 4 تا اینجای کار: دریافت جایزه «موردانتظارترین بازی سال» در مراسم گیم اواردز صدرنشینی جدول فعال‌ترین ویش‌لیست‌های ا…"
+        "preview": "ایران🇮🇷 با ۲.۴ میلیون نفر همجـنسگرا🏳️‍🌈 در رتبه ۱۳ کشورهای دارای بیشترین همجـنسگرا قرار گرفته. 1. 🇮🇳 هند — 38.6 میلیون نفر. 2. 🇨🇳 چین — 37.4 میلیون نفر. 3. 🇺🇸 آمریکا — 9.2 میلیون نفر. 4. 🇮🇩 اندونزی — 7.5 میلیون نفر. 5. …"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
+      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 3,
+      "total_bot_posts": 4,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
+      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
         "dest": "@CryptoNabze",
         "source_label": "ارزجو",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 14496,
-        "msg_url": "https://t.me/CryptoNabze/14496",
+        "footer_index": 3,
+        "msg_id": 14497,
+        "msg_url": "https://t.me/CryptoNabze/14497",
         "dry_run": false,
-        "preview": "🔴 خروج 7.83 میلیارد دلار سرمایه از ETFهای اسپات بیت‌کوین از ابتدای نوامبر! صندوق‌های قابل معامله بیت‌کوین با موج سنگین خروج سرمایه مواجه شده‌اند؛ نشانه‌ای از کاهش تقاضای سرمایه‌گذاران نهادی در بازار. #Bitcoin #BTC #ETF …"
+        "preview": "🚨 آرای موافق در مجلس نمایندگان آمریکا برای لغو وتوی احتمالی ترامپ درباره قانون شفافیت اسناد اپستین (نسخه دوم) از مرز 290 رأی، معادل دوسوم آرای موردنیاز، عبور کرده است. #EpsteinFiles #Trump #USPolitics 🌐 اخبار مهم دنیای …"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T14:38:00+03:30",
+      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 3,
+      "total_bot_posts": 4,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T14:38:00+03:30",
+      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T14:38:00+03:30",
+        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
         "dest": "@Matin_Work",
-        "source_label": "امنیت و کامپیوتر",
-        "media_type": "gif",
+        "source_label": "لینوکسور",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1178,
-        "msg_url": "https://t.me/Matin_Work/1178",
+        "footer_index": 3,
+        "msg_id": 1179,
+        "msg_url": "https://t.me/Matin_Work/1179",
         "dry_run": false,
-        "preview": "⚡ اخبار و ابزارهای هوش مصنوعی و تک: @Matin_Work"
+        "preview": "اسباب بازی های نسل جدید رو ببینید! زمان ما شمشیر پلاستیکی میخریدن واسمون بعد با همون خودمونو کتک میزدن😁 🧠 هر روز یک قدم جلوتر در دنیای فناوری: @Matin_Work"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "چیزبرگرز",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1651,
+      "msg_url": "https://t.me/DigiPashm/1651",
+      "dry_run": false,
+      "preview": "🗿 دوز روزانه سم و طنز: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "پرشیا توییتر",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1933,
+      "msg_url": "https://t.me/PersiTweet/1933",
+      "dry_run": false,
+      "preview": "فعالیت اصناف کرمان تا ساعت ۲۰ محدود شد 🔹مدیرکل مدیریت بحران استانداری کرمان از اعمال محدودیت زمانی فعالیت واحدهای صنفی این استان از ساعت ۸ صبح تا ۲۰ با هدف مدیریت مصرف انرژی و مقابله با افت دما خبر داد/yjc 》OPT《 📌 گلچین…"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "photo",
+      "ad_score": 45,
+      "footer_index": 3,
+      "msg_id": 339,
+      "msg_url": "https://t.me/GameGlitchIR/339",
+      "dry_run": false,
+      "preview": "ایران🇮🇷 با ۲.۴ میلیون نفر همجـنسگرا🏳️‍🌈 در رتبه ۱۳ کشورهای دارای بیشترین همجـنسگرا قرار گرفته. 1. 🇮🇳 هند — 38.6 میلیون نفر. 2. 🇨🇳 چین — 37.4 میلیون نفر. 3. 🇺🇸 آمریکا — 9.2 میلیون نفر. 4. 🇮🇩 اندونزی — 7.5 میلیون نفر. 5. …"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 14497,
+      "msg_url": "https://t.me/CryptoNabze/14497",
+      "dry_run": false,
+      "preview": "🚨 آرای موافق در مجلس نمایندگان آمریکا برای لغو وتوی احتمالی ترامپ درباره قانون شفافیت اسناد اپستین (نسخه دوم) از مرز 290 رأی، معادل دوسوم آرای موردنیاز، عبور کرده است. #EpsteinFiles #Trump #USPolitics 🌐 اخبار مهم دنیای …"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "لینوکسور",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1179,
+      "msg_url": "https://t.me/Matin_Work/1179",
+      "dry_run": false,
+      "preview": "اسباب بازی های نسل جدید رو ببینید! زمان ما شمشیر پلاستیکی میخریدن واسمون بعد با همون خودمونو کتک میزدن😁 🧠 هر روز یک قدم جلوتر در دنیای فناوری: @Matin_Work"
+    },
     {
       "timestamp_tehran": "2026-12-17T14:38:00+03:30",
       "dest": "@DigiPashm",
@@ -346,6 +406,66 @@
   ],
   "recent_rejections": [
     {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "نــود صــورتـی 🍑🍑🥵"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "عکس کون سفید دخترا 🍑"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "عکس کص دخترا 🔞"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "عکس سکسی bdsm : 🍑🍑🍑"
+    },
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "عکس کص تراز : 🍑🍑🍑"
+    },
+    {
       "timestamp_tehran": "2026-12-17T14:38:00+03:30",
       "dest": "@DigiPashm",
       "source_label": "دارکوب",
@@ -492,6 +612,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+      "timestamp_utc": "2026-12-17T17:58:58+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-17T22:00:00+03:30",
+      "duration_sec": 35.58,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 5,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-17T14:38:00+03:30",
       "timestamp_utc": "2026-12-17T11:08:00+00:00",
