@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-    "timestamp_utc": "2026-12-18T10:41:59+00:00",
+    "timestamp_tehran": "2026-12-18T21:16:52+03:30",
+    "timestamp_utc": "2026-12-18T17:46:52+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-18T16:00:00+03:30",
-    "duration_sec": 14.27,
+    "next_scheduled_tehran": "2026-12-18T22:00:00+03:30",
+    "duration_sec": 1.26,
     "checked": 5,
-    "posted": 5,
-    "healthy": 0,
-    "rejected_candidates": 15,
+    "posted": 0,
+    "healthy": 5,
+    "rejected_candidates": 0,
     "errors": 0
   },
   "channels": {
@@ -21,27 +21,15 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
-      "hours_since_last_post": 0.0,
+      "last_post_at_tehran": "2026-12-18T21:02:14+03:30",
+      "hours_since_last_post": 0.24,
       "sources_count": 3,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
-      "status": "posted",
-      "last_bot_post": {
-        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-        "dest": "@DigiPashm",
-        "source_label": "بدگرام",
-        "media_type": "gif",
-        "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1652,
-        "msg_url": "https://t.me/DigiPashm/1652",
-        "dry_run": false,
-        "preview": "پول ددی نیست، پول سود سهام عدالته. کسایی که سبد اولیه ۴۵۲ هزار تومنی داشتن: ۱ میلیون و ۲۶۸ هزار سود گرفتن. کسایی که سبد اولیه ۴۹۲ هزار تومنی داشتن: ۱ میلیون و ۲۷۰ هزار سود گرفتن. کسایی که سید اولیه ۵۳۲ هزار تومنی داشتن:…"
-      }
+      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "status": "healthy"
     },
     "@PersiTweet": {
       "id": "persitweet",
@@ -50,27 +38,15 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
-      "hours_since_last_post": 0.0,
+      "last_post_at_tehran": "2026-12-18T20:01:27+03:30",
+      "hours_since_last_post": 1.26,
       "sources_count": 5,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
-      "status": "posted",
-      "last_bot_post": {
-        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-        "dest": "@PersiTweet",
-        "source_label": "پرشیا توییتر",
-        "media_type": "text",
-        "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1934,
-        "msg_url": "https://t.me/PersiTweet/1934",
-        "dry_run": false,
-        "preview": "اون لحظه تو حموم که باید آب داغو ببندی و بری سراغ زندگی رو واقعا دوست ندارم. 》Mohamad《 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
-      }
+      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "status": "healthy"
     },
     "@GameGlitchIR": {
       "id": "gameglitchir",
@@ -79,27 +55,15 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
-      "hours_since_last_post": 0.0,
+      "last_post_at_tehran": "2026-12-18T19:31:23+03:30",
+      "hours_since_last_post": 1.76,
       "sources_count": 2,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
-      "status": "posted",
-      "last_bot_post": {
-        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-        "dest": "@GameGlitchIR",
-        "source_label": "گیمز دی‌ال",
-        "media_type": "photo",
-        "ad_score": 45,
-        "footer_index": 0,
-        "msg_id": 340,
-        "msg_url": "https://t.me/GameGlitchIR/340",
-        "dry_run": false,
-        "preview": "💚 برخلاف منتقدین 12 ساله که به Avengers Doomsday نمره پایین دادن، افرادی که این فیلم رو تماشا کردن بشدتت ازش راضی بودند. ◀️هر یدونه ری اکشن \"🍌\" بره تو کون منتقدین که این فیلم رو الکی کوبیدن !! 🏪خرید قانونی بازی های Play…"
-      }
+      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "status": "healthy"
     },
     "@CryptoNabze": {
       "id": "cryptonabze",
@@ -108,27 +72,15 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
-      "hours_since_last_post": 0.0,
+      "last_post_at_tehran": "2026-12-18T20:30:29+03:30",
+      "hours_since_last_post": 0.77,
       "sources_count": 3,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
-      "status": "posted",
-      "last_bot_post": {
-        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-        "dest": "@CryptoNabze",
-        "source_label": "ارزجو",
-        "media_type": "photo",
-        "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 14498,
-        "msg_url": "https://t.me/CryptoNabze/14498",
-        "dry_run": false,
-        "preview": "🔴جاستین سان نسبت به نگهداری استیبل‌کوین USD1 هشدار داد و مدعی شد صادرکننده آن می‌تواند دارایی کاربران را مسدود یا مصادره کند. او همچنین ترامپ و خانواده‌اش را به کلاهبرداری متهم کرد و از دارندگان USD1 خواست دارایی خود را…"
-      }
+      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "status": "healthy"
     },
     "@Matin_Work": {
       "id": "matin_work",
@@ -137,8 +89,8 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
-      "hours_since_last_post": 0.0,
+      "last_post_at_tehran": "2026-12-18T21:02:34+03:30",
+      "hours_since_last_post": 0.24,
       "sources_count": 6,
       "total_bot_posts": 5,
       "signatures_enabled": true,
@@ -146,20 +98,8 @@
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
-      "status": "posted",
-      "last_bot_post": {
-        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-        "dest": "@Matin_Work",
-        "source_label": "دِو توییتر",
-        "media_type": "photo",
-        "ad_score": 20,
-        "footer_index": 0,
-        "msg_id": 1180,
-        "msg_url": "https://t.me/Matin_Work/1180",
-        "dry_run": false,
-        "preview": "مدیرعامل آنتروپیک توی مصاحبه اخیرش یه جمله جالب گفته: «ما نمی‌دونیم این مدل‌ها دقیقاً چطوری کار می‌کنن؛ ساختنشون بیشتر شبیه پرورش یه گیاهه تا طراحی یه پل.» به نظرم استعاره خیلی جالبیه. اینکه ما داریم چیزی رو می‌سازیم که…"
-      }
+      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "status": "healthy"
     }
   },
   "recent_posts": [
@@ -854,6 +794,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-18T21:16:52+03:30",
+      "timestamp_utc": "2026-12-18T17:46:52+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-18T22:00:00+03:30",
+      "duration_sec": 1.26,
+      "checked": 5,
+      "posted": 0,
+      "healthy": 5,
+      "rejected_candidates": 0,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-18T14:11:59+03:30",
       "timestamp_utc": "2026-12-18T10:41:59+00:00",
