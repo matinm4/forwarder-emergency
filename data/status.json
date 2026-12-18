@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-18T01:50:27+03:30",
-    "timestamp_utc": "2026-12-17T22:20:27+00:00",
+    "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+    "timestamp_utc": "2026-12-18T10:41:59+00:00",
     "trigger": "schedule",
     "dry_run": false,
-    "quiet_hours_skipped": true,
-    "next_scheduled_tehran": "2026-12-18T08:00:00+03:30",
-    "duration_sec": 0.0,
-    "checked": 0,
-    "posted": 0,
+    "quiet_hours_skipped": false,
+    "next_scheduled_tehran": "2026-12-18T16:00:00+03:30",
+    "duration_sec": 14.27,
+    "checked": 5,
+    "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 0,
+    "rejected_candidates": 15,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
+      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 4,
+      "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
+      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
         "dest": "@DigiPashm",
-        "source_label": "چیزبرگرز",
-        "media_type": "photo",
+        "source_label": "بدگرام",
+        "media_type": "gif",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1651,
-        "msg_url": "https://t.me/DigiPashm/1651",
+        "footer_index": 0,
+        "msg_id": 1652,
+        "msg_url": "https://t.me/DigiPashm/1652",
         "dry_run": false,
-        "preview": "🗿 دوز روزانه سم و طنز: @DigiPashm"
+        "preview": "پول ددی نیست، پول سود سهام عدالته. کسایی که سبد اولیه ۴۵۲ هزار تومنی داشتن: ۱ میلیون و ۲۶۸ هزار سود گرفتن. کسایی که سبد اولیه ۴۹۲ هزار تومنی داشتن: ۱ میلیون و ۲۷۰ هزار سود گرفتن. کسایی که سید اولیه ۵۳۲ هزار تومنی داشتن:…"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
+      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 4,
+      "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
+      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
         "dest": "@PersiTweet",
         "source_label": "پرشیا توییتر",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1933,
-        "msg_url": "https://t.me/PersiTweet/1933",
+        "footer_index": 0,
+        "msg_id": 1934,
+        "msg_url": "https://t.me/PersiTweet/1934",
         "dry_run": false,
-        "preview": "فعالیت اصناف کرمان تا ساعت ۲۰ محدود شد 🔹مدیرکل مدیریت بحران استانداری کرمان از اعمال محدودیت زمانی فعالیت واحدهای صنفی این استان از ساعت ۸ صبح تا ۲۰ با هدف مدیریت مصرف انرژی و مقابله با افت دما خبر داد/yjc 》OPT《 📌 گلچین…"
+        "preview": "اون لحظه تو حموم که باید آب داغو ببندی و بری سراغ زندگی رو واقعا دوست ندارم. 》Mohamad《 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
+      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 4,
+      "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
+      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
         "media_type": "photo",
         "ad_score": 45,
-        "footer_index": 3,
-        "msg_id": 339,
-        "msg_url": "https://t.me/GameGlitchIR/339",
+        "footer_index": 0,
+        "msg_id": 340,
+        "msg_url": "https://t.me/GameGlitchIR/340",
         "dry_run": false,
-        "preview": "ایران🇮🇷 با ۲.۴ میلیون نفر همجـنسگرا🏳️‍🌈 در رتبه ۱۳ کشورهای دارای بیشترین همجـنسگرا قرار گرفته. 1. 🇮🇳 هند — 38.6 میلیون نفر. 2. 🇨🇳 چین — 37.4 میلیون نفر. 3. 🇺🇸 آمریکا — 9.2 میلیون نفر. 4. 🇮🇩 اندونزی — 7.5 میلیون نفر. 5. …"
+        "preview": "💚 برخلاف منتقدین 12 ساله که به Avengers Doomsday نمره پایین دادن، افرادی که این فیلم رو تماشا کردن بشدتت ازش راضی بودند. ◀️هر یدونه ری اکشن \"🍌\" بره تو کون منتقدین که این فیلم رو الکی کوبیدن !! 🏪خرید قانونی بازی های Play…"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
+      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 4,
+      "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
+      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
         "dest": "@CryptoNabze",
         "source_label": "ارزجو",
-        "media_type": "text",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 14497,
-        "msg_url": "https://t.me/CryptoNabze/14497",
+        "footer_index": 0,
+        "msg_id": 14498,
+        "msg_url": "https://t.me/CryptoNabze/14498",
         "dry_run": false,
-        "preview": "🚨 آرای موافق در مجلس نمایندگان آمریکا برای لغو وتوی احتمالی ترامپ درباره قانون شفافیت اسناد اپستین (نسخه دوم) از مرز 290 رأی، معادل دوسوم آرای موردنیاز، عبور کرده است. #EpsteinFiles #Trump #USPolitics 🌐 اخبار مهم دنیای …"
+        "preview": "🔴جاستین سان نسبت به نگهداری استیبل‌کوین USD1 هشدار داد و مدعی شد صادرکننده آن می‌تواند دارایی کاربران را مسدود یا مصادره کند. او همچنین ترامپ و خانواده‌اش را به کلاهبرداری متهم کرد و از دارندگان USD1 خواست دارایی خود را…"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-17T21:28:58+03:30",
+      "last_post_at_tehran": "2026-12-18T14:11:59+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 4,
+      "total_bot_posts": 5,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-17T21:28:58+03:30",
+      "checked_at_tehran": "2026-12-18T14:11:59+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-17T21:28:58+03:30",
+        "timestamp_tehran": "2026-12-18T14:11:59+03:30",
         "dest": "@Matin_Work",
-        "source_label": "لینوکسور",
-        "media_type": "video",
-        "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1179,
-        "msg_url": "https://t.me/Matin_Work/1179",
+        "source_label": "دِو توییتر",
+        "media_type": "photo",
+        "ad_score": 20,
+        "footer_index": 0,
+        "msg_id": 1180,
+        "msg_url": "https://t.me/Matin_Work/1180",
         "dry_run": false,
-        "preview": "اسباب بازی های نسل جدید رو ببینید! زمان ما شمشیر پلاستیکی میخریدن واسمون بعد با همون خودمونو کتک میزدن😁 🧠 هر روز یک قدم جلوتر در دنیای فناوری: @Matin_Work"
+        "preview": "مدیرعامل آنتروپیک توی مصاحبه اخیرش یه جمله جالب گفته: «ما نمی‌دونیم این مدل‌ها دقیقاً چطوری کار می‌کنن؛ ساختنشون بیشتر شبیه پرورش یه گیاهه تا طراحی یه پل.» به نظرم استعاره خیلی جالبیه. اینکه ما داریم چیزی رو می‌سازیم که…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "gif",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 1652,
+      "msg_url": "https://t.me/DigiPashm/1652",
+      "dry_run": false,
+      "preview": "پول ددی نیست، پول سود سهام عدالته. کسایی که سبد اولیه ۴۵۲ هزار تومنی داشتن: ۱ میلیون و ۲۶۸ هزار سود گرفتن. کسایی که سبد اولیه ۴۹۲ هزار تومنی داشتن: ۱ میلیون و ۲۷۰ هزار سود گرفتن. کسایی که سید اولیه ۵۳۲ هزار تومنی داشتن:…"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "پرشیا توییتر",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 1934,
+      "msg_url": "https://t.me/PersiTweet/1934",
+      "dry_run": false,
+      "preview": "اون لحظه تو حموم که باید آب داغو ببندی و بری سراغ زندگی رو واقعا دوست ندارم. 》Mohamad《 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "photo",
+      "ad_score": 45,
+      "footer_index": 0,
+      "msg_id": 340,
+      "msg_url": "https://t.me/GameGlitchIR/340",
+      "dry_run": false,
+      "preview": "💚 برخلاف منتقدین 12 ساله که به Avengers Doomsday نمره پایین دادن، افرادی که این فیلم رو تماشا کردن بشدتت ازش راضی بودند. ◀️هر یدونه ری اکشن \"🍌\" بره تو کون منتقدین که این فیلم رو الکی کوبیدن !! 🏪خرید قانونی بازی های Play…"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 14498,
+      "msg_url": "https://t.me/CryptoNabze/14498",
+      "dry_run": false,
+      "preview": "🔴جاستین سان نسبت به نگهداری استیبل‌کوین USD1 هشدار داد و مدعی شد صادرکننده آن می‌تواند دارایی کاربران را مسدود یا مصادره کند. او همچنین ترامپ و خانواده‌اش را به کلاهبرداری متهم کرد و از دارندگان USD1 خواست دارایی خود را…"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "دِو توییتر",
+      "media_type": "photo",
+      "ad_score": 20,
+      "footer_index": 0,
+      "msg_id": 1180,
+      "msg_url": "https://t.me/Matin_Work/1180",
+      "dry_run": false,
+      "preview": "مدیرعامل آنتروپیک توی مصاحبه اخیرش یه جمله جالب گفته: «ما نمی‌دونیم این مدل‌ها دقیقاً چطوری کار می‌کنن؛ ساختنشون بیشتر شبیه پرورش یه گیاهه تا طراحی یه پل.» به نظرم استعاره خیلی جالبیه. اینکه ما داریم چیزی رو می‌سازیم که…"
+    },
     {
       "timestamp_tehran": "2026-12-17T21:28:58+03:30",
       "dest": "@DigiPashm",
@@ -406,6 +466,188 @@
   ],
   "recent_rejections": [
     {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "عکس کامل نود🌟"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "فیلم لز دخترا🌟"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "سکس خشن🌟"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "نود دخترای دهه نودی 🌟🌟"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "خط کص دخترا هات اینجوریه:🍌"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "ده پوزیشن خطرناک سکسی: 🔞"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "فیلم خوردن باسن اوف: 🙃🔞"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "فیلم چوچول خوری 😋"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "poll",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "نوع مدیای غیرمجاز: poll"
+      ],
+      "snippet": ""
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "سکس تو مدرسه😐😂"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "انواع ساک😂"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 170,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)",
+        "منشن کانال/آیدی دیگر @jok_vahshi (+35)",
+        "منشن کانال/آیدی دیگر @jok_vahshi (+35)"
+      ],
+      "snippet": "جوک سکسی بخون ارضا شی🤤 @jok_vahshi @jok_vahshi"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "stage": "dedup",
+      "ad_score": 0,
+      "reasons": [
+        "محتوای تکراری بین کانال‌ها"
+      ],
+      "snippet": "دمتون گرم که شرکت کردید 🔥"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "album",
+      "stage": "ad",
+      "ad_score": 55,
+      "reasons": [
+        "منشن آیدی ربات/فروش/ادمین @DetectStalkBot (+55)"
+      ],
+      "snippet": "یه چیزی براتون آوردم نابببببب یه ربات تلگرامی که معلوم نیست کی ساخته آیدی یا آیدی عددی شخص مورد نظر رو بهش میدید اطلاعات زیر رو بهتون میده: کسایی که باهاش چت م…"
+    },
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "کمپ آموزش AI",
+      "media_type": "photo",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "👽دیتابیس زیرزمینی تلگرام؛ گلچینی از کانال‌های بدون تبلیغ و خالص که فقط فایل، سورس و ابزار کاربردی می‌ذارن. ورود از طریق کلیدهای شیشه‌ای زیر 👇"
+    },
+    {
       "timestamp_tehran": "2026-12-17T21:28:58+03:30",
       "dest": "@DigiPashm",
       "source_label": "دارکوب",
@@ -612,6 +854,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
+      "timestamp_utc": "2026-12-18T10:41:59+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-18T16:00:00+03:30",
+      "duration_sec": 14.27,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 15,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-18T01:50:27+03:30",
       "timestamp_utc": "2026-12-17T22:20:27+00:00",
