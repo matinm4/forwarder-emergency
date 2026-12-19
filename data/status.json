@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-19T01:45:04+03:30",
-    "timestamp_utc": "2026-12-18T22:15:04+00:00",
+    "timestamp_tehran": "2026-12-19T13:43:36+03:30",
+    "timestamp_utc": "2026-12-19T10:13:36+00:00",
     "trigger": "schedule",
     "dry_run": false,
-    "quiet_hours_skipped": true,
-    "next_scheduled_tehran": "2026-12-19T08:00:00+03:30",
-    "duration_sec": 0.0,
-    "checked": 0,
+    "quiet_hours_skipped": false,
+    "next_scheduled_tehran": "2026-12-19T14:00:00+03:30",
+    "duration_sec": 1.55,
+    "checked": 5,
     "posted": 0,
-    "healthy": 0,
+    "healthy": 5,
     "rejected_candidates": 0,
     "errors": 0
   },
@@ -21,14 +21,14 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T21:02:14+03:30",
-      "hours_since_last_post": 0.24,
+      "last_post_at_tehran": "2026-12-19T13:00:22+03:30",
+      "hours_since_last_post": 0.72,
       "sources_count": 3,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "checked_at_tehran": "2026-12-19T13:43:36+03:30",
       "status": "healthy"
     },
     "@PersiTweet": {
@@ -38,14 +38,14 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T20:01:27+03:30",
-      "hours_since_last_post": 1.26,
+      "last_post_at_tehran": "2026-12-19T12:01:51+03:30",
+      "hours_since_last_post": 1.7,
       "sources_count": 5,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "checked_at_tehran": "2026-12-19T13:43:36+03:30",
       "status": "healthy"
     },
     "@GameGlitchIR": {
@@ -55,14 +55,14 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T19:31:23+03:30",
-      "hours_since_last_post": 1.76,
+      "last_post_at_tehran": "2026-12-19T13:34:46+03:30",
+      "hours_since_last_post": 0.15,
       "sources_count": 2,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "checked_at_tehran": "2026-12-19T13:43:36+03:30",
       "status": "healthy"
     },
     "@CryptoNabze": {
@@ -72,14 +72,14 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T20:30:29+03:30",
-      "hours_since_last_post": 0.77,
+      "last_post_at_tehran": "2026-12-19T12:33:48+03:30",
+      "hours_since_last_post": 1.16,
       "sources_count": 3,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "checked_at_tehran": "2026-12-19T13:43:36+03:30",
       "status": "healthy"
     },
     "@Matin_Work": {
@@ -89,8 +89,8 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-18T21:02:34+03:30",
-      "hours_since_last_post": 0.24,
+      "last_post_at_tehran": "2026-12-19T13:02:28+03:30",
+      "hours_since_last_post": 0.69,
       "sources_count": 6,
       "total_bot_posts": 5,
       "signatures_enabled": true,
@@ -98,7 +98,7 @@
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-18T21:16:52+03:30",
+      "checked_at_tehran": "2026-12-19T13:43:36+03:30",
       "status": "healthy"
     }
   },
@@ -794,6 +794,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-19T13:43:36+03:30",
+      "timestamp_utc": "2026-12-19T10:13:36+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-19T14:00:00+03:30",
+      "duration_sec": 1.55,
+      "checked": 5,
+      "posted": 0,
+      "healthy": 5,
+      "rejected_candidates": 0,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-19T01:45:04+03:30",
       "timestamp_utc": "2026-12-18T22:15:04+00:00",
