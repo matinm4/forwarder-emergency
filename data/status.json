@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-20T13:47:42+03:30",
-    "timestamp_utc": "2026-12-20T10:17:42+00:00",
+    "timestamp_tehran": "2026-12-20T19:14:31+03:30",
+    "timestamp_utc": "2026-12-20T15:44:31+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-20T14:00:00+03:30",
-    "duration_sec": 1.25,
+    "next_scheduled_tehran": "2026-12-20T20:00:00+03:30",
+    "duration_sec": 4.61,
     "checked": 5,
-    "posted": 0,
-    "healthy": 5,
+    "posted": 1,
+    "healthy": 4,
     "rejected_candidates": 0,
     "errors": 0
   },
@@ -21,14 +21,14 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T13:01:36+03:30",
-      "hours_since_last_post": 0.77,
+      "last_post_at_tehran": "2026-12-20T17:04:29+03:30",
+      "hours_since_last_post": 2.17,
       "sources_count": 3,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T13:47:42+03:30",
+      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
       "status": "healthy"
     },
     "@PersiTweet": {
@@ -38,14 +38,14 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T12:04:12+03:30",
-      "hours_since_last_post": 1.73,
+      "last_post_at_tehran": "2026-12-20T18:02:45+03:30",
+      "hours_since_last_post": 1.2,
       "sources_count": 5,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T13:47:42+03:30",
+      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
       "status": "healthy"
     },
     "@GameGlitchIR": {
@@ -55,14 +55,14 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T13:34:25+03:30",
-      "hours_since_last_post": 0.22,
+      "last_post_at_tehran": "2026-12-20T17:33:38+03:30",
+      "hours_since_last_post": 1.68,
       "sources_count": 2,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T13:47:42+03:30",
+      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
       "status": "healthy"
     },
     "@CryptoNabze": {
@@ -72,14 +72,14 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T12:34:35+03:30",
-      "hours_since_last_post": 1.22,
+      "last_post_at_tehran": "2026-12-20T18:31:11+03:30",
+      "hours_since_last_post": 0.72,
       "sources_count": 3,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T13:47:42+03:30",
+      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
       "status": "healthy"
     },
     "@Matin_Work": {
@@ -89,20 +89,44 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T13:00:28+03:30",
-      "hours_since_last_post": 0.79,
+      "last_post_at_tehran": "2026-12-20T19:14:31+03:30",
+      "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 5,
+      "total_bot_posts": 6,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T13:47:42+03:30",
-      "status": "healthy"
+      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
+      "status": "posted",
+      "last_bot_post": {
+        "timestamp_tehran": "2026-12-20T19:14:31+03:30",
+        "dest": "@Matin_Work",
+        "source_label": "امنیت و کامپیوتر",
+        "media_type": "text",
+        "ad_score": 0,
+        "footer_index": 1,
+        "msg_id": 1201,
+        "msg_url": "https://t.me/Matin_Work/1201",
+        "dry_run": false,
+        "preview": "⏺میرسلیم:مردم الکی غُر میزنن و باید آستانه تحملشون بالا ببرن 💻 دنیای کد، لینوکس و AI: @Matin_Work"
+      }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-20T19:14:31+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "امنیت و کامپیوتر",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1201,
+      "msg_url": "https://t.me/Matin_Work/1201",
+      "dry_run": false,
+      "preview": "⏺میرسلیم:مردم الکی غُر میزنن و باید آستانه تحملشون بالا ببرن 💻 دنیای کد، لینوکس و AI: @Matin_Work"
+    },
     {
       "timestamp_tehran": "2026-12-18T14:11:59+03:30",
       "dest": "@DigiPashm",
@@ -794,6 +818,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-20T19:14:31+03:30",
+      "timestamp_utc": "2026-12-20T15:44:31+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-20T20:00:00+03:30",
+      "duration_sec": 4.61,
+      "checked": 5,
+      "posted": 1,
+      "healthy": 4,
+      "rejected_candidates": 0,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-20T13:47:42+03:30",
       "timestamp_utc": "2026-12-20T10:17:42+00:00",
