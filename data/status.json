@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-20T19:14:31+03:30",
-    "timestamp_utc": "2026-12-20T15:44:31+00:00",
+    "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+    "timestamp_utc": "2026-12-20T20:12:40+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-20T20:00:00+03:30",
-    "duration_sec": 4.61,
+    "next_scheduled_tehran": "2026-12-21T00:00:00+03:30",
+    "duration_sec": 8.75,
     "checked": 5,
-    "posted": 1,
-    "healthy": 4,
-    "rejected_candidates": 0,
+    "posted": 3,
+    "healthy": 2,
+    "rejected_candidates": 6,
     "errors": 0
   },
   "channels": {
@@ -21,15 +21,27 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T17:04:29+03:30",
-      "hours_since_last_post": 2.17,
+      "last_post_at_tehran": "2026-12-20T23:42:40+03:30",
+      "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 5,
+      "total_bot_posts": 6,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
-      "status": "healthy"
+      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
+      "status": "posted",
+      "last_bot_post": {
+        "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+        "dest": "@DigiPashm",
+        "source_label": "بدگرام",
+        "media_type": "text",
+        "ad_score": 0,
+        "footer_index": 1,
+        "msg_id": 1673,
+        "msg_url": "https://t.me/DigiPashm/1673",
+        "dry_run": false,
+        "preview": "رئیسی هم همینو می‌گفت. 💀 تا پشمات نریخته عضو شو: @DigiPashm"
+      }
     },
     "@PersiTweet": {
       "id": "persitweet",
@@ -38,14 +50,14 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T18:02:45+03:30",
-      "hours_since_last_post": 1.2,
+      "last_post_at_tehran": "2026-12-20T22:00:31+03:30",
+      "hours_since_last_post": 1.7,
       "sources_count": 5,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
+      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
       "status": "healthy"
     },
     "@GameGlitchIR": {
@@ -55,15 +67,27 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T17:33:38+03:30",
-      "hours_since_last_post": 1.68,
+      "last_post_at_tehran": "2026-12-20T23:42:40+03:30",
+      "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 5,
+      "total_bot_posts": 6,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
-      "status": "healthy"
+      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
+      "status": "posted",
+      "last_bot_post": {
+        "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+        "dest": "@GameGlitchIR",
+        "source_label": "گیمز دی‌ال",
+        "media_type": "text",
+        "ad_score": 0,
+        "footer_index": 1,
+        "msg_id": 362,
+        "msg_url": "https://t.me/GameGlitchIR/362",
+        "dry_run": false,
+        "preview": "من هم از دست شما عصبیم هم حشریم بابا پست گزاشتیم یه نفر پیدا نمیشه یه کامنت درست درمون راجب بازی بزاره بخدا قسم احساس میکنم NPC چیزی هستید 🕹️ نبض خبرهای گیم و گیمینگ: @GameGlitchIR"
+      }
     },
     "@CryptoNabze": {
       "id": "cryptonabze",
@@ -72,14 +96,14 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T18:31:11+03:30",
-      "hours_since_last_post": 0.72,
+      "last_post_at_tehran": "2026-12-20T22:33:56+03:30",
+      "hours_since_last_post": 1.15,
       "sources_count": 3,
       "total_bot_posts": 5,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
+      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
       "status": "healthy"
     },
     "@Matin_Work": {
@@ -89,32 +113,68 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T19:14:31+03:30",
+      "last_post_at_tehran": "2026-12-20T23:42:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 6,
+      "total_bot_posts": 7,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T19:14:31+03:30",
+      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-20T19:14:31+03:30",
+        "timestamp_tehran": "2026-12-20T23:42:40+03:30",
         "dest": "@Matin_Work",
-        "source_label": "امنیت و کامپیوتر",
-        "media_type": "text",
+        "source_label": "لینوکسور",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1201,
-        "msg_url": "https://t.me/Matin_Work/1201",
+        "footer_index": 2,
+        "msg_id": 1202,
+        "msg_url": "https://t.me/Matin_Work/1202",
         "dry_run": false,
-        "preview": "⏺میرسلیم:مردم الکی غُر میزنن و باید آستانه تحملشون بالا ببرن 💻 دنیای کد، لینوکس و AI: @Matin_Work"
+        "preview": "خبر فوری: مدل هوش مصنوعی Qwen شرکت علی‌بابا که مأمور شده بود به یک محیط AWS نفوذ کنه، حواسش با یک بازی ویدیویی محصول سال 1987 به اسم NetHack پرت شد! این هوش مصنوعی از 120 دقیقه زمانی که در اختیارش گذاشته بودن، 104 دقیقه…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1673,
+      "msg_url": "https://t.me/DigiPashm/1673",
+      "dry_run": false,
+      "preview": "رئیسی هم همینو می‌گفت. 💀 تا پشمات نریخته عضو شو: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 362,
+      "msg_url": "https://t.me/GameGlitchIR/362",
+      "dry_run": false,
+      "preview": "من هم از دست شما عصبیم هم حشریم بابا پست گزاشتیم یه نفر پیدا نمیشه یه کامنت درست درمون راجب بازی بزاره بخدا قسم احساس میکنم NPC چیزی هستید 🕹️ نبض خبرهای گیم و گیمینگ: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "لینوکسور",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1202,
+      "msg_url": "https://t.me/Matin_Work/1202",
+      "dry_run": false,
+      "preview": "خبر فوری: مدل هوش مصنوعی Qwen شرکت علی‌بابا که مأمور شده بود به یک محیط AWS نفوذ کنه، حواسش با یک بازی ویدیویی محصول سال 1987 به اسم NetHack پرت شد! این هوش مصنوعی از 120 دقیقه زمانی که در اختیارش گذاشته بودن، 104 دقیقه…"
+    },
     {
       "timestamp_tehran": "2026-12-20T19:14:31+03:30",
       "dest": "@Matin_Work",
@@ -429,6 +489,78 @@
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "نود لختی سحر تو وان حموم🌟"
+    },
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "نود لختی کنار آینه🌟"
+    },
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "نود سکسی دهه نودیا🌟🌟"
+    },
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "نود سکسی کنار ساحل 🌟🩵"
+    },
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "عکس نود کامل 🌟🌟"
+    },
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "دوس پسرم مدام میگه عکس نود بده ببینم چجوری بگم روم نمیشه؟ این کانالو پیدا کردم توش پره پرامپته لختیه اصنم نپوشوندن هیجاشونو😂💦 @‌AxFakenude"
+    },
     {
       "timestamp_tehran": "2026-12-18T14:11:59+03:30",
       "dest": "@DigiPashm",
@@ -818,6 +950,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+      "timestamp_utc": "2026-12-20T20:12:40+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-21T00:00:00+03:30",
+      "duration_sec": 8.75,
+      "checked": 5,
+      "posted": 3,
+      "healthy": 2,
+      "rejected_candidates": 6,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-20T19:14:31+03:30",
       "timestamp_utc": "2026-12-20T15:44:31+00:00",
