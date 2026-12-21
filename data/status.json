@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-21T15:37:33+03:30",
-    "timestamp_utc": "2026-12-21T12:07:33+00:00",
+    "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+    "timestamp_utc": "2026-12-21T21:12:30+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-21T16:00:00+03:30",
-    "duration_sec": 54.78,
+    "next_scheduled_tehran": "2026-12-22T08:00:00+03:30",
+    "duration_sec": 38.49,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 4,
+    "rejected_candidates": 2,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
+      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 7,
+      "total_bot_posts": 8,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
+      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
         "dest": "@DigiPashm",
-        "source_label": "بدگرام",
-        "media_type": "photo",
+        "source_label": "چیزبرگرز",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1674,
-        "msg_url": "https://t.me/DigiPashm/1674",
+        "footer_index": 3,
+        "msg_id": 1675,
+        "msg_url": "https://t.me/DigiPashm/1675",
         "dry_run": false,
-        "preview": "🔴 پشماتون بریزه؛ شرکت Open Ai اعلام کرده یه گروه از هوش مصنوعی که مأموریت داشتن یه تراشه کامیپوتری رو بهتر کنن، کارو ول کردن و زندگی خودشون رو شروع کردن! بعد از یه مدت، هوش مصنوعی‌ها جا اینکه روی پروژه کار کنن، رفتن سمت…"
+        "preview": "بمناسبت شب یلدا یکم تراپی ببینیم...🔥❤️ 🗿 دوز روزانه سم و طنز: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
+      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 6,
+      "total_bot_posts": 7,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
+      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
         "dest": "@PersiTweet",
-        "source_label": "پرشیا توییتر",
+        "source_label": "توییتی چنل",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1955,
-        "msg_url": "https://t.me/PersiTweet/1955",
+        "footer_index": 2,
+        "msg_id": 1956,
+        "msg_url": "https://t.me/PersiTweet/1956",
         "dry_run": false,
-        "preview": "همکار مردی ک دارم، از وقتی فهمیده ماشینم از ماشین خودش بهتره.. هر بار باهاش شیفتم، میگه یعنی شاسی هم گرفتی کسی نیومد بگیرتت؟ شاید خونه بگیری بگیرنت هر هر هر باز امروز اومده میگه، ماشینت رو من هیچ وقت نمیگیرم میدونی یدکی…"
+        "preview": "یه کوییز بازی‌های ویدئویی آوردم. ببینیم کی اطلاعاتش اینجا از بقیه بیشتره...! آماده‌اید؟ 😄 حال خوب با توییت‌های فارسی: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
+      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 7,
+      "total_bot_posts": 8,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
+      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
         "dest": "@GameGlitchIR",
-        "source_label": "گیم بد نیوز",
-        "media_type": "video",
-        "ad_score": 10,
-        "footer_index": 2,
-        "msg_id": 363,
-        "msg_url": "https://t.me/GameGlitchIR/363",
+        "source_label": "گیمز دی‌ال",
+        "media_type": "photo",
+        "ad_score": 0,
+        "footer_index": 3,
+        "msg_id": 364,
+        "msg_url": "https://t.me/GameGlitchIR/364",
         "dry_run": false,
-        "preview": "همه آپدیت میدن پیشرفت کنن همون لحظه بتلفیلد: ✈️ خرید اقساطی | نوبیکس شاپ 🎈 #Pennywise 💀 ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
+        "preview": "🧩 سونی به مناسبت کریسمس با نهایت خارکسده بازی و پرروگری توییت زده: دیسک کدوم بازی پلی استیشن رو بعنوان هدیه زیر درخت کریسمس پیدا کردید؟ یه کاربر رندوم هم زیرش نوشته: باید تو مغزت کیر جا گزاشته باشن که با وجود اعلام توقف…"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
+      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 6,
+      "total_bot_posts": 7,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
+      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
         "dest": "@CryptoNabze",
         "source_label": "رمزارز نیوز",
         "media_type": "photo",
-        "ad_score": 35,
-        "footer_index": 1,
-        "msg_id": 14519,
-        "msg_url": "https://t.me/CryptoNabze/14519",
+        "ad_score": 0,
+        "footer_index": 2,
+        "msg_id": 14520,
+        "msg_url": "https://t.me/CryptoNabze/14520",
         "dry_run": false,
-        "preview": "🚨 هوش مصنوعی وارد دنیای ترید شد؛ گراک حالا خودش معامله می‌کند! تا دیروز هوش مصنوعی فقط بازارهای مالی رو تحلیل می‌کرد، اما حالا پای اون به معاملات واقعی هم باز شده! 🤖 هوش مصنوعی Grok متعلق به ایلان ماسک، در همکاری با کار…"
+        "preview": "🚨 هوش مصنوعی چینی، هکر ارزان و سریع! مدل V4.1 Flash شرکت DeepSeek می‌تواند در کمتر از ۵ دقیقه وارد بعضی برنامه‌های تحت وب شود و داده‌هایشان را بدزدد؛ آن هم با هزینه‌ای کمتر از ۲۵ سنت! یعنی یک مدل هوش مصنوعی، بدون نیاز ب…"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
+      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 8,
+      "total_bot_posts": 9,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
+      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
         "dest": "@Matin_Work",
-        "source_label": "آینده هوش مصنوعی",
-        "media_type": "text",
+        "source_label": "امنیت و کامپیوتر",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1203,
-        "msg_url": "https://t.me/Matin_Work/1203",
+        "footer_index": 0,
+        "msg_id": 1204,
+        "msg_url": "https://t.me/Matin_Work/1204",
         "dry_run": false,
-        "preview": "🔸مهندسی معکوس یک خروجی عالی برای ساخت پرامپت‌های اختصاصی و تکراری. 💠 کلید طلایی امروز: هر وقت یک متن، کپشن یا ایمیل بسیار موفق دیدید و خواستید همیشه دقیقاً با همان سبک و کیفیت تولید کنید، آن را برای مدل بفرستید و بنویسی…"
+        "preview": "🚽 هوش مصنوعی با ۸۸۸ شبیه سازی، مشکل پاشیدن آب توالت فرنگی رو بررسی کرد! 😭 📰در یک آزمایش جالب، مدل GPT-6.3 Astra با استفاده از شبیه سازی دینامیک سیالات تلاش کرد طراحی توالت فرنگی رو به شکلی بهینه کنه که پاشش آب هنگام است…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "چیزبرگرز",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1675,
+      "msg_url": "https://t.me/DigiPashm/1675",
+      "dry_run": false,
+      "preview": "بمناسبت شب یلدا یکم تراپی ببینیم...🔥❤️ 🗿 دوز روزانه سم و طنز: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1956,
+      "msg_url": "https://t.me/PersiTweet/1956",
+      "dry_run": false,
+      "preview": "یه کوییز بازی‌های ویدئویی آوردم. ببینیم کی اطلاعاتش اینجا از بقیه بیشتره...! آماده‌اید؟ 😄 حال خوب با توییت‌های فارسی: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 364,
+      "msg_url": "https://t.me/GameGlitchIR/364",
+      "dry_run": false,
+      "preview": "🧩 سونی به مناسبت کریسمس با نهایت خارکسده بازی و پرروگری توییت زده: دیسک کدوم بازی پلی استیشن رو بعنوان هدیه زیر درخت کریسمس پیدا کردید؟ یه کاربر رندوم هم زیرش نوشته: باید تو مغزت کیر جا گزاشته باشن که با وجود اعلام توقف…"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 14520,
+      "msg_url": "https://t.me/CryptoNabze/14520",
+      "dry_run": false,
+      "preview": "🚨 هوش مصنوعی چینی، هکر ارزان و سریع! مدل V4.1 Flash شرکت DeepSeek می‌تواند در کمتر از ۵ دقیقه وارد بعضی برنامه‌های تحت وب شود و داده‌هایشان را بدزدد؛ آن هم با هزینه‌ای کمتر از ۲۵ سنت! یعنی یک مدل هوش مصنوعی، بدون نیاز ب…"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "امنیت و کامپیوتر",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 1204,
+      "msg_url": "https://t.me/Matin_Work/1204",
+      "dry_run": false,
+      "preview": "🚽 هوش مصنوعی با ۸۸۸ شبیه سازی، مشکل پاشیدن آب توالت فرنگی رو بررسی کرد! 😭 📰در یک آزمایش جالب، مدل GPT-6.3 Astra با استفاده از شبیه سازی دینامیک سیالات تلاش کرد طراحی توالت فرنگی رو به شکلی بهینه کنه که پاشش آب هنگام است…"
+    },
     {
       "timestamp_tehran": "2026-12-21T15:37:33+03:30",
       "dest": "@DigiPashm",
@@ -573,6 +633,31 @@
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 70,
+      "reasons": [
+        "منشن کانال/آیدی دیگر @WitcherGameNews (+35)",
+        "منشن کانال/آیدی دیگر @WitcherGameNews (+35)"
+      ],
+      "snippet": "🐺The Witcher News⚔️ 🏔️(چنل اختصاصی ویچر)❄️ 📣اخبار 🗯فکت ها 🐺اطلاعات کامل 📕ترجمه اختصاصی رمان ها 🎵اهنگ ها 📸عکس ها 🎞ویدیو ها 📝فارسی ساز ها و هر مطلبی که درباره سر…"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "امنیت و کامپیوتر",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "✦ خریدار گروه قدیمی تلگرام شما هستم (فاقد ممبر) ✥ لیست قیمت ها بر اساس سال ساخت به شرح زیر است : 🔴 2015 ❯❯ 1 میلیون و 500 هزار تومان 🔴 2016 ❯❯ 1 میلیون تومان 📌…"
+    },
     {
       "timestamp_tehran": "2026-12-21T15:37:33+03:30",
       "dest": "@DigiPashm",
@@ -1087,6 +1172,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+      "timestamp_utc": "2026-12-21T21:12:30+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-22T08:00:00+03:30",
+      "duration_sec": 38.49,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 2,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-21T15:37:33+03:30",
       "timestamp_utc": "2026-12-21T12:07:33+00:00",
