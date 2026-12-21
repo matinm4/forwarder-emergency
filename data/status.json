@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-21T03:14:41+03:30",
-    "timestamp_utc": "2026-12-20T23:44:41+00:00",
+    "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+    "timestamp_utc": "2026-12-21T12:07:33+00:00",
     "trigger": "schedule",
     "dry_run": false,
-    "quiet_hours_skipped": true,
-    "next_scheduled_tehran": "2026-12-21T08:00:00+03:30",
-    "duration_sec": 0.0,
-    "checked": 0,
-    "posted": 0,
+    "quiet_hours_skipped": false,
+    "next_scheduled_tehran": "2026-12-21T16:00:00+03:30",
+    "duration_sec": 54.78,
+    "checked": 5,
+    "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 0,
+    "rejected_candidates": 4,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T23:42:40+03:30",
+      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 6,
+      "total_bot_posts": 7,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
+      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
         "dest": "@DigiPashm",
         "source_label": "بدگرام",
-        "media_type": "text",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1673,
-        "msg_url": "https://t.me/DigiPashm/1673",
+        "footer_index": 2,
+        "msg_id": 1674,
+        "msg_url": "https://t.me/DigiPashm/1674",
         "dry_run": false,
-        "preview": "رئیسی هم همینو می‌گفت. 💀 تا پشمات نریخته عضو شو: @DigiPashm"
+        "preview": "🔴 پشماتون بریزه؛ شرکت Open Ai اعلام کرده یه گروه از هوش مصنوعی که مأموریت داشتن یه تراشه کامیپوتری رو بهتر کنن، کارو ول کردن و زندگی خودشون رو شروع کردن! بعد از یه مدت، هوش مصنوعی‌ها جا اینکه روی پروژه کار کنن، رفتن سمت…"
       }
     },
     "@PersiTweet": {
@@ -50,15 +50,27 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T22:00:31+03:30",
-      "hours_since_last_post": 1.7,
+      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
+      "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 5,
+      "total_bot_posts": 6,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
-      "status": "healthy"
+      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
+      "status": "posted",
+      "last_bot_post": {
+        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+        "dest": "@PersiTweet",
+        "source_label": "پرشیا توییتر",
+        "media_type": "text",
+        "ad_score": 0,
+        "footer_index": 1,
+        "msg_id": 1955,
+        "msg_url": "https://t.me/PersiTweet/1955",
+        "dry_run": false,
+        "preview": "همکار مردی ک دارم، از وقتی فهمیده ماشینم از ماشین خودش بهتره.. هر بار باهاش شیفتم، میگه یعنی شاسی هم گرفتی کسی نیومد بگیرتت؟ شاید خونه بگیری بگیرنت هر هر هر باز امروز اومده میگه، ماشینت رو من هیچ وقت نمیگیرم میدونی یدکی…"
+      }
     },
     "@GameGlitchIR": {
       "id": "gameglitchir",
@@ -67,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T23:42:40+03:30",
+      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 6,
+      "total_bot_posts": 7,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
+      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
         "dest": "@GameGlitchIR",
-        "source_label": "گیمز دی‌ال",
-        "media_type": "text",
-        "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 362,
-        "msg_url": "https://t.me/GameGlitchIR/362",
+        "source_label": "گیم بد نیوز",
+        "media_type": "video",
+        "ad_score": 10,
+        "footer_index": 2,
+        "msg_id": 363,
+        "msg_url": "https://t.me/GameGlitchIR/363",
         "dry_run": false,
-        "preview": "من هم از دست شما عصبیم هم حشریم بابا پست گزاشتیم یه نفر پیدا نمیشه یه کامنت درست درمون راجب بازی بزاره بخدا قسم احساس میکنم NPC چیزی هستید 🕹️ نبض خبرهای گیم و گیمینگ: @GameGlitchIR"
+        "preview": "همه آپدیت میدن پیشرفت کنن همون لحظه بتلفیلد: ✈️ خرید اقساطی | نوبیکس شاپ 🎈 #Pennywise 💀 ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -96,15 +108,27 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T22:33:56+03:30",
-      "hours_since_last_post": 1.15,
+      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
+      "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 5,
+      "total_bot_posts": 6,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
-      "status": "healthy"
+      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
+      "status": "posted",
+      "last_bot_post": {
+        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+        "dest": "@CryptoNabze",
+        "source_label": "رمزارز نیوز",
+        "media_type": "photo",
+        "ad_score": 35,
+        "footer_index": 1,
+        "msg_id": 14519,
+        "msg_url": "https://t.me/CryptoNabze/14519",
+        "dry_run": false,
+        "preview": "🚨 هوش مصنوعی وارد دنیای ترید شد؛ گراک حالا خودش معامله می‌کند! تا دیروز هوش مصنوعی فقط بازارهای مالی رو تحلیل می‌کرد، اما حالا پای اون به معاملات واقعی هم باز شده! 🤖 هوش مصنوعی Grok متعلق به ایلان ماسک، در همکاری با کار…"
+      }
     },
     "@Matin_Work": {
       "id": "matin_work",
@@ -113,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-20T23:42:40+03:30",
+      "last_post_at_tehran": "2026-12-21T15:37:33+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 7,
+      "total_bot_posts": 8,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-20T23:42:40+03:30",
+      "checked_at_tehran": "2026-12-21T15:37:33+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-20T23:42:40+03:30",
+        "timestamp_tehran": "2026-12-21T15:37:33+03:30",
         "dest": "@Matin_Work",
-        "source_label": "لینوکسور",
-        "media_type": "photo",
+        "source_label": "آینده هوش مصنوعی",
+        "media_type": "text",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1202,
-        "msg_url": "https://t.me/Matin_Work/1202",
+        "footer_index": 3,
+        "msg_id": 1203,
+        "msg_url": "https://t.me/Matin_Work/1203",
         "dry_run": false,
-        "preview": "خبر فوری: مدل هوش مصنوعی Qwen شرکت علی‌بابا که مأمور شده بود به یک محیط AWS نفوذ کنه، حواسش با یک بازی ویدیویی محصول سال 1987 به اسم NetHack پرت شد! این هوش مصنوعی از 120 دقیقه زمانی که در اختیارش گذاشته بودن، 104 دقیقه…"
+        "preview": "🔸مهندسی معکوس یک خروجی عالی برای ساخت پرامپت‌های اختصاصی و تکراری. 💠 کلید طلایی امروز: هر وقت یک متن، کپشن یا ایمیل بسیار موفق دیدید و خواستید همیشه دقیقاً با همان سبک و کیفیت تولید کنید، آن را برای مدل بفرستید و بنویسی…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1674,
+      "msg_url": "https://t.me/DigiPashm/1674",
+      "dry_run": false,
+      "preview": "🔴 پشماتون بریزه؛ شرکت Open Ai اعلام کرده یه گروه از هوش مصنوعی که مأموریت داشتن یه تراشه کامیپوتری رو بهتر کنن، کارو ول کردن و زندگی خودشون رو شروع کردن! بعد از یه مدت، هوش مصنوعی‌ها جا اینکه روی پروژه کار کنن، رفتن سمت…"
+    },
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "پرشیا توییتر",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1955,
+      "msg_url": "https://t.me/PersiTweet/1955",
+      "dry_run": false,
+      "preview": "همکار مردی ک دارم، از وقتی فهمیده ماشینم از ماشین خودش بهتره.. هر بار باهاش شیفتم، میگه یعنی شاسی هم گرفتی کسی نیومد بگیرتت؟ شاید خونه بگیری بگیرنت هر هر هر باز امروز اومده میگه، ماشینت رو من هیچ وقت نمیگیرم میدونی یدکی…"
+    },
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "video",
+      "ad_score": 10,
+      "footer_index": 2,
+      "msg_id": 363,
+      "msg_url": "https://t.me/GameGlitchIR/363",
+      "dry_run": false,
+      "preview": "همه آپدیت میدن پیشرفت کنن همون لحظه بتلفیلد: ✈️ خرید اقساطی | نوبیکس شاپ 🎈 #Pennywise 💀 ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "ad_score": 35,
+      "footer_index": 1,
+      "msg_id": 14519,
+      "msg_url": "https://t.me/CryptoNabze/14519",
+      "dry_run": false,
+      "preview": "🚨 هوش مصنوعی وارد دنیای ترید شد؛ گراک حالا خودش معامله می‌کند! تا دیروز هوش مصنوعی فقط بازارهای مالی رو تحلیل می‌کرد، اما حالا پای اون به معاملات واقعی هم باز شده! 🤖 هوش مصنوعی Grok متعلق به ایلان ماسک، در همکاری با کار…"
+    },
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "آینده هوش مصنوعی",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1203,
+      "msg_url": "https://t.me/Matin_Work/1203",
+      "dry_run": false,
+      "preview": "🔸مهندسی معکوس یک خروجی عالی برای ساخت پرامپت‌های اختصاصی و تکراری. 💠 کلید طلایی امروز: هر وقت یک متن، کپشن یا ایمیل بسیار موفق دیدید و خواستید همیشه دقیقاً با همان سبک و کیفیت تولید کنید، آن را برای مدل بفرستید و بنویسی…"
+    },
     {
       "timestamp_tehran": "2026-12-20T23:42:40+03:30",
       "dest": "@DigiPashm",
@@ -489,6 +573,59 @@
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "‌ عکس کص سفید محنا : مشاهده ‌"
+    },
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "پردشو زد"
+    },
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "تجـ..ـاوز به معلم 25 ساله تهرانی تو بلوچستان 🔞 مشاهده فیلمش 💦"
+    },
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "میهن بلاکچین",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 200,
+      "reasons": [
+        "لینک ریفرال/دعوت (+100)",
+        "لینک خارجی mihanblockchain.com (+10)",
+        "لینک خارجی x.com (+10)",
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی instagram.com (+45)",
+        "لینک خارجی mihanblockchain.com (+10)",
+        "عبارات دعوت/فروش (کلیک کنید) (+25)"
+      ],
+      "snippet": "سنای آمریکا چهار عضو جدید کمیسیون SEC و CFTC را تایید کرد 🏛️ سنای آمریکا با رأی‌گیری ۵۰ به ۴۷، انتصاب چهار عضو جدید در دو نهاد مهم ناظر بر بازارهای مالی را تای…"
+    },
     {
       "timestamp_tehran": "2026-12-20T23:42:40+03:30",
       "dest": "@DigiPashm",
@@ -950,6 +1087,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-21T15:37:33+03:30",
+      "timestamp_utc": "2026-12-21T12:07:33+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-21T16:00:00+03:30",
+      "duration_sec": 54.78,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 4,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-21T03:14:41+03:30",
       "timestamp_utc": "2026-12-20T23:44:41+00:00",
