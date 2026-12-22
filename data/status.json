@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-22T00:42:30+03:30",
-    "timestamp_utc": "2026-12-21T21:12:30+00:00",
+    "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+    "timestamp_utc": "2026-12-22T11:53:40+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-22T08:00:00+03:30",
-    "duration_sec": 38.49,
+    "next_scheduled_tehran": "2026-12-22T16:00:00+03:30",
+    "duration_sec": 49.47,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 2,
+    "rejected_candidates": 7,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
+      "last_post_at_tehran": "2026-12-22T15:23:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 8,
+      "total_bot_posts": 9,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
+      "checked_at_tehran": "2026-12-22T15:23:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+        "timestamp_tehran": "2026-12-22T15:23:40+03:30",
         "dest": "@DigiPashm",
-        "source_label": "چیزبرگرز",
+        "source_label": "بدگرام",
         "media_type": "video",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1675,
-        "msg_url": "https://t.me/DigiPashm/1675",
+        "footer_index": 0,
+        "msg_id": 1676,
+        "msg_url": "https://t.me/DigiPashm/1676",
         "dry_run": false,
-        "preview": "بمناسبت شب یلدا یکم تراپی ببینیم...🔥❤️ 🗿 دوز روزانه سم و طنز: @DigiPashm"
+        "preview": "ویدیو این پیرزن گوگولی حسابی وایرال شده. عین شخصیت‌های کارتونی مامان بزرگاست😭 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
+      "last_post_at_tehran": "2026-12-22T15:23:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 7,
+      "total_bot_posts": 8,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
+      "checked_at_tehran": "2026-12-22T15:23:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+        "timestamp_tehran": "2026-12-22T15:23:40+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1956,
-        "msg_url": "https://t.me/PersiTweet/1956",
+        "footer_index": 3,
+        "msg_id": 1957,
+        "msg_url": "https://t.me/PersiTweet/1957",
         "dry_run": false,
-        "preview": "یه کوییز بازی‌های ویدئویی آوردم. ببینیم کی اطلاعاتش اینجا از بقیه بیشتره...! آماده‌اید؟ 😄 حال خوب با توییت‌های فارسی: @PersiTweet"
+        "preview": "۱ 📌 گلچین توییت‌های روز: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
+      "last_post_at_tehran": "2026-12-22T15:23:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 8,
+      "total_bot_posts": 9,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
+      "checked_at_tehran": "2026-12-22T15:23:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+        "timestamp_tehran": "2026-12-22T15:23:40+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
-        "media_type": "photo",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 364,
-        "msg_url": "https://t.me/GameGlitchIR/364",
+        "footer_index": 0,
+        "msg_id": 365,
+        "msg_url": "https://t.me/GameGlitchIR/365",
         "dry_run": false,
-        "preview": "🧩 سونی به مناسبت کریسمس با نهایت خارکسده بازی و پرروگری توییت زده: دیسک کدوم بازی پلی استیشن رو بعنوان هدیه زیر درخت کریسمس پیدا کردید؟ یه کاربر رندوم هم زیرش نوشته: باید تو مغزت کیر جا گزاشته باشن که با وجود اعلام توقف…"
+        "preview": "🎈 طوری که صداوسیما قراره از ۲ روز دیگه تبلیغای بیمه رو با تم 🌴GTA پخش کنه: 🟣#GTA #Meme 🤑 | دی ال گیمز ✅ 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
+      "last_post_at_tehran": "2026-12-22T15:23:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 7,
+      "total_bot_posts": 8,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
+      "checked_at_tehran": "2026-12-22T15:23:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+        "timestamp_tehran": "2026-12-22T15:23:40+03:30",
         "dest": "@CryptoNabze",
-        "source_label": "رمزارز نیوز",
+        "source_label": "ارزجو",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 14520,
-        "msg_url": "https://t.me/CryptoNabze/14520",
+        "footer_index": 3,
+        "msg_id": 14521,
+        "msg_url": "https://t.me/CryptoNabze/14521",
         "dry_run": false,
-        "preview": "🚨 هوش مصنوعی چینی، هکر ارزان و سریع! مدل V4.1 Flash شرکت DeepSeek می‌تواند در کمتر از ۵ دقیقه وارد بعضی برنامه‌های تحت وب شود و داده‌هایشان را بدزدد؛ آن هم با هزینه‌ای کمتر از ۲۵ سنت! یعنی یک مدل هوش مصنوعی، بدون نیاز ب…"
+        "preview": "🇺🇸 وزارت دادگستری آمریکا 48 دامنه مرتبط با کلاهبرداری‌های رمزارزی را توقیف کرد. ‼️این دامنه‌ها با طرح‌های پانزی چندساله PO Wealth Sharing و Vantapeak در ارتباط بودند. #Crypto #Scam #DOJ 🌐 اخبار مهم دنیای بلاکچین و کریپت…"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T00:42:30+03:30",
+      "last_post_at_tehran": "2026-12-22T15:23:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 9,
+      "total_bot_posts": 10,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T00:42:30+03:30",
+      "checked_at_tehran": "2026-12-22T15:23:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T00:42:30+03:30",
+        "timestamp_tehran": "2026-12-22T15:23:40+03:30",
         "dest": "@Matin_Work",
-        "source_label": "امنیت و کامپیوتر",
-        "media_type": "video",
+        "source_label": "دِو توییتر",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1204,
-        "msg_url": "https://t.me/Matin_Work/1204",
+        "footer_index": 1,
+        "msg_id": 1205,
+        "msg_url": "https://t.me/Matin_Work/1205",
         "dry_run": false,
-        "preview": "🚽 هوش مصنوعی با ۸۸۸ شبیه سازی، مشکل پاشیدن آب توالت فرنگی رو بررسی کرد! 😭 📰در یک آزمایش جالب، مدل GPT-6.3 Astra با استفاده از شبیه سازی دینامیک سیالات تلاش کرد طراحی توالت فرنگی رو به شکلی بهینه کنه که پاشش آب هنگام است…"
+        "preview": "اگر با تعداد زیادی سرور کار می‌کنید، این ابزار می‌تونه مدیریت سرورها رو براتون خیلی ساده‌تر کنه. یه ابزار به اسم SSHM توسعه دادم که می‌تونید سرورهاتون رو داخلش ذخیره و مدیریت کنید. امکاناتش شامل: - رابط وب و CLI برای مد…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 1676,
+      "msg_url": "https://t.me/DigiPashm/1676",
+      "dry_run": false,
+      "preview": "ویدیو این پیرزن گوگولی حسابی وایرال شده. عین شخصیت‌های کارتونی مامان بزرگاست😭 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1957,
+      "msg_url": "https://t.me/PersiTweet/1957",
+      "dry_run": false,
+      "preview": "۱ 📌 گلچین توییت‌های روز: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 365,
+      "msg_url": "https://t.me/GameGlitchIR/365",
+      "dry_run": false,
+      "preview": "🎈 طوری که صداوسیما قراره از ۲ روز دیگه تبلیغای بیمه رو با تم 🌴GTA پخش کنه: 🟣#GTA #Meme 🤑 | دی ال گیمز ✅ 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 14521,
+      "msg_url": "https://t.me/CryptoNabze/14521",
+      "dry_run": false,
+      "preview": "🇺🇸 وزارت دادگستری آمریکا 48 دامنه مرتبط با کلاهبرداری‌های رمزارزی را توقیف کرد. ‼️این دامنه‌ها با طرح‌های پانزی چندساله PO Wealth Sharing و Vantapeak در ارتباط بودند. #Crypto #Scam #DOJ 🌐 اخبار مهم دنیای بلاکچین و کریپت…"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "دِو توییتر",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1205,
+      "msg_url": "https://t.me/Matin_Work/1205",
+      "dry_run": false,
+      "preview": "اگر با تعداد زیادی سرور کار می‌کنید، این ابزار می‌تونه مدیریت سرورها رو براتون خیلی ساده‌تر کنه. یه ابزار به اسم SSHM توسعه دادم که می‌تونید سرورهاتون رو داخلش ذخیره و مدیریت کنید. امکاناتش شامل: - رابط وب و CLI برای مد…"
+    },
     {
       "timestamp_tehran": "2026-12-22T00:42:30+03:30",
       "dest": "@DigiPashm",
@@ -633,6 +693,95 @@
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "خاله رو گیر میارن میبرن خونه باغ حسابی چند نفری میریزن روی سرش جرش میدن 🤤💦 مشاهده فیلمش 🔞🇮🇷"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "‌ عکس ممه 85 سمانه : مشاهده ‌"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "‌ عکس لخت هیکلی یاسمین : مشاهده ‌"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "‌ عکس لخت سکسی هانیه : مشاهده ‌"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "‌ عکس لخت سکسی محنا : مشاهده ‌"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "‌ عکس ممه 85 سحر : مشاهده ‌"
+    },
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "میهن بلاکچین",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 200,
+      "reasons": [
+        "لینک ریفرال/دعوت (+100)",
+        "لینک خارجی mihanblockchain.com (+10)",
+        "لینک خارجی x.com (+10)",
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی instagram.com (+45)",
+        "لینک خارجی mihanblockchain.com (+10)",
+        "عبارات دعوت/فروش (کلیک کنید) (+25)"
+      ],
+      "snippet": "گری‌اسکیل: راه‌حل کوانتومی بیت‌کوین ۴ مرحله دارد؛ مرحله آخر ممکن است سخت‌ترین باشد 🏦 شرکت گری‌اسکیل چهار مرحله را برای محافظت از بیت‌کوین در برابر کامپیوترهای …"
+    },
     {
       "timestamp_tehran": "2026-12-22T00:42:30+03:30",
       "dest": "@GameGlitchIR",
@@ -1172,6 +1321,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
+      "timestamp_utc": "2026-12-22T11:53:40+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-22T16:00:00+03:30",
+      "duration_sec": 49.47,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 7,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-22T00:42:30+03:30",
       "timestamp_utc": "2026-12-21T21:12:30+00:00",
