@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-23T15:11:52+03:30",
-    "timestamp_utc": "2026-12-23T11:41:52+00:00",
+    "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+    "timestamp_utc": "2026-12-23T19:12:26+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-23T16:00:00+03:30",
-    "duration_sec": 37.9,
+    "next_scheduled_tehran": "2026-12-24T00:00:00+03:30",
+    "duration_sec": 47.43,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 11,
+    "rejected_candidates": 2,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
+      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 11,
+      "total_bot_posts": 12,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
+      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
         "dest": "@DigiPashm",
         "source_label": "بدگرام",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1678,
-        "msg_url": "https://t.me/DigiPashm/1678",
+        "footer_index": 3,
+        "msg_id": 1679,
+        "msg_url": "https://t.me/DigiPashm/1679",
         "dry_run": false,
-        "preview": "🔴 رسانه رسمی خامنه‌ای، اولین عکس از مجتبی بعد از جنگ رو منتشر کرد! 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+        "preview": "ایلان ماسک: خودتون رو آماده کنین که سال 2027، خیلی عجیب خواهد بود! 🗿 دوز روزانه سم و طنز: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
+      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 10,
+      "total_bot_posts": 11,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
+      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
         "dest": "@PersiTweet",
-        "source_label": "توییتی چنل",
-        "media_type": "photo",
+        "source_label": "پرشیا توییتر",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1959,
-        "msg_url": "https://t.me/PersiTweet/1959",
+        "footer_index": 2,
+        "msg_id": 1960,
+        "msg_url": "https://t.me/PersiTweet/1960",
         "dry_run": false,
-        "preview": "🔴رسمی؛ لیست معروف ترین چهره‌های حال حاضر جهان منتشر شد : لیست دقیق‌تر از سایت رسمی iFAMOUS و امتیاز هر کدومشون : 1. کریستیانو رونالدو 🇵🇹 – ۴۹٫۲ 2. دونالد ترامپ 🇺🇸 – ۴۵٫۰ 3. جاستین بیبر 🇨🇦 – ۴۰٫۶ 4. لیونل مسی 🇦🇷 – ۴۰٫۶ 5…"
+        "preview": "شوخی با ماجرای ازدواج نعیمه بس است؟ / نه من هنوز خسته نشدم! نظام‌دوست: من اصلا دنبال شوهر نیستم بعضی قضاوت‌ها دردناک است بعد از این همه سال بازیگری اتفاقی که دلم می‌خواهد برایم نیفتاده تازه در ۵۰ سالگی در چند رئالیتی‌شو…"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
+      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 11,
+      "total_bot_posts": 12,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
+      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
         "dest": "@GameGlitchIR",
-        "source_label": "گیمز دی‌ال",
-        "media_type": "video",
-        "ad_score": 45,
-        "footer_index": 2,
-        "msg_id": 367,
-        "msg_url": "https://t.me/GameGlitchIR/367",
+        "source_label": "گیم بد نیوز",
+        "media_type": "album",
+        "ad_score": 0,
+        "footer_index": 3,
+        "msg_id": 368,
+        "msg_url": "https://t.me/GameGlitchIR/368",
         "dry_run": false,
-        "preview": "#اگه_کونشو_نداری_نبین 6️⃣لامصب خشونت رو به اوج رسونده این راکستار، پشمام به این خون و خون ریزی😆 🏪خرید قانونی بازی های Playstation 🟣#GTA #Fun 🤑 | khodesadi.com ✅ ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
+        "preview": "روز پدر رو اول به اون پدرایی که جانانه برای خونوادشون تلاش کردن و تو این راه خم به ابرو نیاوردن تبریک میگیم و بعد به اون پدرهایی که دیگه بینمون نیستن و جای خالیشون هنوز هم سنگینی میکنه. روزتون مبارک مردهایی که خسته اید …"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
+      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 10,
+      "total_bot_posts": 11,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
+      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
         "dest": "@CryptoNabze",
-        "source_label": "رمزارز نیوز",
+        "source_label": "ارزجو",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 14523,
-        "msg_url": "https://t.me/CryptoNabze/14523",
+        "footer_index": 2,
+        "msg_id": 14524,
+        "msg_url": "https://t.me/CryptoNabze/14524",
         "dry_run": false,
-        "preview": "🚀💰 اسپیس‌ایکس قرار است ۳۵٪ از فروش پیش‌بینی‌شده انویدیا در سال ۲۰۲۷ را به خود اختصاص دهد! نیویورک‌تایمز گزارش داده شرکت اسپیس‌ایکس ایلان ماسک، با نماد $SPCX، قرار است سهم بزرگی از درآمد آینده انویدیا را تشکیل دهد؛ سهمی …"
+        "preview": "💰 بایننس و BNB Chain با شرکت مالی تایوانی KGI تفاهم‌نامه همکاری امضا کردند. هدف این همکاری بررسی توکنیزه‌سازی دارایی‌های دنیای واقعی (RWA) و توسعه زیرساخت استیبل‌کوین‌هاست. #BNB #Binance #RWA ⚡ رصد فوری بازار ارزهای دیج…"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
+      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 12,
+      "total_bot_posts": 13,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
+      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
         "dest": "@Matin_Work",
-        "source_label": "لینوکسور",
+        "source_label": "آینده هوش مصنوعی",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1207,
-        "msg_url": "https://t.me/Matin_Work/1207",
+        "footer_index": 0,
+        "msg_id": 1208,
+        "msg_url": "https://t.me/Matin_Work/1208",
         "dry_run": false,
-        "preview": "این مدل اوپن تبدیل متن به صدا واقعا عالیه کلا 130 مگ حجمشه از 14 تا زبان از جمله فارسی ساپورت میکنه، میتونید دانلودش کنید و توی پروژه هاتون استفادش کنید. تست آنلاین و دانلود: pokka.bgub.dev/demo 🧠 هر روز یک قدم جلوتر در…"
+        "preview": "🟢 تازه‌ترین خبرهای امشب در دنیای فناوری و هوش مصنوعی. 🟡 تحلیل و پرسش‌وپاسخ هم‌زمان روی هزاران صفحه سند و تصویر با مدل‌های چندوجهی: نسل جدید سیستم‌های پردازش اسناد اکنون می‌توانند علاوه بر متن، نمودارها، دست‌خط‌ها و جداو…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1679,
+      "msg_url": "https://t.me/DigiPashm/1679",
+      "dry_run": false,
+      "preview": "ایلان ماسک: خودتون رو آماده کنین که سال 2027، خیلی عجیب خواهد بود! 🗿 دوز روزانه سم و طنز: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "پرشیا توییتر",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1960,
+      "msg_url": "https://t.me/PersiTweet/1960",
+      "dry_run": false,
+      "preview": "شوخی با ماجرای ازدواج نعیمه بس است؟ / نه من هنوز خسته نشدم! نظام‌دوست: من اصلا دنبال شوهر نیستم بعضی قضاوت‌ها دردناک است بعد از این همه سال بازیگری اتفاقی که دلم می‌خواهد برایم نیفتاده تازه در ۵۰ سالگی در چند رئالیتی‌شو…"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "album",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 368,
+      "msg_url": "https://t.me/GameGlitchIR/368",
+      "dry_run": false,
+      "preview": "روز پدر رو اول به اون پدرایی که جانانه برای خونوادشون تلاش کردن و تو این راه خم به ابرو نیاوردن تبریک میگیم و بعد به اون پدرهایی که دیگه بینمون نیستن و جای خالیشون هنوز هم سنگینی میکنه. روزتون مبارک مردهایی که خسته اید …"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 14524,
+      "msg_url": "https://t.me/CryptoNabze/14524",
+      "dry_run": false,
+      "preview": "💰 بایننس و BNB Chain با شرکت مالی تایوانی KGI تفاهم‌نامه همکاری امضا کردند. هدف این همکاری بررسی توکنیزه‌سازی دارایی‌های دنیای واقعی (RWA) و توسعه زیرساخت استیبل‌کوین‌هاست. #BNB #Binance #RWA ⚡ رصد فوری بازار ارزهای دیج…"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "آینده هوش مصنوعی",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 1208,
+      "msg_url": "https://t.me/Matin_Work/1208",
+      "dry_run": false,
+      "preview": "🟢 تازه‌ترین خبرهای امشب در دنیای فناوری و هوش مصنوعی. 🟡 تحلیل و پرسش‌وپاسخ هم‌زمان روی هزاران صفحه سند و تصویر با مدل‌های چندوجهی: نسل جدید سیستم‌های پردازش اسناد اکنون می‌توانند علاوه بر متن، نمودارها، دست‌خط‌ها و جداو…"
+    },
     {
       "timestamp_tehran": "2026-12-23T15:11:52+03:30",
       "dest": "@DigiPashm",
@@ -813,6 +873,33 @@
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 215,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)",
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی t.me (+45)",
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی t.me (+45)",
+        "عبارات دعوت/فروش (همین الان) (+25)"
+      ],
+      "snippet": "👑جزیره کابوسو رسماً افتتاح شد! 🎮بازی کن، تتر واقعی بگیر💎 فرق ایردراپ جزیره کابوسو با بقیه بازی‌های تلگرامی چیه؟ اینجا برای نقد کردن جایزه‌ات لازم نیست ماه‌ها م…"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "sticker",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "نوع مدیای غیرمجاز: sticker"
+      ],
+      "snippet": ""
+    },
     {
       "timestamp_tehran": "2026-12-23T15:11:52+03:30",
       "dest": "@DigiPashm",
@@ -1626,6 +1713,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+      "timestamp_utc": "2026-12-23T19:12:26+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-24T00:00:00+03:30",
+      "duration_sec": 47.43,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 2,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-23T15:11:52+03:30",
       "timestamp_utc": "2026-12-23T11:41:52+00:00",
