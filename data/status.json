@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-23T04:06:52+03:30",
-    "timestamp_utc": "2026-12-23T00:36:52+00:00",
+    "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+    "timestamp_utc": "2026-12-23T11:41:52+00:00",
     "trigger": "schedule",
     "dry_run": false,
-    "quiet_hours_skipped": true,
-    "next_scheduled_tehran": "2026-12-23T08:00:00+03:30",
-    "duration_sec": 0.0,
-    "checked": 0,
-    "posted": 0,
+    "quiet_hours_skipped": false,
+    "next_scheduled_tehran": "2026-12-23T16:00:00+03:30",
+    "duration_sec": 37.9,
+    "checked": 5,
+    "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 0,
+    "rejected_candidates": 11,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T23:01:06+03:30",
+      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 10,
+      "total_bot_posts": 11,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T23:01:06+03:30",
+      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T23:01:06+03:30",
+        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
         "dest": "@DigiPashm",
         "source_label": "بدگرام",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1677,
-        "msg_url": "https://t.me/DigiPashm/1677",
+        "footer_index": 2,
+        "msg_id": 1678,
+        "msg_url": "https://t.me/DigiPashm/1678",
         "dry_run": false,
-        "preview": "🔴 بابک زنجانی رسما کشورو گرفته دستش! قراره به زودی یه کارت به اسم دات وان پی عرضه کنه که به جای ریال، شما با ارز شخصی بابک زنجانی یعنی «دوتو» خرید میکنین!! 💀 تا پشمات نریخته عضو شو: @DigiPashm"
+        "preview": "🔴 رسانه رسمی خامنه‌ای، اولین عکس از مجتبی بعد از جنگ رو منتشر کرد! 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T23:01:06+03:30",
+      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 9,
+      "total_bot_posts": 10,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T23:01:06+03:30",
+      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T23:01:06+03:30",
+        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
-        "media_type": "text",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1958,
-        "msg_url": "https://t.me/PersiTweet/1958",
+        "footer_index": 1,
+        "msg_id": 1959,
+        "msg_url": "https://t.me/PersiTweet/1959",
         "dry_run": false,
-        "preview": "درس خوندیم دانشگاه قبول شیم دوباره گیر کردیم ور دل خانواده | quokka🐾 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
+        "preview": "🔴رسمی؛ لیست معروف ترین چهره‌های حال حاضر جهان منتشر شد : لیست دقیق‌تر از سایت رسمی iFAMOUS و امتیاز هر کدومشون : 1. کریستیانو رونالدو 🇵🇹 – ۴۹٫۲ 2. دونالد ترامپ 🇺🇸 – ۴۵٫۰ 3. جاستین بیبر 🇨🇦 – ۴۰٫۶ 4. لیونل مسی 🇦🇷 – ۴۰٫۶ 5…"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T23:01:06+03:30",
+      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 10,
+      "total_bot_posts": 11,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T23:01:06+03:30",
+      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T23:01:06+03:30",
+        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
         "media_type": "video",
-        "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 366,
-        "msg_url": "https://t.me/GameGlitchIR/366",
+        "ad_score": 45,
+        "footer_index": 2,
+        "msg_id": 367,
+        "msg_url": "https://t.me/GameGlitchIR/367",
         "dry_run": false,
-        "preview": "😖 میدونم ممکنه یکم عجیب باشه براتون ولی تیک تاک با فشار 🤘راکستار حساب این بنده خدایی که این ویدیو رو منتشر کرده بود مسدود کرد.😂 🟣#GTA #Meme 🤑 | khodesadi.com ✅ 🕹️ نبض خبرهای گیم و گیمینگ: @GameGlitchIR"
+        "preview": "#اگه_کونشو_نداری_نبین 6️⃣لامصب خشونت رو به اوج رسونده این راکستار، پشمام به این خون و خون ریزی😆 🏪خرید قانونی بازی های Playstation 🟣#GTA #Fun 🤑 | khodesadi.com ✅ ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T23:01:06+03:30",
+      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 9,
+      "total_bot_posts": 10,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T23:01:06+03:30",
+      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T23:01:06+03:30",
+        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
         "dest": "@CryptoNabze",
-        "source_label": "ارزجو",
+        "source_label": "رمزارز نیوز",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 14522,
-        "msg_url": "https://t.me/CryptoNabze/14522",
+        "footer_index": 1,
+        "msg_id": 14523,
+        "msg_url": "https://t.me/CryptoNabze/14523",
         "dry_run": false,
-        "preview": "✈️ پلتفرم Maestro One معاملات در تلگرام را با استفاده از یک موجودی واحد USDC ساده‌تر می‌کند. #MaestroOne #USDC #Crypto 📈 نبض لحظه‌ای بازار رمزارز: @CryptoNabze"
+        "preview": "🚀💰 اسپیس‌ایکس قرار است ۳۵٪ از فروش پیش‌بینی‌شده انویدیا در سال ۲۰۲۷ را به خود اختصاص دهد! نیویورک‌تایمز گزارش داده شرکت اسپیس‌ایکس ایلان ماسک، با نماد $SPCX، قرار است سهم بزرگی از درآمد آینده انویدیا را تشکیل دهد؛ سهمی …"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-22T23:01:06+03:30",
+      "last_post_at_tehran": "2026-12-23T15:11:52+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 11,
+      "total_bot_posts": 12,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-22T23:01:06+03:30",
+      "checked_at_tehran": "2026-12-23T15:11:52+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-22T23:01:06+03:30",
+        "timestamp_tehran": "2026-12-23T15:11:52+03:30",
         "dest": "@Matin_Work",
         "source_label": "لینوکسور",
-        "media_type": "text",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1206,
-        "msg_url": "https://t.me/Matin_Work/1206",
+        "footer_index": 3,
+        "msg_id": 1207,
+        "msg_url": "https://t.me/Matin_Work/1207",
         "dry_run": false,
-        "preview": "واقعیتش اینه که الان دیگه برنامه‌نویسی مثل قبل نیست، با ظهور ابزارهای AI حالا حتی اگه تجربه برنامه‌نویسی نداشته باشیم هم می‌تونیم با کمک هوش مصنوعی ایده‌هامون رو به پروژه‌های واقعی تبدیل کنیم، فقط کافیه بدونیم چطور درست…"
+        "preview": "این مدل اوپن تبدیل متن به صدا واقعا عالیه کلا 130 مگ حجمشه از 14 تا زبان از جمله فارسی ساپورت میکنه، میتونید دانلودش کنید و توی پروژه هاتون استفادش کنید. تست آنلاین و دانلود: pokka.bgub.dev/demo 🧠 هر روز یک قدم جلوتر در…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1678,
+      "msg_url": "https://t.me/DigiPashm/1678",
+      "dry_run": false,
+      "preview": "🔴 رسانه رسمی خامنه‌ای، اولین عکس از مجتبی بعد از جنگ رو منتشر کرد! 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1959,
+      "msg_url": "https://t.me/PersiTweet/1959",
+      "dry_run": false,
+      "preview": "🔴رسمی؛ لیست معروف ترین چهره‌های حال حاضر جهان منتشر شد : لیست دقیق‌تر از سایت رسمی iFAMOUS و امتیاز هر کدومشون : 1. کریستیانو رونالدو 🇵🇹 – ۴۹٫۲ 2. دونالد ترامپ 🇺🇸 – ۴۵٫۰ 3. جاستین بیبر 🇨🇦 – ۴۰٫۶ 4. لیونل مسی 🇦🇷 – ۴۰٫۶ 5…"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "video",
+      "ad_score": 45,
+      "footer_index": 2,
+      "msg_id": 367,
+      "msg_url": "https://t.me/GameGlitchIR/367",
+      "dry_run": false,
+      "preview": "#اگه_کونشو_نداری_نبین 6️⃣لامصب خشونت رو به اوج رسونده این راکستار، پشمام به این خون و خون ریزی😆 🏪خرید قانونی بازی های Playstation 🟣#GTA #Fun 🤑 | khodesadi.com ✅ ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 14523,
+      "msg_url": "https://t.me/CryptoNabze/14523",
+      "dry_run": false,
+      "preview": "🚀💰 اسپیس‌ایکس قرار است ۳۵٪ از فروش پیش‌بینی‌شده انویدیا در سال ۲۰۲۷ را به خود اختصاص دهد! نیویورک‌تایمز گزارش داده شرکت اسپیس‌ایکس ایلان ماسک، با نماد $SPCX، قرار است سهم بزرگی از درآمد آینده انویدیا را تشکیل دهد؛ سهمی …"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "لینوکسور",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1207,
+      "msg_url": "https://t.me/Matin_Work/1207",
+      "dry_run": false,
+      "preview": "این مدل اوپن تبدیل متن به صدا واقعا عالیه کلا 130 مگ حجمشه از 14 تا زبان از جمله فارسی ساپورت میکنه، میتونید دانلودش کنید و توی پروژه هاتون استفادش کنید. تست آنلاین و دانلود: pokka.bgub.dev/demo 🧠 هر روز یک قدم جلوتر در…"
+    },
     {
       "timestamp_tehran": "2026-12-22T23:01:06+03:30",
       "dest": "@DigiPashm",
@@ -753,6 +813,138 @@
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف بکن بکن خالصه 🥵🥵🥵"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف چوچول خوری خشن💕 🍑"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف لاپایی 📦🍑"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف هات برای خودارضایی 👌👌🥹"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف ممه خوری 🥰😏"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف زدن پرده بکارت 🍑🖤"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف لیس زدن واژن 💕🥰"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف سکسی حشری کننده🍑"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گیف کـ..ـص کردن🔞"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "photo",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "اخبار فیک نزارید"
+    },
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "عزیزانی که تو رابطه ان و درخواست گیف میکنن کانال ( @Lovekhis ) گیفاش بشدت پیشنهاد میشه!🌟🌟"
+    },
     {
       "timestamp_tehran": "2026-12-22T23:01:06+03:30",
       "dest": "@DigiPashm",
@@ -1434,6 +1626,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
+      "timestamp_utc": "2026-12-23T11:41:52+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-23T16:00:00+03:30",
+      "duration_sec": 37.9,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 11,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-23T04:06:52+03:30",
       "timestamp_utc": "2026-12-23T00:36:52+00:00",
