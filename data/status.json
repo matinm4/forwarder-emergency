@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-24T04:04:04+03:30",
-    "timestamp_utc": "2026-12-24T00:34:04+00:00",
+    "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+    "timestamp_utc": "2026-12-24T11:47:02+00:00",
     "trigger": "schedule",
     "dry_run": false,
-    "quiet_hours_skipped": true,
-    "next_scheduled_tehran": "2026-12-24T08:00:00+03:30",
-    "duration_sec": 0.0,
-    "checked": 0,
-    "posted": 0,
+    "quiet_hours_skipped": false,
+    "next_scheduled_tehran": "2026-12-24T16:00:00+03:30",
+    "duration_sec": 14.29,
+    "checked": 5,
+    "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 0,
+    "rejected_candidates": 5,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
+      "last_post_at_tehran": "2026-12-24T15:17:02+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 12,
+      "total_bot_posts": 13,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
+      "checked_at_tehran": "2026-12-24T15:17:02+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+        "timestamp_tehran": "2026-12-24T15:17:02+03:30",
         "dest": "@DigiPashm",
         "source_label": "بدگرام",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1679,
-        "msg_url": "https://t.me/DigiPashm/1679",
+        "footer_index": 0,
+        "msg_id": 1680,
+        "msg_url": "https://t.me/DigiPashm/1680",
         "dry_run": false,
-        "preview": "ایلان ماسک: خودتون رو آماده کنین که سال 2027، خیلی عجیب خواهد بود! 🗿 دوز روزانه سم و طنز: @DigiPashm"
+        "preview": "🔴 به طرز عجیبی، ۲۲۱ نفر در مراسم اعتکاف امسال توی مساجد دچار گاز گرفتگی شدن و الان توی بیمارستان بسترین! 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
+      "last_post_at_tehran": "2026-12-24T15:17:02+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 11,
+      "total_bot_posts": 12,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
+      "checked_at_tehran": "2026-12-24T15:17:02+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+        "timestamp_tehran": "2026-12-24T15:17:02+03:30",
         "dest": "@PersiTweet",
-        "source_label": "پرشیا توییتر",
-        "media_type": "video",
+        "source_label": "توییتی چنل",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1960,
-        "msg_url": "https://t.me/PersiTweet/1960",
+        "footer_index": 3,
+        "msg_id": 1961,
+        "msg_url": "https://t.me/PersiTweet/1961",
         "dry_run": false,
-        "preview": "شوخی با ماجرای ازدواج نعیمه بس است؟ / نه من هنوز خسته نشدم! نظام‌دوست: من اصلا دنبال شوهر نیستم بعضی قضاوت‌ها دردناک است بعد از این همه سال بازیگری اتفاقی که دلم می‌خواهد برایم نیفتاده تازه در ۵۰ سالگی در چند رئالیتی‌شو…"
+        "preview": "🔴 روزنامه تسلیم روز پدر رو اینجوری تبریک گفت : | جوانان ایران 📌 گلچین توییت‌های روز: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
+      "last_post_at_tehran": "2026-12-24T15:17:02+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 12,
+      "total_bot_posts": 13,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
+      "checked_at_tehran": "2026-12-24T15:17:02+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+        "timestamp_tehran": "2026-12-24T15:17:02+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیم بد نیوز",
-        "media_type": "album",
-        "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 368,
-        "msg_url": "https://t.me/GameGlitchIR/368",
+        "media_type": "photo",
+        "ad_score": 10,
+        "footer_index": 0,
+        "msg_id": 370,
+        "msg_url": "https://t.me/GameGlitchIR/370",
         "dry_run": false,
-        "preview": "روز پدر رو اول به اون پدرایی که جانانه برای خونوادشون تلاش کردن و تو این راه خم به ابرو نیاوردن تبریک میگیم و بعد به اون پدرهایی که دیگه بینمون نیستن و جای خالیشون هنوز هم سنگینی میکنه. روزتون مبارک مردهایی که خسته اید …"
+        "preview": "اونای امری | از گارناچو پرسیدم هدفت توی زندگی چیه؟ گفت اینکه توی 6️⃣GTA کنار لوسیا یه زندگی شاد داشته باشم ✈️ خرید اقساطی | نوبیکس شاپ 🎈 #Pennywise 💀 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
+      "last_post_at_tehran": "2026-12-24T15:17:02+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 11,
+      "total_bot_posts": 12,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
+      "checked_at_tehran": "2026-12-24T15:17:02+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+        "timestamp_tehran": "2026-12-24T15:17:02+03:30",
         "dest": "@CryptoNabze",
         "source_label": "ارزجو",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 14524,
-        "msg_url": "https://t.me/CryptoNabze/14524",
+        "footer_index": 3,
+        "msg_id": 14525,
+        "msg_url": "https://t.me/CryptoNabze/14525",
         "dry_run": false,
-        "preview": "💰 بایننس و BNB Chain با شرکت مالی تایوانی KGI تفاهم‌نامه همکاری امضا کردند. هدف این همکاری بررسی توکنیزه‌سازی دارایی‌های دنیای واقعی (RWA) و توسعه زیرساخت استیبل‌کوین‌هاست. #BNB #Binance #RWA ⚡ رصد فوری بازار ارزهای دیج…"
+        "preview": "🇯🇵 قانون‌گذاران ژاپن در حال حرکت به سمت اعمال مقررات مشابه اوراق بهادار بر بازار رمزارزها هستند. #Japan #CryptoRegulation #Crypto 🌐 اخبار مهم دنیای بلاکچین و کریپتو: @CryptoNabze"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-23T22:42:26+03:30",
+      "last_post_at_tehran": "2026-12-24T15:17:02+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 13,
+      "total_bot_posts": 14,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-23T22:42:26+03:30",
+      "checked_at_tehran": "2026-12-24T15:17:02+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-23T22:42:26+03:30",
+        "timestamp_tehran": "2026-12-24T15:17:02+03:30",
         "dest": "@Matin_Work",
-        "source_label": "آینده هوش مصنوعی",
-        "media_type": "photo",
+        "source_label": "متین سنپای",
+        "media_type": "text",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1208,
-        "msg_url": "https://t.me/Matin_Work/1208",
+        "footer_index": 1,
+        "msg_id": 1209,
+        "msg_url": "https://t.me/Matin_Work/1209",
         "dry_run": false,
-        "preview": "🟢 تازه‌ترین خبرهای امشب در دنیای فناوری و هوش مصنوعی. 🟡 تحلیل و پرسش‌وپاسخ هم‌زمان روی هزاران صفحه سند و تصویر با مدل‌های چندوجهی: نسل جدید سیستم‌های پردازش اسناد اکنون می‌توانند علاوه بر متن، نمودارها، دست‌خط‌ها و جداو…"
+        "preview": "هر آیپی‌ای هم اجازه نمیده متاسفانه. مثلا با خود وی پی ان آرمان برید نمیاره چون روی cdn fastly میندازه امریکا رو اگر اکستنشن جوابگو نیست، باید بگردید 💻 دنیای کد، لینوکس و AI: @Matin_Work"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 1680,
+      "msg_url": "https://t.me/DigiPashm/1680",
+      "dry_run": false,
+      "preview": "🔴 به طرز عجیبی، ۲۲۱ نفر در مراسم اعتکاف امسال توی مساجد دچار گاز گرفتگی شدن و الان توی بیمارستان بسترین! 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1961,
+      "msg_url": "https://t.me/PersiTweet/1961",
+      "dry_run": false,
+      "preview": "🔴 روزنامه تسلیم روز پدر رو اینجوری تبریک گفت : | جوانان ایران 📌 گلچین توییت‌های روز: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "photo",
+      "ad_score": 10,
+      "footer_index": 0,
+      "msg_id": 370,
+      "msg_url": "https://t.me/GameGlitchIR/370",
+      "dry_run": false,
+      "preview": "اونای امری | از گارناچو پرسیدم هدفت توی زندگی چیه؟ گفت اینکه توی 6️⃣GTA کنار لوسیا یه زندگی شاد داشته باشم ✈️ خرید اقساطی | نوبیکس شاپ 🎈 #Pennywise 💀 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 14525,
+      "msg_url": "https://t.me/CryptoNabze/14525",
+      "dry_run": false,
+      "preview": "🇯🇵 قانون‌گذاران ژاپن در حال حرکت به سمت اعمال مقررات مشابه اوراق بهادار بر بازار رمزارزها هستند. #Japan #CryptoRegulation #Crypto 🌐 اخبار مهم دنیای بلاکچین و کریپتو: @CryptoNabze"
+    },
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "متین سنپای",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1209,
+      "msg_url": "https://t.me/Matin_Work/1209",
+      "dry_run": false,
+      "preview": "هر آیپی‌ای هم اجازه نمیده متاسفانه. مثلا با خود وی پی ان آرمان برید نمیاره چون روی cdn fastly میندازه امریکا رو اگر اکستنشن جوابگو نیست، باید بگردید 💻 دنیای کد، لینوکس و AI: @Matin_Work"
+    },
     {
       "timestamp_tehran": "2026-12-23T22:42:26+03:30",
       "dest": "@DigiPashm",
@@ -822,57 +882,74 @@
       "msg_url": "https://t.me/DigiPashm/1646",
       "dry_run": false,
       "preview": "یه زوج به اسم علی و نازنین باهم رفتن توی کلاس آنلاین و این صحنه‌هارو حلق کردن: 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
-    },
-    {
-      "timestamp_tehran": "2026-12-16T12:15:16+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "توییتی چنل",
-      "media_type": "video",
-      "ad_score": 0,
-      "footer_index": 0,
-      "msg_id": 1930,
-      "msg_url": "https://t.me/PersiTweet/1930",
-      "dry_run": false,
-      "preview": "دیشب صداوسیما واسه اولین بار به مردم nude داد : + نام سریال : «نسخه آزمایشی» | 1991 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
-    },
-    {
-      "timestamp_tehran": "2026-12-16T12:15:16+03:30",
-      "dest": "@GameGlitchIR",
-      "source_label": "گیم بد نیوز",
-      "media_type": "video",
-      "ad_score": 10,
-      "footer_index": 0,
-      "msg_id": 336,
-      "msg_url": "https://t.me/GameGlitchIR/336",
-      "dry_run": false,
-      "preview": "لحظاتی در کنار اسطوره: ❤️ پایین ترین قیمت GTA VI | نوبیکس شاپ 🎈 #Pennywise 💀 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
-    },
-    {
-      "timestamp_tehran": "2026-12-16T12:15:16+03:30",
-      "dest": "@CryptoNabze",
-      "source_label": "رمزارز نیوز",
-      "media_type": "photo",
-      "ad_score": 35,
-      "footer_index": 0,
-      "msg_id": 14494,
-      "msg_url": "https://t.me/CryptoNabze/14494",
-      "dry_run": false,
-      "preview": "🔴 یک قدم مهم برای محافظت از بیت‌کوین در برابر کامپیوترهای کوانتومی! چارچوب امضای دیجیتال پساکوانتومی SHRINCS رسماً شماره پیشنهادی BIP-363 را در فرایند توسعه بیت‌کوین دریافت کرد. این چارچوب با هدف تقویت امنیت امضاهای دیج…"
-    },
-    {
-      "timestamp_tehran": "2026-12-16T12:15:16+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "لینوکسور",
-      "media_type": "video",
-      "ad_score": 0,
-      "footer_index": 0,
-      "msg_id": 1175,
-      "msg_url": "https://t.me/Matin_Work/1175",
-      "dry_run": false,
-      "preview": "تصور کن یه داشبورد داری که تعداد سفارش‌ها، موجودی انبار یا لایک‌های پست‌ها رو نشون می‌ده. هر بار که اطلاعات دیتابیس تغییر می‌کنه، مجبور نباشی دوباره Query اجرا کنی یا با Polling هر چند ثانیه دیتابیس رو چک کنی. Kyber دقی…"
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گاز گرفتگی❌ گوز گرفتگی✅"
+    },
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "کـ..ـص و کـ..ـون خالشونو پاره میکنن"
+    },
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "خاله رو گیر میارن میبرن خونه باغ حسابی چند نفری میریزن روی سرش جرش میدن 🤤💦 مشاهده فیلمش 🔞🇮🇷"
+    },
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "بدگرام",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "گاز گرفتگی❌ گوز گرفتگی✅"
+    },
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "میهن بلاکچین",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 200,
+      "reasons": [
+        "لینک ریفرال/دعوت (+100)",
+        "لینک خارجی mihanblockchain.com (+10)",
+        "لینک خارجی x.com (+10)",
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی instagram.com (+45)",
+        "لینک خارجی mihanblockchain.com (+10)",
+        "عبارات دعوت/فروش (کلیک کنید) (+25)"
+      ],
+      "snippet": "جریان ورودی رمزارز به نهادهای تحریم‌شده در سال ۲۰۲۶ حدود ۳۲ درصد کاهش یافت 🚨 جریان ورودی ارز دیجیتال به نهادهای تحریم‌شده در سال ۲۰۲۶ حدود ۳۲ درصد کاهش یافت و …"
+    },
     {
       "timestamp_tehran": "2026-12-23T22:42:26+03:30",
       "dest": "@CryptoNabze",
@@ -1713,6 +1790,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-24T15:17:02+03:30",
+      "timestamp_utc": "2026-12-24T11:47:02+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-24T16:00:00+03:30",
+      "duration_sec": 14.29,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 5,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-24T04:04:04+03:30",
       "timestamp_utc": "2026-12-24T00:34:04+00:00",
