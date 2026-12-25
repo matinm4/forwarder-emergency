@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-25T03:57:52+03:30",
-    "timestamp_utc": "2026-12-25T00:27:52+00:00",
+    "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+    "timestamp_utc": "2026-12-25T11:41:40+00:00",
     "trigger": "schedule",
     "dry_run": false,
-    "quiet_hours_skipped": true,
-    "next_scheduled_tehran": "2026-12-25T08:00:00+03:30",
-    "duration_sec": 0.0,
-    "checked": 0,
-    "posted": 0,
+    "quiet_hours_skipped": false,
+    "next_scheduled_tehran": "2026-12-25T16:00:00+03:30",
+    "duration_sec": 18.49,
+    "checked": 5,
+    "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 0,
+    "rejected_candidates": 2,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-24T22:32:24+03:30",
+      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 14,
+      "total_bot_posts": 15,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-24T22:32:24+03:30",
+      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-24T22:32:24+03:30",
+        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
         "dest": "@DigiPashm",
-        "source_label": "چیزبرگرز",
-        "media_type": "video",
+        "source_label": "بدگرام",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1681,
-        "msg_url": "https://t.me/DigiPashm/1681",
+        "footer_index": 2,
+        "msg_id": 1682,
+        "msg_url": "https://t.me/DigiPashm/1682",
         "dry_run": false,
-        "preview": "ویدیو وایرال شده از حرکت نمایشی یک هموطن با تویوتا خرگوشی کنار ساحل که عرب‌های حوزه خلیج فارس با دیدنش انگشت به سوراخ موندن🔥 💀 تا پشمات نریخته عضو شو: @DigiPashm"
+        "preview": "🔴 فوری، علی الزیدی نخست وزیر جدید عراق: تا ۶ ماه آینده، حشدالشعبی و تمام گروه‌های وابسته به جمهوری اسلامی در عراق، به طور کامل خلع سلاح و جمع آوری میشن. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-24T22:32:24+03:30",
+      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 13,
+      "total_bot_posts": 14,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-24T22:32:24+03:30",
+      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-24T22:32:24+03:30",
+        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
         "dest": "@PersiTweet",
-        "source_label": "توییتی چنل",
+        "source_label": "پرشیا توییتر",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1962,
-        "msg_url": "https://t.me/PersiTweet/1962",
+        "footer_index": 1,
+        "msg_id": 1963,
+        "msg_url": "https://t.me/PersiTweet/1963",
         "dry_run": false,
-        "preview": "الجزیره به نقل از یک منبع امنیتی عراقی: حمله هوایی دو خودرو را در منطقه جرف در شمال استان بابل هدف قرار داد. 🔷 طبق گزارشات منابع عراقی، این حمله توسط یک فروند پهپاد تهاجمی \"MQ-9A Reaper\" انجام شده است. | OPT 🐦 توییت‌های…"
+        "preview": "گاهی اوقات چهره ی شخص هیچ یک از معیارهای شیک بودن رو نداره امااااااا رفتارش خداست رفتار و گفتارش اونقدر شیکه که میتونه مدتها میخکوبت کنه *zari☘️* ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-24T22:32:24+03:30",
+      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 14,
+      "total_bot_posts": 15,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-24T22:32:24+03:30",
+      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-24T22:32:24+03:30",
+        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
         "media_type": "video",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 371,
-        "msg_url": "https://t.me/GameGlitchIR/371",
+        "footer_index": 2,
+        "msg_id": 372,
+        "msg_url": "https://t.me/GameGlitchIR/372",
         "dry_run": false,
-        "preview": "⚡ سلاطین فک کنم اشتباهی 🙂GTA ورژن کاکولد ادیشن رو خریدم: 🟣#GTAVI #Meme 🤑 | دی ال گیمز✅ 🕹️ نبض خبرهای گیم و گیمینگ: @GameGlitchIR"
+        "preview": "آغا یکی جلوی مادای 6️⃣ GTA رو بگیره.🤩 🏆 اینا دیگه رسما از کنترل خارج شدن.🌟 هر ماد از کرکتر های انیمه‌ای 🤩 رو آوردن حراج کردن.🤣 🟣#GTA #Meme 🤑 | دی ال گیمز✅ ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-24T22:32:24+03:30",
+      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 13,
+      "total_bot_posts": 14,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-24T22:32:24+03:30",
+      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-24T22:32:24+03:30",
+        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
         "dest": "@CryptoNabze",
         "source_label": "ارزجو",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 14526,
-        "msg_url": "https://t.me/CryptoNabze/14526",
+        "footer_index": 1,
+        "msg_id": 14527,
+        "msg_url": "https://t.me/CryptoNabze/14527",
         "dry_run": false,
-        "preview": "☄️جامعه Scroll با طرح انتقال به یک شبکه هوش مصنوعی خصوصی و دارای دسترسی محدود موافقت کرد. #Scroll #AI #Crypto 📈 نبض لحظه‌ای بازار رمزارز: @CryptoNabze"
+        "preview": "💥 15 بلاکچین برتر از نظر درآمد در سال 2026 Canton، ترون، اتریوم، رابین‌هود، بیس، سولانا، پالیگان، BNB Chain، هایپرلیکویید، آربیتروم، اینجکتیو، آوالانچ، موناد، ICP و استارک‌نت. #Blockchain #Crypto #Revenue 🪙 تازه‌ترین خب…"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-24T22:32:24+03:30",
+      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 15,
+      "total_bot_posts": 16,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-24T22:32:24+03:30",
+      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-24T22:32:24+03:30",
+        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
         "dest": "@Matin_Work",
-        "source_label": "لینوکسور",
-        "media_type": "gif",
+        "source_label": "آینده هوش مصنوعی",
+        "media_type": "text",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1210,
-        "msg_url": "https://t.me/Matin_Work/1210",
+        "footer_index": 3,
+        "msg_id": 1211,
+        "msg_url": "https://t.me/Matin_Work/1211",
         "dry_run": false,
-        "preview": "اگه از AI برای نوشتن مقاله استفاده میکنید این اسکیل خیلی خوبه، من با Gemini Neon تست کردم و خیلی راضی بودم. github.com/conorbronsdon/avoid-ai-writing ~ Pizza__Geek ⚡ اخبار و ابزارهای هوش مصنوعی و تک: @Matin_Work"
+        "preview": "🔺 مجبور کردن هوش مصنوعی به شبیه‌سازی مکالمه واقعی قبل از جلسات مهم یا مصاحبه‌ها. 🔻 کلید طلایی امروز: هر وقت می‌خواهید برای یک جلسه مهم، مذاکره یا ارائه آماده شوید، این جمله را بنویسید: «نقش یک طرف مذاکره سخت‌گیر را بازی…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1682,
+      "msg_url": "https://t.me/DigiPashm/1682",
+      "dry_run": false,
+      "preview": "🔴 فوری، علی الزیدی نخست وزیر جدید عراق: تا ۶ ماه آینده، حشدالشعبی و تمام گروه‌های وابسته به جمهوری اسلامی در عراق، به طور کامل خلع سلاح و جمع آوری میشن. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "پرشیا توییتر",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1963,
+      "msg_url": "https://t.me/PersiTweet/1963",
+      "dry_run": false,
+      "preview": "گاهی اوقات چهره ی شخص هیچ یک از معیارهای شیک بودن رو نداره امااااااا رفتارش خداست رفتار و گفتارش اونقدر شیکه که میتونه مدتها میخکوبت کنه *zari☘️* ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 372,
+      "msg_url": "https://t.me/GameGlitchIR/372",
+      "dry_run": false,
+      "preview": "آغا یکی جلوی مادای 6️⃣ GTA رو بگیره.🤩 🏆 اینا دیگه رسما از کنترل خارج شدن.🌟 هر ماد از کرکتر های انیمه‌ای 🤩 رو آوردن حراج کردن.🤣 🟣#GTA #Meme 🤑 | دی ال گیمز✅ ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 14527,
+      "msg_url": "https://t.me/CryptoNabze/14527",
+      "dry_run": false,
+      "preview": "💥 15 بلاکچین برتر از نظر درآمد در سال 2026 Canton، ترون، اتریوم، رابین‌هود، بیس، سولانا، پالیگان، BNB Chain، هایپرلیکویید، آربیتروم، اینجکتیو، آوالانچ، موناد، ICP و استارک‌نت. #Blockchain #Crypto #Revenue 🪙 تازه‌ترین خب…"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "آینده هوش مصنوعی",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1211,
+      "msg_url": "https://t.me/Matin_Work/1211",
+      "dry_run": false,
+      "preview": "🔺 مجبور کردن هوش مصنوعی به شبیه‌سازی مکالمه واقعی قبل از جلسات مهم یا مصاحبه‌ها. 🔻 کلید طلایی امروز: هر وقت می‌خواهید برای یک جلسه مهم، مذاکره یا ارائه آماده شوید، این جمله را بنویسید: «نقش یک طرف مذاکره سخت‌گیر را بازی…"
+    },
     {
       "timestamp_tehran": "2026-12-24T22:32:24+03:30",
       "dest": "@DigiPashm",
@@ -822,69 +882,34 @@
       "msg_url": "https://t.me/DigiPashm/1650",
       "dry_run": false,
       "preview": "هوا هوای زیرپا گذاشتن تمام شئونات اخلاقیه. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "توییتی چنل",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 1932,
-      "msg_url": "https://t.me/PersiTweet/1932",
-      "dry_run": false,
-      "preview": "مملکتی که حقوق مردمش به ۷۰ دلار رسیده یعنی 12*70*30=25,200 دلار کل عمر یک نفر در صورتی که شغل پیدا کند 25 هزار دلار قیمت گذاری میشود عمر و وقت و زندگی بی ارزش‌ترین چیز در اینجاست آدم در اینجا مفت است | Thor marvel 😄 حال…"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
-      "dest": "@GameGlitchIR",
-      "source_label": "گیمز دی‌ال",
-      "media_type": "photo",
-      "ad_score": 45,
-      "footer_index": 2,
-      "msg_id": 338,
-      "msg_url": "https://t.me/GameGlitchIR/338",
-      "dry_run": false,
-      "preview": "😺😼 هایپ The Witcher IV تمومی نداره ثبت 2 میلیون ویش لیست فقط تنها چند روز بعد انتشار تریلر😏 ❤️ بازی ویچر 4 تا اینجای کار: دریافت جایزه «موردانتظارترین بازی سال» در مراسم گیم اواردز صدرنشینی جدول فعال‌ترین ویش‌لیست‌های ا…"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
-      "dest": "@CryptoNabze",
-      "source_label": "ارزجو",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 14496,
-      "msg_url": "https://t.me/CryptoNabze/14496",
-      "dry_run": false,
-      "preview": "🔴 خروج 7.83 میلیارد دلار سرمایه از ETFهای اسپات بیت‌کوین از ابتدای نوامبر! صندوق‌های قابل معامله بیت‌کوین با موج سنگین خروج سرمایه مواجه شده‌اند؛ نشانه‌ای از کاهش تقاضای سرمایه‌گذاران نهادی در بازار. #Bitcoin #BTC #ETF …"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "امنیت و کامپیوتر",
-      "media_type": "gif",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 1178,
-      "msg_url": "https://t.me/Matin_Work/1178",
-      "dry_run": false,
-      "preview": "⚡ اخبار و ابزارهای هوش مصنوعی و تک: @Matin_Work"
-    },
-    {
-      "timestamp_tehran": "2026-12-16T23:29:18+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "بدگرام",
-      "media_type": "album",
-      "ad_score": 0,
-      "footer_index": 1,
-      "msg_id": 1647,
-      "msg_url": "https://t.me/DigiPashm/1647",
-      "dry_run": false,
-      "preview": "🔴 جدیدا یه بازی ساخته شده که شما در نقش یکی از نیروهای معترض و مخالف حکومت هستین؛ موافقین نظام و بسیجی‌ها، آخوندها و... مثل زامبی به سمت شما حمله‌ور میشن و شما باید اونارو بکشین! هر چه به مراحل بالاتری برین، با سران بال…"
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "سکس چت دانش آموزی : ✨✨"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 135,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)",
+        "منشن کانال/آیدی دیگر @FuckClass (+35)"
+      ],
+      "snippet": "فیلم لو رفته از دخترای شر و شیطون یکی از دبیرستان های کرج دراومده از هم لب میگیرن قلیون بردن سر کلاس نمیدونم یکی سیگار میکشه یکی بچشو ب دنیا میاره یکی شیک میزن…"
+    },
     {
       "timestamp_tehran": "2026-12-24T22:32:24+03:30",
       "dest": "@DigiPashm",
@@ -1850,6 +1875,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+      "timestamp_utc": "2026-12-25T11:41:40+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-25T16:00:00+03:30",
+      "duration_sec": 18.49,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 2,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-25T03:57:52+03:30",
       "timestamp_utc": "2026-12-25T00:27:52+00:00",
