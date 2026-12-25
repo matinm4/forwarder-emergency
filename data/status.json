@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-25T15:11:40+03:30",
-    "timestamp_utc": "2026-12-25T11:41:40+00:00",
+    "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+    "timestamp_utc": "2026-12-25T18:53:38+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-25T16:00:00+03:30",
-    "duration_sec": 18.49,
+    "next_scheduled_tehran": "2026-12-26T00:00:00+03:30",
+    "duration_sec": 26.03,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 2,
+    "rejected_candidates": 6,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
+      "last_post_at_tehran": "2026-12-25T22:23:38+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 15,
+      "total_bot_posts": 16,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
+      "checked_at_tehran": "2026-12-25T22:23:38+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+        "timestamp_tehran": "2026-12-25T22:23:38+03:30",
         "dest": "@DigiPashm",
         "source_label": "بدگرام",
-        "media_type": "photo",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1682,
-        "msg_url": "https://t.me/DigiPashm/1682",
+        "footer_index": 3,
+        "msg_id": 1683,
+        "msg_url": "https://t.me/DigiPashm/1683",
         "dry_run": false,
-        "preview": "🔴 فوری، علی الزیدی نخست وزیر جدید عراق: تا ۶ ماه آینده، حشدالشعبی و تمام گروه‌های وابسته به جمهوری اسلامی در عراق، به طور کامل خلع سلاح و جمع آوری میشن. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+        "preview": "دغدغه مردم در زمان شاه؛ دارن اعتراض میکنن که روزی یه کیلو گوشت بیشتر نمیتونن بخرن! 🗿 دوز روزانه سم و طنز: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
+      "last_post_at_tehran": "2026-12-25T22:23:38+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 14,
+      "total_bot_posts": 15,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
+      "checked_at_tehran": "2026-12-25T22:23:38+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+        "timestamp_tehran": "2026-12-25T22:23:38+03:30",
         "dest": "@PersiTweet",
-        "source_label": "پرشیا توییتر",
+        "source_label": "توییتی چنل",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1963,
-        "msg_url": "https://t.me/PersiTweet/1963",
+        "footer_index": 2,
+        "msg_id": 1964,
+        "msg_url": "https://t.me/PersiTweet/1964",
         "dry_run": false,
-        "preview": "گاهی اوقات چهره ی شخص هیچ یک از معیارهای شیک بودن رو نداره امااااااا رفتارش خداست رفتار و گفتارش اونقدر شیکه که میتونه مدتها میخکوبت کنه *zari☘️* ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
+        "preview": "🔴 نفر اول کوییز جایزه داره 😄 حال خوب با توییت‌های فارسی: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
+      "last_post_at_tehran": "2026-12-25T22:23:38+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 15,
+      "total_bot_posts": 16,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
+      "checked_at_tehran": "2026-12-25T22:23:38+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+        "timestamp_tehran": "2026-12-25T22:23:38+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
-        "media_type": "video",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 372,
-        "msg_url": "https://t.me/GameGlitchIR/372",
+        "footer_index": 3,
+        "msg_id": 373,
+        "msg_url": "https://t.me/GameGlitchIR/373",
         "dry_run": false,
-        "preview": "آغا یکی جلوی مادای 6️⃣ GTA رو بگیره.🤩 🏆 اینا دیگه رسما از کنترل خارج شدن.🌟 هر ماد از کرکتر های انیمه‌ای 🤩 رو آوردن حراج کردن.🤣 🟣#GTA #Meme 🤑 | دی ال گیمز✅ ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
+        "preview": "🦹🦹 همیشه برای خلق یک شاشکار باید از یک شاهکار واقعی الهام گرفت: 🟣#Marvel #Shrek 🤑 | دی ال گیمز ✅ 🔥 همه چیز از دنیای گیم: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
+      "last_post_at_tehran": "2026-12-25T22:23:38+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 14,
+      "total_bot_posts": 15,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
+      "checked_at_tehran": "2026-12-25T22:23:38+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+        "timestamp_tehran": "2026-12-25T22:23:38+03:30",
         "dest": "@CryptoNabze",
-        "source_label": "ارزجو",
+        "source_label": "رمزارز نیوز",
         "media_type": "photo",
-        "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 14527,
-        "msg_url": "https://t.me/CryptoNabze/14527",
+        "ad_score": 10,
+        "footer_index": 2,
+        "msg_id": 14528,
+        "msg_url": "https://t.me/CryptoNabze/14528",
         "dry_run": false,
-        "preview": "💥 15 بلاکچین برتر از نظر درآمد در سال 2026 Canton، ترون، اتریوم، رابین‌هود، بیس، سولانا، پالیگان، BNB Chain، هایپرلیکویید، آربیتروم، اینجکتیو، آوالانچ، موناد، ICP و استارک‌نت. #Blockchain #Crypto #Revenue 🪙 تازه‌ترین خب…"
+        "preview": "📉 21Shares شش ETF کریپتویی آمریکا را جمع می‌کند شرکت 21Shares انحلال شش ETF فهرست‌شده در آمریکا را آغاز کرده است؛ از جمله سه صندوق اهرمی مرتبط با HYPE، سویی و دوج‌کوین، دو صندوق شاخص کریپتو و صندوق Canton Network. معامل…"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-25T15:11:40+03:30",
+      "last_post_at_tehran": "2026-12-25T22:23:38+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 16,
+      "total_bot_posts": 17,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-25T15:11:40+03:30",
+      "checked_at_tehran": "2026-12-25T22:23:38+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-25T15:11:40+03:30",
+        "timestamp_tehran": "2026-12-25T22:23:38+03:30",
         "dest": "@Matin_Work",
-        "source_label": "آینده هوش مصنوعی",
-        "media_type": "text",
+        "source_label": "امنیت و کامپیوتر",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1211,
-        "msg_url": "https://t.me/Matin_Work/1211",
+        "footer_index": 0,
+        "msg_id": 1212,
+        "msg_url": "https://t.me/Matin_Work/1212",
         "dry_run": false,
-        "preview": "🔺 مجبور کردن هوش مصنوعی به شبیه‌سازی مکالمه واقعی قبل از جلسات مهم یا مصاحبه‌ها. 🔻 کلید طلایی امروز: هر وقت می‌خواهید برای یک جلسه مهم، مذاکره یا ارائه آماده شوید، این جمله را بنویسید: «نقش یک طرف مذاکره سخت‌گیر را بازی…"
+        "preview": "‌ 🔶هر بار که فایلی را روی فلش مموری یا SSD ذخیره می‌کنید، یکی از شگفت‌انگیزترین پدیده‌های فیزیک کوانتومی در ابعاد نانومتری رخ می‌دهد. در حافظه‌های فلش، میدان الکتریکی به الکترون‌ها امکان می‌دهد با استفاده از پدیده‌ای به…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1683,
+      "msg_url": "https://t.me/DigiPashm/1683",
+      "dry_run": false,
+      "preview": "دغدغه مردم در زمان شاه؛ دارن اعتراض میکنن که روزی یه کیلو گوشت بیشتر نمیتونن بخرن! 🗿 دوز روزانه سم و طنز: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1964,
+      "msg_url": "https://t.me/PersiTweet/1964",
+      "dry_run": false,
+      "preview": "🔴 نفر اول کوییز جایزه داره 😄 حال خوب با توییت‌های فارسی: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 373,
+      "msg_url": "https://t.me/GameGlitchIR/373",
+      "dry_run": false,
+      "preview": "🦹🦹 همیشه برای خلق یک شاشکار باید از یک شاهکار واقعی الهام گرفت: 🟣#Marvel #Shrek 🤑 | دی ال گیمز ✅ 🔥 همه چیز از دنیای گیم: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "ad_score": 10,
+      "footer_index": 2,
+      "msg_id": 14528,
+      "msg_url": "https://t.me/CryptoNabze/14528",
+      "dry_run": false,
+      "preview": "📉 21Shares شش ETF کریپتویی آمریکا را جمع می‌کند شرکت 21Shares انحلال شش ETF فهرست‌شده در آمریکا را آغاز کرده است؛ از جمله سه صندوق اهرمی مرتبط با HYPE، سویی و دوج‌کوین، دو صندوق شاخص کریپتو و صندوق Canton Network. معامل…"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "امنیت و کامپیوتر",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 1212,
+      "msg_url": "https://t.me/Matin_Work/1212",
+      "dry_run": false,
+      "preview": "‌ 🔶هر بار که فایلی را روی فلش مموری یا SSD ذخیره می‌کنید، یکی از شگفت‌انگیزترین پدیده‌های فیزیک کوانتومی در ابعاد نانومتری رخ می‌دهد. در حافظه‌های فلش، میدان الکتریکی به الکترون‌ها امکان می‌دهد با استفاده از پدیده‌ای به…"
+    },
     {
       "timestamp_tehran": "2026-12-25T15:11:40+03:30",
       "dest": "@DigiPashm",
@@ -822,69 +882,81 @@
       "msg_url": "https://t.me/DigiPashm/1651",
       "dry_run": false,
       "preview": "🗿 دوز روزانه سم و طنز: @DigiPashm"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "پرشیا توییتر",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 1933,
-      "msg_url": "https://t.me/PersiTweet/1933",
-      "dry_run": false,
-      "preview": "فعالیت اصناف کرمان تا ساعت ۲۰ محدود شد 🔹مدیرکل مدیریت بحران استانداری کرمان از اعمال محدودیت زمانی فعالیت واحدهای صنفی این استان از ساعت ۸ صبح تا ۲۰ با هدف مدیریت مصرف انرژی و مقابله با افت دما خبر داد/yjc 》OPT《 📌 گلچین…"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
-      "dest": "@GameGlitchIR",
-      "source_label": "گیمز دی‌ال",
-      "media_type": "photo",
-      "ad_score": 45,
-      "footer_index": 3,
-      "msg_id": 339,
-      "msg_url": "https://t.me/GameGlitchIR/339",
-      "dry_run": false,
-      "preview": "ایران🇮🇷 با ۲.۴ میلیون نفر همجـنسگرا🏳️‍🌈 در رتبه ۱۳ کشورهای دارای بیشترین همجـنسگرا قرار گرفته. 1. 🇮🇳 هند — 38.6 میلیون نفر. 2. 🇨🇳 چین — 37.4 میلیون نفر. 3. 🇺🇸 آمریکا — 9.2 میلیون نفر. 4. 🇮🇩 اندونزی — 7.5 میلیون نفر. 5. …"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
-      "dest": "@CryptoNabze",
-      "source_label": "ارزجو",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 14497,
-      "msg_url": "https://t.me/CryptoNabze/14497",
-      "dry_run": false,
-      "preview": "🚨 آرای موافق در مجلس نمایندگان آمریکا برای لغو وتوی احتمالی ترامپ درباره قانون شفافیت اسناد اپستین (نسخه دوم) از مرز 290 رأی، معادل دوسوم آرای موردنیاز، عبور کرده است. #EpsteinFiles #Trump #USPolitics 🌐 اخبار مهم دنیای …"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T21:28:58+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "لینوکسور",
-      "media_type": "video",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 1179,
-      "msg_url": "https://t.me/Matin_Work/1179",
-      "dry_run": false,
-      "preview": "اسباب بازی های نسل جدید رو ببینید! زمان ما شمشیر پلاستیکی میخریدن واسمون بعد با همون خودمونو کتک میزدن😁 🧠 هر روز یک قدم جلوتر در دنیای فناوری: @Matin_Work"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "بدگرام",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 1650,
-      "msg_url": "https://t.me/DigiPashm/1650",
-      "dry_run": false,
-      "preview": "هوا هوای زیرپا گذاشتن تمام شئونات اخلاقیه. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "کل آبش خالی شد تو کـ..ـصـم..."
+    },
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "آب داغش دیوونم کرده بود ک یهو شروع کرد.."
+    },
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "چوچـ_ـولمو گرفت بین دوتا انگشتشو فشار داد و از پشتم با سوارخ باســ_ـنم بازی می‌کرد داشتم دیگه به خودم می‌پیچدم که از جلو انگشتشو کرد تو و چند بار عقب جلو کرد. …"
+    },
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "پردمو با کیر کلفتش پاره کرد..."
+    },
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "یهو امیرعلی کـ..ـیرشو فرو کرد کرد تو کـ..ـصم و ..."
+    },
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "زبون عمو روی چوچولم بود و ک.یر پسر عمو روی سوراخم خودمو به ک.یر امیر علی پسر عموم میفشردم و آه میکشیدم -آههههییی امیر علی اون ک.یر کلفتتو بکن توم عمو با شنیدن …"
+    },
     {
       "timestamp_tehran": "2026-12-25T15:11:40+03:30",
       "dest": "@DigiPashm",
@@ -1875,6 +1947,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
+      "timestamp_utc": "2026-12-25T18:53:38+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-26T00:00:00+03:30",
+      "duration_sec": 26.03,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 6,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-25T15:11:40+03:30",
       "timestamp_utc": "2026-12-25T11:41:40+00:00",
