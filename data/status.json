@@ -1,12 +1,12 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-26T14:40:31+03:30",
-    "timestamp_utc": "2026-12-26T11:10:31+00:00",
+    "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+    "timestamp_utc": "2026-12-26T17:47:17+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-26T16:00:00+03:30",
-    "duration_sec": 35.67,
+    "next_scheduled_tehran": "2026-12-26T22:00:00+03:30",
+    "duration_sec": 44.52,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-26T14:40:31+03:30",
+      "last_post_at_tehran": "2026-12-26T21:17:17+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 17,
+      "total_bot_posts": 18,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-26T14:40:31+03:30",
+      "checked_at_tehran": "2026-12-26T21:17:17+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-26T14:40:31+03:30",
+        "timestamp_tehran": "2026-12-26T21:17:17+03:30",
         "dest": "@DigiPashm",
         "source_label": "بدگرام",
-        "media_type": "text",
+        "media_type": "album",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1684,
-        "msg_url": "https://t.me/DigiPashm/1684",
+        "footer_index": 1,
+        "msg_id": 1685,
+        "msg_url": "https://t.me/DigiPashm/1685",
         "dry_run": false,
-        "preview": "جوری درسو به تخمم گرفتم که انگار چیزی به اسم امتحان وجود نداره. 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
+        "preview": "دخترا توی کل زندگیشون: 💀 تا پشمات نریخته عضو شو: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-26T14:40:31+03:30",
+      "last_post_at_tehran": "2026-12-26T21:17:17+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 16,
+      "total_bot_posts": 17,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-26T14:40:31+03:30",
+      "checked_at_tehran": "2026-12-26T21:17:17+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-26T14:40:31+03:30",
+        "timestamp_tehran": "2026-12-26T21:17:17+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
-        "media_type": "video",
+        "media_type": "album",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1965,
-        "msg_url": "https://t.me/PersiTweet/1965",
+        "footer_index": 0,
+        "msg_id": 1966,
+        "msg_url": "https://t.me/PersiTweet/1966",
         "dry_run": false,
-        "preview": "⁨ ▶️ کریسمس؛ دلیل تفاوت تاریخ تقویمی کریسمس با سال نو میلادی و ماجرای درخت کاج ✅ یک دقیقه اطلاعات عمومی | mirshowww 📌 گلچین توییت‌های روز: @PersiTweet"
+        "preview": "🔴 ی دختر آمریکایی با ۱۸۷ قد به مناسبت کریسمس این عکسارو از خودشو دوس پسر مکزیکیش که ۱۶۴ سانت قدشه منتشر کرد که عکساشون حسابی وایرال شده : | خبرفوری 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-26T14:40:31+03:30",
+      "last_post_at_tehran": "2026-12-26T21:17:17+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 17,
+      "total_bot_posts": 18,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-26T14:40:31+03:30",
+      "checked_at_tehran": "2026-12-26T21:17:17+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-26T14:40:31+03:30",
+        "timestamp_tehran": "2026-12-26T21:17:17+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
         "media_type": "video",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 374,
-        "msg_url": "https://t.me/GameGlitchIR/374",
+        "footer_index": 1,
+        "msg_id": 375,
+        "msg_url": "https://t.me/GameGlitchIR/375",
         "dry_run": false,
-        "preview": "این دیگه تیر خلاص به 🤘راکستار بود ماد ساز های ایرانی اومدن در یه حرکت منطقی ماشین پژو 405 رو وارد بازی🙂GTA کردن! 🟣#GTA #Meme 🤑 | دی ال گیمز ✅ 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
+        "preview": "❤️عاقبت دید زدن دختر مردم: جیسون ☺️ داش بگا رفتی.🌟 خدا رحمت‌ت کنه.😆 🟣#GTA #Meme 🤑 | دی ال گیمز ✅ 🕹️ نبض خبرهای گیم و گیمینگ: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-26T14:40:31+03:30",
+      "last_post_at_tehran": "2026-12-26T21:17:17+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 16,
+      "total_bot_posts": 17,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-26T14:40:31+03:30",
+      "checked_at_tehran": "2026-12-26T21:17:17+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-26T14:40:31+03:30",
+        "timestamp_tehran": "2026-12-26T21:17:17+03:30",
         "dest": "@CryptoNabze",
-        "source_label": "رمزارز نیوز",
+        "source_label": "ارزجو",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 14529,
-        "msg_url": "https://t.me/CryptoNabze/14529",
+        "footer_index": 0,
+        "msg_id": 14530,
+        "msg_url": "https://t.me/CryptoNabze/14530",
         "dry_run": false,
-        "preview": "🛡️ ریپل ارتقای ضدکوانتومی XRP را جلو انداخت ریپل و بنیاد XRP Ledger می‌خواهند امضاهای دیجیتال مقاوم در برابر رایانه‌های کوانتومی را تا پایان مارس ۲۰۲۷ برای رأی اعتبارسنج‌ها آماده کنند و گذار شبکه را در همان سال کامل کنن…"
+        "preview": "🇰🇷 کره جنوبی در سال 2027 پرداخت‌های برون‌مرزی با استیبل‌کوین‌ها را وارد قوانین ارزی خود می‌کند. ☄️همچنین، قوانین مستقل مبارزه با پول‌شویی (AML) برای صادرکنندگان استیبل‌کوین وضع خواهد شد. #Crypto #Stablecoin #Regulation …"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-26T14:40:31+03:30",
+      "last_post_at_tehran": "2026-12-26T21:17:17+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 18,
+      "total_bot_posts": 19,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-26T14:40:31+03:30",
+      "checked_at_tehran": "2026-12-26T21:17:17+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-26T14:40:31+03:30",
+        "timestamp_tehran": "2026-12-26T21:17:17+03:30",
         "dest": "@Matin_Work",
         "source_label": "امنیت و کامپیوتر",
         "media_type": "photo",
-        "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1213,
-        "msg_url": "https://t.me/Matin_Work/1213",
+        "ad_score": 30,
+        "footer_index": 2,
+        "msg_id": 1214,
+        "msg_url": "https://t.me/Matin_Work/1214",
         "dry_run": false,
-        "preview": "🔥 پروژه WinRust ویندوز را متحول می‌کند؛ کاهش 87 درصدی مصرف رم و جستجوی 185 برابر سریع‌تر 🖥 پروژه متن‌باز WinRust با بازنویسی بخش‌هایی از رابط کاربری ویندوز به زبان Rust، قصد دارد مصرف منابع سیستم‌عامل مایکروسافت را کاهش…"
+        "preview": "🚀 اولین پروژه بین‌المللی را چطور بگیریم؟ خیلی‌ها مهارت دارن، ولی همون قدم اول متوقف می‌شن. ✋ 🎯 توی این وبینار رایگان یاد می‌گیری: ✅ چطور پروفایلی حرفه‌ای در Upwork و Fiverr بسازی ✅ چطور پروژه‌ی مناسب خودت رو انتخاب کنی …"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "album",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1685,
+      "msg_url": "https://t.me/DigiPashm/1685",
+      "dry_run": false,
+      "preview": "دخترا توی کل زندگیشون: 💀 تا پشمات نریخته عضو شو: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "album",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 1966,
+      "msg_url": "https://t.me/PersiTweet/1966",
+      "dry_run": false,
+      "preview": "🔴 ی دختر آمریکایی با ۱۸۷ قد به مناسبت کریسمس این عکسارو از خودشو دوس پسر مکزیکیش که ۱۶۴ سانت قدشه منتشر کرد که عکساشون حسابی وایرال شده : | خبرفوری 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 375,
+      "msg_url": "https://t.me/GameGlitchIR/375",
+      "dry_run": false,
+      "preview": "❤️عاقبت دید زدن دختر مردم: جیسون ☺️ داش بگا رفتی.🌟 خدا رحمت‌ت کنه.😆 🟣#GTA #Meme 🤑 | دی ال گیمز ✅ 🕹️ نبض خبرهای گیم و گیمینگ: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 14530,
+      "msg_url": "https://t.me/CryptoNabze/14530",
+      "dry_run": false,
+      "preview": "🇰🇷 کره جنوبی در سال 2027 پرداخت‌های برون‌مرزی با استیبل‌کوین‌ها را وارد قوانین ارزی خود می‌کند. ☄️همچنین، قوانین مستقل مبارزه با پول‌شویی (AML) برای صادرکنندگان استیبل‌کوین وضع خواهد شد. #Crypto #Stablecoin #Regulation …"
+    },
+    {
+      "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "امنیت و کامپیوتر",
+      "media_type": "photo",
+      "ad_score": 30,
+      "footer_index": 2,
+      "msg_id": 1214,
+      "msg_url": "https://t.me/Matin_Work/1214",
+      "dry_run": false,
+      "preview": "🚀 اولین پروژه بین‌المللی را چطور بگیریم؟ خیلی‌ها مهارت دارن، ولی همون قدم اول متوقف می‌شن. ✋ 🎯 توی این وبینار رایگان یاد می‌گیری: ✅ چطور پروفایلی حرفه‌ای در Upwork و Fiverr بسازی ✅ چطور پروژه‌ی مناسب خودت رو انتخاب کنی …"
+    },
     {
       "timestamp_tehran": "2026-12-26T14:40:31+03:30",
       "dest": "@DigiPashm",
@@ -822,69 +882,45 @@
       "msg_url": "https://t.me/Matin_Work/1203",
       "dry_run": false,
       "preview": "🔸مهندسی معکوس یک خروجی عالی برای ساخت پرامپت‌های اختصاصی و تکراری. 💠 کلید طلایی امروز: هر وقت یک متن، کپشن یا ایمیل بسیار موفق دیدید و خواستید همیشه دقیقاً با همان سبک و کیفیت تولید کنید، آن را برای مدل بفرستید و بنویسی…"
-    },
-    {
-      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "بدگرام",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 1,
-      "msg_id": 1673,
-      "msg_url": "https://t.me/DigiPashm/1673",
-      "dry_run": false,
-      "preview": "رئیسی هم همینو می‌گفت. 💀 تا پشمات نریخته عضو شو: @DigiPashm"
-    },
-    {
-      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
-      "dest": "@GameGlitchIR",
-      "source_label": "گیمز دی‌ال",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 1,
-      "msg_id": 362,
-      "msg_url": "https://t.me/GameGlitchIR/362",
-      "dry_run": false,
-      "preview": "من هم از دست شما عصبیم هم حشریم بابا پست گزاشتیم یه نفر پیدا نمیشه یه کامنت درست درمون راجب بازی بزاره بخدا قسم احساس میکنم NPC چیزی هستید 🕹️ نبض خبرهای گیم و گیمینگ: @GameGlitchIR"
-    },
-    {
-      "timestamp_tehran": "2026-12-20T23:42:40+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "لینوکسور",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 1202,
-      "msg_url": "https://t.me/Matin_Work/1202",
-      "dry_run": false,
-      "preview": "خبر فوری: مدل هوش مصنوعی Qwen شرکت علی‌بابا که مأمور شده بود به یک محیط AWS نفوذ کنه، حواسش با یک بازی ویدیویی محصول سال 1987 به اسم NetHack پرت شد! این هوش مصنوعی از 120 دقیقه زمانی که در اختیارش گذاشته بودن، 104 دقیقه…"
-    },
-    {
-      "timestamp_tehran": "2026-12-20T19:14:31+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "امنیت و کامپیوتر",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 1,
-      "msg_id": 1201,
-      "msg_url": "https://t.me/Matin_Work/1201",
-      "dry_run": false,
-      "preview": "⏺میرسلیم:مردم الکی غُر میزنن و باید آستانه تحملشون بالا ببرن 💻 دنیای کد، لینوکس و AI: @Matin_Work"
-    },
-    {
-      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "بدگرام",
-      "media_type": "gif",
-      "ad_score": 0,
-      "footer_index": 0,
-      "msg_id": 1652,
-      "msg_url": "https://t.me/DigiPashm/1652",
-      "dry_run": false,
-      "preview": "پول ددی نیست، پول سود سهام عدالته. کسایی که سبد اولیه ۴۵۲ هزار تومنی داشتن: ۱ میلیون و ۲۶۸ هزار سود گرفتن. کسایی که سبد اولیه ۴۹۲ هزار تومنی داشتن: ۱ میلیون و ۲۷۰ هزار سود گرفتن. کسایی که سید اولیه ۵۳۲ هزار تومنی داشتن:…"
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "لاس خیس 🤤🤤"
+    },
+    {
+      "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "سکس چت تحریکی 💋🔥🤤"
+    },
+    {
+      "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "خاک تو سرت که هنوزم بهش میگی دورت بگردم بیا اینجا لاس سکسی یاد بگیر تحریکش کن :🩷 @lovee"
+    },
     {
       "timestamp_tehran": "2026-12-26T14:40:31+03:30",
       "dest": "@DigiPashm",
@@ -1986,6 +2022,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-26T21:17:17+03:30",
+      "timestamp_utc": "2026-12-26T17:47:17+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-26T22:00:00+03:30",
+      "duration_sec": 44.52,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 3,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-26T14:40:31+03:30",
       "timestamp_utc": "2026-12-26T11:10:31+00:00",
