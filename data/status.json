@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-28T02:02:34+03:30",
-    "timestamp_utc": "2026-12-27T22:32:34+00:00",
+    "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+    "timestamp_utc": "2026-12-28T13:31:43+00:00",
     "trigger": "schedule",
     "dry_run": false,
-    "quiet_hours_skipped": true,
-    "next_scheduled_tehran": "2026-12-28T08:00:00+03:30",
-    "duration_sec": 0.0,
-    "checked": 0,
-    "posted": 0,
+    "quiet_hours_skipped": false,
+    "next_scheduled_tehran": "2026-12-28T18:00:00+03:30",
+    "duration_sec": 115.62,
+    "checked": 5,
+    "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 0,
+    "rejected_candidates": 11,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-27T21:40:00+03:30",
+      "last_post_at_tehran": "2026-12-28T17:01:43+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 20,
+      "total_bot_posts": 21,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-27T21:40:00+03:30",
+      "checked_at_tehran": "2026-12-28T17:01:43+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-27T21:40:00+03:30",
+        "timestamp_tehran": "2026-12-28T17:01:43+03:30",
         "dest": "@DigiPashm",
         "source_label": "بدگرام",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1689,
-        "msg_url": "https://t.me/DigiPashm/1689",
+        "footer_index": 0,
+        "msg_id": 1690,
+        "msg_url": "https://t.me/DigiPashm/1690",
         "dry_run": false,
-        "preview": "نظرت چیه دیگه با هوش مصنوعی عکس نسازی؟ دست پسره چرا تو شورتشه؟ 🗿 دوز روزانه سم و طنز: @DigiPashm"
+        "preview": "اسپویل برای کوبایی‌های🇨🇺 عزیز: قراره یه گروه منطقی و عاقل داخل حکومتتون پیدا شه به اسم «پدرو سامتینگ» و یه سال باید مذاکره کنن با آمریکا؛ آخرشم گوجه گرون میشه. 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-27T21:40:00+03:30",
+      "last_post_at_tehran": "2026-12-28T17:01:43+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 19,
+      "total_bot_posts": 20,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-27T21:40:00+03:30",
+      "checked_at_tehran": "2026-12-28T17:01:43+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-27T21:40:00+03:30",
+        "timestamp_tehran": "2026-12-28T17:01:43+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
-        "media_type": "video",
+        "media_type": "text",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1970,
-        "msg_url": "https://t.me/PersiTweet/1970",
+        "footer_index": 3,
+        "msg_id": 1971,
+        "msg_url": "https://t.me/PersiTweet/1971",
         "dry_run": false,
-        "preview": "چرا اومدی اعتکاف ؟ پاسخ بچه ها 😂🤦‍♂️ | Lidia 😄 حال خوب با توییت‌های فارسی: @PersiTweet"
+        "preview": "بابام گفت من بهترین اسم‌های دنیارو رو شماها گذاشتم(همه اسم‌هامون عربیه). روم نشد بهش بگم صرفا نسبت به مادربزرگ بله😭 | پروانه شرقی 📌 گلچین توییت‌های روز: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-27T21:40:00+03:30",
+      "last_post_at_tehran": "2026-12-28T17:01:43+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 20,
+      "total_bot_posts": 21,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-27T21:40:00+03:30",
+      "checked_at_tehran": "2026-12-28T17:01:43+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-27T21:40:00+03:30",
+        "timestamp_tehran": "2026-12-28T17:01:43+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
-        "media_type": "photo",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 377,
-        "msg_url": "https://t.me/GameGlitchIR/377",
+        "footer_index": 0,
+        "msg_id": 378,
+        "msg_url": "https://t.me/GameGlitchIR/378",
         "dry_run": false,
-        "preview": "🔥 طبق آمار رسمی منتشرشده، فقط 11 درصد از بازیکنان 6️⃣GTA تونستن داستان اصلی بازی رو به پایان برسونن!🥰 🏆 با گذشت بیش از یک ماه از عرضه‌ی بازی، آمار تروفی‌ها و اچیومنت‌های این گیم نشون می‌ده که درصد خیلی کمی از گیمرا روی …"
+        "preview": "این دیگه تَه‌ش بود.🌟 ❤️ فقط ماد گودزیلا رو کم داشتیم تو 6️⃣GTA،که اونم به لطف مادسازا به واقعیت پیوست.🫥 🟣#GTA #Meme 🤑 | دی ال گیمز ✅ 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-27T21:40:00+03:30",
+      "last_post_at_tehran": "2026-12-28T17:01:43+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 19,
+      "total_bot_posts": 20,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-27T21:40:00+03:30",
+      "checked_at_tehran": "2026-12-28T17:01:43+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-27T21:40:00+03:30",
+        "timestamp_tehran": "2026-12-28T17:01:43+03:30",
         "dest": "@CryptoNabze",
-        "source_label": "ارزجو",
-        "media_type": "text",
-        "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 14532,
-        "msg_url": "https://t.me/CryptoNabze/14532",
+        "source_label": "رمزارز نیوز",
+        "media_type": "photo",
+        "ad_score": 10,
+        "footer_index": 3,
+        "msg_id": 14533,
+        "msg_url": "https://t.me/CryptoNabze/14533",
         "dry_run": false,
-        "preview": "⚠️ طرح سوزاندن 30.8 میلیارد XRP ریپل در آستانه شکست! ‼️ولیدیتور شناخته‌شده شبکه XRP Ledger با نام Vet می‌گوید پیشنهاد نابودی 30.8 میلیارد توکن قفل‌شده ریپل عملاً به بن‌بست رسیده و اجرای آن می‌تواند شبکه را به دو بخش تقس…"
+        "preview": "🧊 بخشی از وجوه مرتبط با حادثه کوین‌بیس در بای‌بیت مسدود شد یک پژوهشگر آن‌چین اعلام کرد حدود ۶۰۴٬۰۹۵ USDC مرتبط با سوءاستفاده ۲۵ دسامبر از کوین‌بیس، در شش آدرس واریز بای‌بیت مسدود شده است؛ در ۱۷ تراکنش روی اتریوم، Base، …"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-27T21:40:00+03:30",
+      "last_post_at_tehran": "2026-12-28T17:01:43+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 21,
+      "total_bot_posts": 22,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-27T21:40:00+03:30",
+      "checked_at_tehran": "2026-12-28T17:01:43+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-27T21:40:00+03:30",
+        "timestamp_tehran": "2026-12-28T17:01:43+03:30",
         "dest": "@Matin_Work",
         "source_label": "لینوکسور",
         "media_type": "video",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1216,
-        "msg_url": "https://t.me/Matin_Work/1216",
+        "footer_index": 1,
+        "msg_id": 1217,
+        "msg_url": "https://t.me/Matin_Work/1217",
         "dry_run": false,
-        "preview": "یه نفر اومده یه سیستم‌عامل ساخته که هدفش اجرای مستقیم برنامه‌ها و بازی‌های ویندوزیه؛ بدون نیاز به نصب ویندوز، بدون لینوکس و بدون Wine! این سیستم‌عامل از صفر با زبان‌های C، C++ و Assembly توسعه داده شده و کرنل و درایورها…"
+        "preview": "مک‌بوک یه سنسور مخفی برای تشخیص زاویه‌ی باز بودن درِ صفحه‌نمایشش داره. یه نفر از همین قابلیت استفاده کرده و مک‌بوک رو تبدیل به یه آکاردئون کرده! github.com/nithinaru/lidcordion 💻 دنیای کد، لینوکس و AI: @Matin_Work"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 1690,
+      "msg_url": "https://t.me/DigiPashm/1690",
+      "dry_run": false,
+      "preview": "اسپویل برای کوبایی‌های🇨🇺 عزیز: قراره یه گروه منطقی و عاقل داخل حکومتتون پیدا شه به اسم «پدرو سامتینگ» و یه سال باید مذاکره کنن با آمریکا؛ آخرشم گوجه گرون میشه. 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1971,
+      "msg_url": "https://t.me/PersiTweet/1971",
+      "dry_run": false,
+      "preview": "بابام گفت من بهترین اسم‌های دنیارو رو شماها گذاشتم(همه اسم‌هامون عربیه). روم نشد بهش بگم صرفا نسبت به مادربزرگ بله😭 | پروانه شرقی 📌 گلچین توییت‌های روز: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 0,
+      "msg_id": 378,
+      "msg_url": "https://t.me/GameGlitchIR/378",
+      "dry_run": false,
+      "preview": "این دیگه تَه‌ش بود.🌟 ❤️ فقط ماد گودزیلا رو کم داشتیم تو 6️⃣GTA،که اونم به لطف مادسازا به واقعیت پیوست.🫥 🟣#GTA #Meme 🤑 | دی ال گیمز ✅ 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "ad_score": 10,
+      "footer_index": 3,
+      "msg_id": 14533,
+      "msg_url": "https://t.me/CryptoNabze/14533",
+      "dry_run": false,
+      "preview": "🧊 بخشی از وجوه مرتبط با حادثه کوین‌بیس در بای‌بیت مسدود شد یک پژوهشگر آن‌چین اعلام کرد حدود ۶۰۴٬۰۹۵ USDC مرتبط با سوءاستفاده ۲۵ دسامبر از کوین‌بیس، در شش آدرس واریز بای‌بیت مسدود شده است؛ در ۱۷ تراکنش روی اتریوم، Base، …"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "لینوکسور",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1217,
+      "msg_url": "https://t.me/Matin_Work/1217",
+      "dry_run": false,
+      "preview": "مک‌بوک یه سنسور مخفی برای تشخیص زاویه‌ی باز بودن درِ صفحه‌نمایشش داره. یه نفر از همین قابلیت استفاده کرده و مک‌بوک رو تبدیل به یه آکاردئون کرده! github.com/nithinaru/lidcordion 💻 دنیای کد، لینوکس و AI: @Matin_Work"
+    },
     {
       "timestamp_tehran": "2026-12-27T21:40:00+03:30",
       "dest": "@DigiPashm",
@@ -822,69 +882,156 @@
       "msg_url": "https://t.me/Matin_Work/1206",
       "dry_run": false,
       "preview": "واقعیتش اینه که الان دیگه برنامه‌نویسی مثل قبل نیست، با ظهور ابزارهای AI حالا حتی اگه تجربه برنامه‌نویسی نداشته باشیم هم می‌تونیم با کمک هوش مصنوعی ایده‌هامون رو به پروژه‌های واقعی تبدیل کنیم، فقط کافیه بدونیم چطور درست…"
-    },
-    {
-      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "بدگرام",
-      "media_type": "video",
-      "ad_score": 0,
-      "footer_index": 0,
-      "msg_id": 1676,
-      "msg_url": "https://t.me/DigiPashm/1676",
-      "dry_run": false,
-      "preview": "ویدیو این پیرزن گوگولی حسابی وایرال شده. عین شخصیت‌های کارتونی مامان بزرگاست😭 😂 بقیه سم‌ها اینجاست 👇 @DigiPashm"
-    },
-    {
-      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "توییتی چنل",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 1957,
-      "msg_url": "https://t.me/PersiTweet/1957",
-      "dry_run": false,
-      "preview": "۱ 📌 گلچین توییت‌های روز: @PersiTweet"
-    },
-    {
-      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
-      "dest": "@GameGlitchIR",
-      "source_label": "گیمز دی‌ال",
-      "media_type": "video",
-      "ad_score": 0,
-      "footer_index": 0,
-      "msg_id": 365,
-      "msg_url": "https://t.me/GameGlitchIR/365",
-      "dry_run": false,
-      "preview": "🎈 طوری که صداوسیما قراره از ۲ روز دیگه تبلیغای بیمه رو با تم 🌴GTA پخش کنه: 🟣#GTA #Meme 🤑 | دی ال گیمز ✅ 🎮 تازه‌ترین اخبار دنیای گیم: @GameGlitchIR"
-    },
-    {
-      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
-      "dest": "@CryptoNabze",
-      "source_label": "ارزجو",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 14521,
-      "msg_url": "https://t.me/CryptoNabze/14521",
-      "dry_run": false,
-      "preview": "🇺🇸 وزارت دادگستری آمریکا 48 دامنه مرتبط با کلاهبرداری‌های رمزارزی را توقیف کرد. ‼️این دامنه‌ها با طرح‌های پانزی چندساله PO Wealth Sharing و Vantapeak در ارتباط بودند. #Crypto #Scam #DOJ 🌐 اخبار مهم دنیای بلاکچین و کریپت…"
-    },
-    {
-      "timestamp_tehran": "2026-12-22T15:23:40+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "دِو توییتر",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 1,
-      "msg_id": 1205,
-      "msg_url": "https://t.me/Matin_Work/1205",
-      "dry_run": false,
-      "preview": "اگر با تعداد زیادی سرور کار می‌کنید، این ابزار می‌تونه مدیریت سرورها رو براتون خیلی ساده‌تر کنه. یه ابزار به اسم SSHM توسعه دادم که می‌تونید سرورهاتون رو داخلش ذخیره و مدیریت کنید. امکاناتش شامل: - رابط وب و CLI برای مد…"
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "‌ عکس لخت هیکلی فاطمه : مشاهده ‌"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "‌ عکس ممه 85 سیمین : مشاهده ‌"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "پرشیا توییتر",
+      "media_type": "video",
+      "stage": "ad",
+      "ad_score": 120,
+      "reasons": [
+        "کلیدواژه تبلیغاتی قطعی «کد تخفیف» (+100)",
+        "لینک خارجی tiwall.com (+20)"
+      ],
+      "snippet": "دستورالعمل‌های عبور از افق رویداد نویسنده و کارگردان :فرهاد فزونی بازیگران/خسرو پسیانی/مهسا قریشی/دنیا نصر با صدای : صابر ابر با کد تخفیف : roo30 www.tiwall.co…"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "بدگرام",
+      "media_type": "text",
+      "stage": "dedup",
+      "ad_score": 0,
+      "reasons": [
+        "قبلاً ارسال شده (تکراری مبدأ)"
+      ],
+      "snippet": "اسپویل برای کوبایی‌های🇨🇺 عزیز: قراره یه گروه منطقی و عاقل داخل حکومتتون پیدا شه به اسم «پدرو سامتینگ» و یه سال باید مذاکره کنن با آمریکا؛ آخرشم گوجه گرون میشه."
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست خالی بدون متن و مدیا"
+      ],
+      "snippet": ""
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "photo",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "🔥قرعه کشی بزرگ گیم استار 🔥 🥇 جایزه قرعه کشی : 1 _ GTA VI ‏Standard Edition ‼️ توجه کنید اگر برنده کنسولش xbox باشه ظرفیت سوییچ میدیم بهتون و اگه ps5 باشه ظرفیت…"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "میهن بلاکچین",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 200,
+      "reasons": [
+        "لینک ریفرال/دعوت (+100)",
+        "لینک خارجی mihanblockchain.com (+10)",
+        "لینک خارجی x.com (+10)",
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی instagram.com (+45)",
+        "لینک خارجی mihanblockchain.com (+10)",
+        "عبارات دعوت/فروش (کلیک کنید) (+25)"
+      ],
+      "snippet": "حمله سایبری به کیف پول Cashtab؛ کاربران باید دارایی‌های خود را منتقل کنند 🚨 کیف پول تحت وب کشت‌تب (Cashtab) متعلق به پروژه ای‌کش (eCash) هک شد و احتمال افشای ع…"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 90,
+      "reasons": [
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی instagram.com (+45)",
+        "لینک خارجی raamzarz.com (+10)",
+        "لینک خارجی raamzarz.com (+10)",
+        "عبارات دعوت/فروش (کلیک کنید) (+25)"
+      ],
+      "snippet": "🟧 صرافی بیت‌مارت؛ اتهام پنهان‌کاری در انتقال‌های مشکوک مدیران تصفیه موقت صرافی بیت‌مارت اعلام کردند تراکنش‌های غیرمجازی را از کیف پول‌های وابسته به این پلتفرم …"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 90,
+      "reasons": [
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی instagram.com (+45)",
+        "لینک خارجی raamzarz.com (+10)",
+        "لینک خارجی raamzarz.com (+10)",
+        "عبارات دعوت/فروش (کلیک کنید) (+25)"
+      ],
+      "snippet": "🟧 طولانی‌ترین بازار خرسی بیت کوین؛ ۴۲۵ روز رکود قیمت بیت کوین در ۲۴ ساعت گذشته ۳.۳ درصد کاهش یافت و به ۴۷٬۸۸۳ دلار رسید؛ بررسی روندهای کلان نشان می‌دهد بازار خ…"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 90,
+      "reasons": [
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی instagram.com (+45)",
+        "لینک خارجی raamzarz.com (+10)",
+        "لینک خارجی raamzarz.com (+10)",
+        "عبارات دعوت/فروش (کلیک کنید) (+25)"
+      ],
+      "snippet": "🟧 بورس آمریکا؛ سود ۲۰۲۶ خارج از ساعات معاملات سرمایه‌گذارانی که در بورس آمریکا، شاخص اس‌اندپی ۵۰۰ را در آغاز روز معاملاتی می‌خریدند و پیش از پایان بازار می‌فرو…"
+    },
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "دِو توییتر",
+      "media_type": "photo",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "🚀 پل‌گاه | اشتراک ماهانه‌ی API جمنای بدون VPN روی ۵ مدل Gemini کد بزن؛ نه خرید توکن! 🔥 ⚡️ پلتفرم‌های تخفیف API وایرال‌شده هنوز توکنی حساب می‌کنن و جلوی اشتراک‌…"
+    },
     {
       "timestamp_tehran": "2026-12-27T21:40:00+03:30",
       "dest": "@DigiPashm",
@@ -2145,6 +2292,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-28T17:01:43+03:30",
+      "timestamp_utc": "2026-12-28T13:31:43+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-28T18:00:00+03:30",
+      "duration_sec": 115.62,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 11,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-28T02:02:34+03:30",
       "timestamp_utc": "2026-12-27T22:32:34+00:00",
