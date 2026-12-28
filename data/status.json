@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-28T17:01:43+03:30",
-    "timestamp_utc": "2026-12-28T13:31:43+00:00",
+    "timestamp_tehran": "2026-12-29T03:24:24+03:30",
+    "timestamp_utc": "2026-12-28T23:54:24+00:00",
     "trigger": "schedule",
     "dry_run": false,
-    "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-28T18:00:00+03:30",
-    "duration_sec": 115.62,
-    "checked": 5,
-    "posted": 5,
+    "quiet_hours_skipped": true,
+    "next_scheduled_tehran": "2026-12-29T08:00:00+03:30",
+    "duration_sec": 0.0,
+    "checked": 0,
+    "posted": 0,
     "healthy": 0,
-    "rejected_candidates": 11,
+    "rejected_candidates": 0,
     "errors": 0
   },
   "channels": {
@@ -2292,6 +2292,20 @@
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-29T03:24:24+03:30",
+      "timestamp_utc": "2026-12-28T23:54:24+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": true,
+      "next_scheduled_tehran": "2026-12-29T08:00:00+03:30",
+      "duration_sec": 0.0,
+      "checked": 0,
+      "posted": 0,
+      "healthy": 0,
+      "rejected_candidates": 0,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-28T17:01:43+03:30",
       "timestamp_utc": "2026-12-28T13:31:43+00:00",
