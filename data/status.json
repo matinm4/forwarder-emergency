@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-29T16:24:03+03:30",
-    "timestamp_utc": "2026-12-29T12:54:03+00:00",
+    "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+    "timestamp_utc": "2026-12-29T21:25:18+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-29T18:00:00+03:30",
-    "duration_sec": 41.34,
+    "next_scheduled_tehran": "2026-12-30T08:00:00+03:30",
+    "duration_sec": 40.81,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 7,
+    "rejected_candidates": 4,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-29T16:24:03+03:30",
+      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 22,
+      "total_bot_posts": 23,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-29T16:24:03+03:30",
+      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-29T16:24:03+03:30",
+        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
         "dest": "@DigiPashm",
-        "source_label": "بدگرام",
-        "media_type": "album",
+        "source_label": "چیزبرگرز",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1691,
-        "msg_url": "https://t.me/DigiPashm/1691",
+        "footer_index": 2,
+        "msg_id": 1693,
+        "msg_url": "https://t.me/DigiPashm/1693",
         "dry_run": false,
-        "preview": "🔴 یکی از اساتید دانشگاه لو داد که امتحانات پایان ترم مجازیه! 💀 تا پشمات نریخته عضو شو: @DigiPashm"
+        "preview": "نیچه: من مخالف رابطه جنسی نیستم. چیزی که از آن متنفرم مردی است که آن را گدایی می‌کند و بدین‌سان خود را تسلیم زنی اغواگر می‌کند و اجازه می‌دهد که زن از طریق شهوتش او را کنترل کند! 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-29T16:24:03+03:30",
+      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 21,
+      "total_bot_posts": 22,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-29T16:24:03+03:30",
+      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-29T16:24:03+03:30",
+        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1972,
-        "msg_url": "https://t.me/PersiTweet/1972",
+        "footer_index": 1,
+        "msg_id": 1973,
+        "msg_url": "https://t.me/PersiTweet/1973",
         "dry_run": false,
-        "preview": "وقتشه اطلاعاتمون رو تو شعر و ادبیات محک بزنیم! آماده‌اید؟ ⏳ 🐦 توییت‌های ناب فارسی اینجاست: @PersiTweet"
+        "preview": "شروع کوییز ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-29T16:24:03+03:30",
+      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 22,
+      "total_bot_posts": 23,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-29T16:24:03+03:30",
+      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-29T16:24:03+03:30",
+        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
-        "media_type": "video",
+        "media_type": "gif",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 379,
-        "msg_url": "https://t.me/GameGlitchIR/379",
+        "footer_index": 2,
+        "msg_id": 380,
+        "msg_url": "https://t.me/GameGlitchIR/380",
         "dry_run": false,
-        "preview": "🔫 یادی کنیم از این یارو لواط کار که ترتیب کون پشمالوی سلطان آبدوغ مورگان رو میده: 🟣#RDR #Meme 🤑 | دی ال گیمز ✅ 🕹️ نبض خبرهای گیم و گیمینگ: @GameGlitchIR"
+        "preview": "سریال \"👒هری‌ پاتر\" ترکونددد🪄 🔮 سریال جدید Harry Potter توی سه روز با جذب بیش از 46 میلیون بیننده در سطح جهانی رکورد بزرگترین افتتاحیه شبکه HBO رو رقم زد این تعداد بیننده تقریبا دوبرابر مخاطبان فصل سوم سریال House of the…"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-29T16:24:03+03:30",
+      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 21,
+      "total_bot_posts": 22,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-29T16:24:03+03:30",
+      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-29T16:24:03+03:30",
+        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
         "dest": "@CryptoNabze",
         "source_label": "رمزارز نیوز",
         "media_type": "photo",
         "ad_score": 45,
-        "footer_index": 0,
-        "msg_id": 14534,
-        "msg_url": "https://t.me/CryptoNabze/14534",
+        "footer_index": 1,
+        "msg_id": 14535,
+        "msg_url": "https://t.me/CryptoNabze/14535",
         "dry_run": false,
-        "preview": "🇰🇷 کره جنوبی مقررات بلاکچین را برای نهادهای مالی آسان‌تر می‌کند! کره جنوبی قصد دارد مقررات مربوط به بلاکچین را تسهیل کند تا نهادهای مالی این کشور راحت‌تر و گسترده‌تر از این فناوری استفاده کنند. یعنی بانک‌ها و مؤسسه‌های …"
+        "preview": "⚖️🚨 قاضی فدرال: ترامپ احتمالاً قانون اساسی را نقض کرده است! دسترسی زودهنگام وال‌استریت به پست‌های ترامپ، حالا زیر ذره‌بین دادگاه رفته است. ✅ یک قاضی فدرال در آمریکا گفته رئیس‌جمهور ترامپ احتمالاً با فروش دسترسی زودهنگام…"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-29T16:24:03+03:30",
+      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 23,
+      "total_bot_posts": 24,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-29T16:24:03+03:30",
+      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-29T16:24:03+03:30",
+        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
         "dest": "@Matin_Work",
-        "source_label": "امنیت و کامپیوتر",
-        "media_type": "album",
+        "source_label": "لینوکسور",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1218,
-        "msg_url": "https://t.me/Matin_Work/1218",
+        "footer_index": 3,
+        "msg_id": 1220,
+        "msg_url": "https://t.me/Matin_Work/1220",
         "dry_run": false,
-        "preview": "تنها سیم‌کارتی که تو شرایط قطعی برق نت داره رایتله رایتل رو بزارین رو شبکه خودش (رو دکل خودش که نوشته Rightle) بعد از فورجی تعییر بدین بزارین رو تریجی خیلی راحت نتتون بالا میاد با سرعت خیلی خوب و عالی +بعد این که برق ام…"
+        "preview": "یکی از بچه ها این انیمیشن رو برای تومان پیاده سازی کرده خیلی وقته واسم فرستاده بودش اینو گفته بود فکر کردم فحش داره بهم میده سینش نکردم 😂: + سلام مجدد خدمت شما مرد بزرگ خدا ازت نگذره یه پست گذاشتی رفت تو مخم :)) truthof…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "چیزبرگرز",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1693,
+      "msg_url": "https://t.me/DigiPashm/1693",
+      "dry_run": false,
+      "preview": "نیچه: من مخالف رابطه جنسی نیستم. چیزی که از آن متنفرم مردی است که آن را گدایی می‌کند و بدین‌سان خود را تسلیم زنی اغواگر می‌کند و اجازه می‌دهد که زن از طریق شهوتش او را کنترل کند! 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1973,
+      "msg_url": "https://t.me/PersiTweet/1973",
+      "dry_run": false,
+      "preview": "شروع کوییز ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "gif",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 380,
+      "msg_url": "https://t.me/GameGlitchIR/380",
+      "dry_run": false,
+      "preview": "سریال \"👒هری‌ پاتر\" ترکونددد🪄 🔮 سریال جدید Harry Potter توی سه روز با جذب بیش از 46 میلیون بیننده در سطح جهانی رکورد بزرگترین افتتاحیه شبکه HBO رو رقم زد این تعداد بیننده تقریبا دوبرابر مخاطبان فصل سوم سریال House of the…"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "ad_score": 45,
+      "footer_index": 1,
+      "msg_id": 14535,
+      "msg_url": "https://t.me/CryptoNabze/14535",
+      "dry_run": false,
+      "preview": "⚖️🚨 قاضی فدرال: ترامپ احتمالاً قانون اساسی را نقض کرده است! دسترسی زودهنگام وال‌استریت به پست‌های ترامپ، حالا زیر ذره‌بین دادگاه رفته است. ✅ یک قاضی فدرال در آمریکا گفته رئیس‌جمهور ترامپ احتمالاً با فروش دسترسی زودهنگام…"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "لینوکسور",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1220,
+      "msg_url": "https://t.me/Matin_Work/1220",
+      "dry_run": false,
+      "preview": "یکی از بچه ها این انیمیشن رو برای تومان پیاده سازی کرده خیلی وقته واسم فرستاده بودش اینو گفته بود فکر کردم فحش داره بهم میده سینش نکردم 😂: + سلام مجدد خدمت شما مرد بزرگ خدا ازت نگذره یه پست گذاشتی رفت تو مخم :)) truthof…"
+    },
     {
       "timestamp_tehran": "2026-12-29T16:24:03+03:30",
       "dest": "@DigiPashm",
@@ -822,69 +882,63 @@
       "msg_url": "https://t.me/Matin_Work/1208",
       "dry_run": false,
       "preview": "🟢 تازه‌ترین خبرهای امشب در دنیای فناوری و هوش مصنوعی. 🟡 تحلیل و پرسش‌وپاسخ هم‌زمان روی هزاران صفحه سند و تصویر با مدل‌های چندوجهی: نسل جدید سیستم‌های پردازش اسناد اکنون می‌توانند علاوه بر متن، نمودارها، دست‌خط‌ها و جداو…"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "بدگرام",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 1678,
-      "msg_url": "https://t.me/DigiPashm/1678",
-      "dry_run": false,
-      "preview": "🔴 رسانه رسمی خامنه‌ای، اولین عکس از مجتبی بعد از جنگ رو منتشر کرد! 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "توییتی چنل",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 1,
-      "msg_id": 1959,
-      "msg_url": "https://t.me/PersiTweet/1959",
-      "dry_run": false,
-      "preview": "🔴رسمی؛ لیست معروف ترین چهره‌های حال حاضر جهان منتشر شد : لیست دقیق‌تر از سایت رسمی iFAMOUS و امتیاز هر کدومشون : 1. کریستیانو رونالدو 🇵🇹 – ۴۹٫۲ 2. دونالد ترامپ 🇺🇸 – ۴۵٫۰ 3. جاستین بیبر 🇨🇦 – ۴۰٫۶ 4. لیونل مسی 🇦🇷 – ۴۰٫۶ 5…"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
-      "dest": "@GameGlitchIR",
-      "source_label": "گیمز دی‌ال",
-      "media_type": "video",
-      "ad_score": 45,
-      "footer_index": 2,
-      "msg_id": 367,
-      "msg_url": "https://t.me/GameGlitchIR/367",
-      "dry_run": false,
-      "preview": "#اگه_کونشو_نداری_نبین 6️⃣لامصب خشونت رو به اوج رسونده این راکستار، پشمام به این خون و خون ریزی😆 🏪خرید قانونی بازی های Playstation 🟣#GTA #Fun 🤑 | khodesadi.com ✅ ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
-      "dest": "@CryptoNabze",
-      "source_label": "رمزارز نیوز",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 1,
-      "msg_id": 14523,
-      "msg_url": "https://t.me/CryptoNabze/14523",
-      "dry_run": false,
-      "preview": "🚀💰 اسپیس‌ایکس قرار است ۳۵٪ از فروش پیش‌بینی‌شده انویدیا در سال ۲۰۲۷ را به خود اختصاص دهد! نیویورک‌تایمز گزارش داده شرکت اسپیس‌ایکس ایلان ماسک، با نماد $SPCX، قرار است سهم بزرگی از درآمد آینده انویدیا را تشکیل دهد؛ سهمی …"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T15:11:52+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "لینوکسور",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 1207,
-      "msg_url": "https://t.me/Matin_Work/1207",
-      "dry_run": false,
-      "preview": "این مدل اوپن تبدیل متن به صدا واقعا عالیه کلا 130 مگ حجمشه از 14 تا زبان از جمله فارسی ساپورت میکنه، میتونید دانلودش کنید و توی پروژه هاتون استفادش کنید. تست آنلاین و دانلود: pokka.bgub.dev/demo 🧠 هر روز یک قدم جلوتر در…"
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 170,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)",
+        "منشن کانال/آیدی دیگر @film (+35)",
+        "منشن کانال/آیدی دیگر @film (+35)"
+      ],
+      "snippet": "‌معدن فیلم های صحنه دار بدون سانسور: @film 🙈 @film 🚫 ‌"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "video",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "بالاخره از جدیدترین آپدیت ربات بدگرام رونمایی شد! 📥 دانلود از ۶ پلتفرم. از این به بعد، فقط کافیه لینک محتوای موردنظرتون رو برای ربات بفرستین تا از پلتفرم‌های ز…"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 195,
+      "reasons": [
+        "منشن آیدی ربات/فروش/ادمین @TondoTizVpnbot (+55)",
+        "منشن آیدی ربات/فروش/ادمین @TondoTizSUPPORT (+55)",
+        "منشن آیدی ربات/فروش/ادمین @TondoTizVPN (+55)",
+        "قیمت/تخفیف تجاری همراه با لینک یا CTA (+30)"
+      ],
+      "snippet": "🌍طرح تخفیف استثنایی V2ray 🔴قیمت استثنایی اشتراک حجمی ☝️ هر گیگ: ۴ هزار تومان 🤞بدون محدودیت کاربر —————————————————— 🛍|خرید سرویس: 👨‍💻@TondoTizVpnbot 🎙|پشتیبانی…"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "album",
+      "stage": "ad",
+      "ad_score": 55,
+      "reasons": [
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی t.me (+45)",
+        "لینک خارجی nubixshop.ir (+10)"
+      ],
+      "snippet": "🚗 لوکیشن ماشین های اسپورت و لاکچری مخفی در بازی 6️⃣GTA پارت ۲ ⏩ ❤️ پایین ترین قیمت GTA VI | نوبیکس شاپ 👤 #𝑆𝑃𝐴𝑅𝑅𝑂𝑊 🙆‍♂"
+    },
     {
       "timestamp_tehran": "2026-12-29T16:24:03+03:30",
       "dest": "@DigiPashm",
@@ -2324,58 +2378,23 @@
         "پست فورواردی (احتمال تبادل/تبلیغ)"
       ],
       "snippet": "شرمنده گیفاش یکم زیادی سکسیه و ارضات میکنه😋🙈💜 @GIF-HOT"
-    },
-    {
-      "timestamp_tehran": "2026-12-16T23:29:18+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "توییتی چنل",
-      "media_type": "text",
-      "stage": "ad",
-      "ad_score": 60,
-      "reasons": [
-        "منشن کانال/آیدی دیگر @alipost12 (+35)",
-        "عبارات دعوت/فروش (پی وی) (+25)"
-      ],
-      "snippet": "🏆 نفر اول کوییز برای دریافت جایزه به پی‌وی @alipost12 پیام بده! 🎁"
-    },
-    {
-      "timestamp_tehran": "2026-12-16T12:15:16+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "text",
-      "stage": "ad",
-      "ad_score": 100,
-      "reasons": [
-        "لینک دعوت کانال/گروه دیگر (+100)"
-      ],
-      "snippet": "شیاف تنگ کننده واژن:"
-    },
-    {
-      "timestamp_tehran": "2026-12-16T12:15:16+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "text",
-      "stage": "ad",
-      "ad_score": 100,
-      "reasons": [
-        "لینک دعوت کانال/گروه دیگر (+100)"
-      ],
-      "snippet": "روغن جینسینگ اصل:"
-    },
-    {
-      "timestamp_tehran": "2026-12-16T12:15:16+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "text",
-      "stage": "ad",
-      "ad_score": 100,
-      "reasons": [
-        "لینک دعوت کانال/گروه دیگر (+100)"
-      ],
-      "snippet": "ژل حجم دهنده آلت تناسلي:"
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+      "timestamp_utc": "2026-12-29T21:25:18+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-30T08:00:00+03:30",
+      "duration_sec": 40.81,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 4,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-29T16:24:03+03:30",
       "timestamp_utc": "2026-12-29T12:54:03+00:00",
