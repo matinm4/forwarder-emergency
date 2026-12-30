@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-30T00:55:18+03:30",
-    "timestamp_utc": "2026-12-29T21:25:18+00:00",
+    "timestamp_tehran": "2026-12-30T15:35:05+03:30",
+    "timestamp_utc": "2026-12-30T12:05:05+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-30T08:00:00+03:30",
-    "duration_sec": 40.81,
+    "next_scheduled_tehran": "2026-12-30T16:00:00+03:30",
+    "duration_sec": 17.54,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 4,
+    "rejected_candidates": 2,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
+      "last_post_at_tehran": "2026-12-30T15:35:05+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 23,
+      "total_bot_posts": 24,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
+      "checked_at_tehran": "2026-12-30T15:35:05+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+        "timestamp_tehran": "2026-12-30T15:35:05+03:30",
         "dest": "@DigiPashm",
-        "source_label": "چیزبرگرز",
-        "media_type": "video",
+        "source_label": "بدگرام",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1693,
-        "msg_url": "https://t.me/DigiPashm/1693",
+        "footer_index": 3,
+        "msg_id": 1694,
+        "msg_url": "https://t.me/DigiPashm/1694",
         "dry_run": false,
-        "preview": "نیچه: من مخالف رابطه جنسی نیستم. چیزی که از آن متنفرم مردی است که آن را گدایی می‌کند و بدین‌سان خود را تسلیم زنی اغواگر می‌کند و اجازه می‌دهد که زن از طریق شهوتش او را کنترل کند! 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+        "preview": "عمرا بتونین حدس بزنین یه نفر که طلبه بوده، چطوری نجات یافته و مسیر زندگیش تغییر پیدا کرده: 🗿 دوز روزانه سم و طنز: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
+      "last_post_at_tehran": "2026-12-30T15:35:05+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 22,
+      "total_bot_posts": 23,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
+      "checked_at_tehran": "2026-12-30T15:35:05+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+        "timestamp_tehran": "2026-12-30T15:35:05+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
-        "media_type": "text",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1973,
-        "msg_url": "https://t.me/PersiTweet/1973",
+        "footer_index": 2,
+        "msg_id": 1974,
+        "msg_url": "https://t.me/PersiTweet/1974",
         "dry_run": false,
-        "preview": "شروع کوییز ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
+        "preview": "اینو تو کوه گرفتم. زیر ابرها تهران قرار داره، به تفاوت کیفیت هوای زیر و بالای ابرها دقت کنید 》🌳 Hadi《 | TCH 😄 حال خوب با توییت‌های فارسی: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
+      "last_post_at_tehran": "2026-12-30T15:35:05+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 23,
+      "total_bot_posts": 24,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
+      "checked_at_tehran": "2026-12-30T15:35:05+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+        "timestamp_tehran": "2026-12-30T15:35:05+03:30",
         "dest": "@GameGlitchIR",
         "source_label": "گیمز دی‌ال",
-        "media_type": "gif",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 380,
-        "msg_url": "https://t.me/GameGlitchIR/380",
+        "footer_index": 3,
+        "msg_id": 381,
+        "msg_url": "https://t.me/GameGlitchIR/381",
         "dry_run": false,
-        "preview": "سریال \"👒هری‌ پاتر\" ترکونددد🪄 🔮 سریال جدید Harry Potter توی سه روز با جذب بیش از 46 میلیون بیننده در سطح جهانی رکورد بزرگترین افتتاحیه شبکه HBO رو رقم زد این تعداد بیننده تقریبا دوبرابر مخاطبان فصل سوم سریال House of the…"
+        "preview": "🛜 دلقک‌های اعظم‌، همراه اول و ایرانسل، دوباره میخوان تعرفه های اینترنت همراه، ADSL رو 40 درصد گرون کنن🐻‍❄️ 🛜 این دو اپراتور همراه علاوه‌بر اینترنت، تعرفه مکالمه و پیامک رو هم میخوان 40 درصد افزایش بدن. 🟣#VideoGame #News…"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
+      "last_post_at_tehran": "2026-12-30T15:35:05+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 22,
+      "total_bot_posts": 23,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
+      "checked_at_tehran": "2026-12-30T15:35:05+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+        "timestamp_tehran": "2026-12-30T15:35:05+03:30",
         "dest": "@CryptoNabze",
-        "source_label": "رمزارز نیوز",
+        "source_label": "ارزجو",
         "media_type": "photo",
-        "ad_score": 45,
-        "footer_index": 1,
-        "msg_id": 14535,
-        "msg_url": "https://t.me/CryptoNabze/14535",
+        "ad_score": 0,
+        "footer_index": 2,
+        "msg_id": 14536,
+        "msg_url": "https://t.me/CryptoNabze/14536",
         "dry_run": false,
-        "preview": "⚖️🚨 قاضی فدرال: ترامپ احتمالاً قانون اساسی را نقض کرده است! دسترسی زودهنگام وال‌استریت به پست‌های ترامپ، حالا زیر ذره‌بین دادگاه رفته است. ✅ یک قاضی فدرال در آمریکا گفته رئیس‌جمهور ترامپ احتمالاً با فروش دسترسی زودهنگام…"
+        "preview": "🚨 هشدار درباره امنیت پروژه‌های کریپتویی در برابر رایانش کوانتومی! استفاده از راهکارهای مقاوم در برابر رایانش کوانتومی، در صورت پیاده‌سازی نادرست، می‌تواند آسیب‌پذیری‌های امنیتی و حتی مسیرهای نفوذ جدیدی ایجاد کند. صرفاً …"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-30T00:55:18+03:30",
+      "last_post_at_tehran": "2026-12-30T15:35:05+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 24,
+      "total_bot_posts": 25,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-30T00:55:18+03:30",
+      "checked_at_tehran": "2026-12-30T15:35:05+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-30T00:55:18+03:30",
+        "timestamp_tehran": "2026-12-30T15:35:05+03:30",
         "dest": "@Matin_Work",
-        "source_label": "لینوکسور",
-        "media_type": "video",
-        "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1220,
-        "msg_url": "https://t.me/Matin_Work/1220",
+        "source_label": "دِو توییتر",
+        "media_type": "photo",
+        "ad_score": 20,
+        "footer_index": 0,
+        "msg_id": 1221,
+        "msg_url": "https://t.me/Matin_Work/1221",
         "dry_run": false,
-        "preview": "یکی از بچه ها این انیمیشن رو برای تومان پیاده سازی کرده خیلی وقته واسم فرستاده بودش اینو گفته بود فکر کردم فحش داره بهم میده سینش نکردم 😂: + سلام مجدد خدمت شما مرد بزرگ خدا ازت نگذره یه پست گذاشتی رفت تو مخم :)) truthof…"
+        "preview": "``````کنکور ارشد رو با اپلیکیشن تراز پیش برو https://mehranqadirian.github.io/taraz/ فعلا دفترچه های کنکور ارشد مهندسی کامپیوتر را دارد ولی بعداً برای رشته های دیگه و کنکور های دیگر هم پشتیبانی خواهد کرد (سراسری، کارشنا…"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2026-12-30T15:35:05+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1694,
+      "msg_url": "https://t.me/DigiPashm/1694",
+      "dry_run": false,
+      "preview": "عمرا بتونین حدس بزنین یه نفر که طلبه بوده، چطوری نجات یافته و مسیر زندگیش تغییر پیدا کرده: 🗿 دوز روزانه سم و طنز: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T15:35:05+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1974,
+      "msg_url": "https://t.me/PersiTweet/1974",
+      "dry_run": false,
+      "preview": "اینو تو کوه گرفتم. زیر ابرها تهران قرار داره، به تفاوت کیفیت هوای زیر و بالای ابرها دقت کنید 》🌳 Hadi《 | TCH 😄 حال خوب با توییت‌های فارسی: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T15:35:05+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 381,
+      "msg_url": "https://t.me/GameGlitchIR/381",
+      "dry_run": false,
+      "preview": "🛜 دلقک‌های اعظم‌، همراه اول و ایرانسل، دوباره میخوان تعرفه های اینترنت همراه، ADSL رو 40 درصد گرون کنن🐻‍❄️ 🛜 این دو اپراتور همراه علاوه‌بر اینترنت، تعرفه مکالمه و پیامک رو هم میخوان 40 درصد افزایش بدن. 🟣#VideoGame #News…"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T15:35:05+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 14536,
+      "msg_url": "https://t.me/CryptoNabze/14536",
+      "dry_run": false,
+      "preview": "🚨 هشدار درباره امنیت پروژه‌های کریپتویی در برابر رایانش کوانتومی! استفاده از راهکارهای مقاوم در برابر رایانش کوانتومی، در صورت پیاده‌سازی نادرست، می‌تواند آسیب‌پذیری‌های امنیتی و حتی مسیرهای نفوذ جدیدی ایجاد کند. صرفاً …"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T15:35:05+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "دِو توییتر",
+      "media_type": "photo",
+      "ad_score": 20,
+      "footer_index": 0,
+      "msg_id": 1221,
+      "msg_url": "https://t.me/Matin_Work/1221",
+      "dry_run": false,
+      "preview": "``````کنکور ارشد رو با اپلیکیشن تراز پیش برو https://mehranqadirian.github.io/taraz/ فعلا دفترچه های کنکور ارشد مهندسی کامپیوتر را دارد ولی بعداً برای رشته های دیگه و کنکور های دیگر هم پشتیبانی خواهد کرد (سراسری، کارشنا…"
+    },
     {
       "timestamp_tehran": "2026-12-30T00:55:18+03:30",
       "dest": "@DigiPashm",
@@ -822,69 +882,36 @@
       "msg_url": "https://t.me/Matin_Work/1209",
       "dry_run": false,
       "preview": "هر آیپی‌ای هم اجازه نمیده متاسفانه. مثلا با خود وی پی ان آرمان برید نمیاره چون روی cdn fastly میندازه امریکا رو اگر اکستنشن جوابگو نیست، باید بگردید 💻 دنیای کد، لینوکس و AI: @Matin_Work"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "بدگرام",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 1679,
-      "msg_url": "https://t.me/DigiPashm/1679",
-      "dry_run": false,
-      "preview": "ایلان ماسک: خودتون رو آماده کنین که سال 2027، خیلی عجیب خواهد بود! 🗿 دوز روزانه سم و طنز: @DigiPashm"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "پرشیا توییتر",
-      "media_type": "video",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 1960,
-      "msg_url": "https://t.me/PersiTweet/1960",
-      "dry_run": false,
-      "preview": "شوخی با ماجرای ازدواج نعیمه بس است؟ / نه من هنوز خسته نشدم! نظام‌دوست: من اصلا دنبال شوهر نیستم بعضی قضاوت‌ها دردناک است بعد از این همه سال بازیگری اتفاقی که دلم می‌خواهد برایم نیفتاده تازه در ۵۰ سالگی در چند رئالیتی‌شو…"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
-      "dest": "@GameGlitchIR",
-      "source_label": "گیم بد نیوز",
-      "media_type": "album",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 368,
-      "msg_url": "https://t.me/GameGlitchIR/368",
-      "dry_run": false,
-      "preview": "روز پدر رو اول به اون پدرایی که جانانه برای خونوادشون تلاش کردن و تو این راه خم به ابرو نیاوردن تبریک میگیم و بعد به اون پدرهایی که دیگه بینمون نیستن و جای خالیشون هنوز هم سنگینی میکنه. روزتون مبارک مردهایی که خسته اید …"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
-      "dest": "@CryptoNabze",
-      "source_label": "ارزجو",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 14524,
-      "msg_url": "https://t.me/CryptoNabze/14524",
-      "dry_run": false,
-      "preview": "💰 بایننس و BNB Chain با شرکت مالی تایوانی KGI تفاهم‌نامه همکاری امضا کردند. هدف این همکاری بررسی توکنیزه‌سازی دارایی‌های دنیای واقعی (RWA) و توسعه زیرساخت استیبل‌کوین‌هاست. #BNB #Binance #RWA ⚡ رصد فوری بازار ارزهای دیج…"
-    },
-    {
-      "timestamp_tehran": "2026-12-23T22:42:26+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "آینده هوش مصنوعی",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 0,
-      "msg_id": 1208,
-      "msg_url": "https://t.me/Matin_Work/1208",
-      "dry_run": false,
-      "preview": "🟢 تازه‌ترین خبرهای امشب در دنیای فناوری و هوش مصنوعی. 🟡 تحلیل و پرسش‌وپاسخ هم‌زمان روی هزاران صفحه سند و تصویر با مدل‌های چندوجهی: نسل جدید سیستم‌های پردازش اسناد اکنون می‌توانند علاوه بر متن، نمودارها، دست‌خط‌ها و جداو…"
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2026-12-30T15:35:05+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "آموزش پوزیشن 69: 🤤💦"
+    },
+    {
+      "timestamp_tehran": "2026-12-30T15:35:05+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "رمزارز نیوز",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 90,
+      "reasons": [
+        "لینک کوتاه‌کننده/شبکه تبلیغاتی instagram.com (+45)",
+        "لینک خارجی raamzarz.com (+10)",
+        "لینک خارجی raamzarz.com (+10)",
+        "عبارات دعوت/فروش (کلیک کنید) (+25)"
+      ],
+      "snippet": "🟧 خروج ۷ میلیارد دلاری از ETFهای بیت کوین در ۲۰۲۶ صندوق‌های قابل معامله در بورس (ETF) بیت کوین در بازار اسپات ایالات متحده، سال ۲۰۲۶ را برای نخستین بار با تراز…"
+    },
     {
       "timestamp_tehran": "2026-12-30T00:55:18+03:30",
       "dest": "@DigiPashm",
@@ -2354,33 +2381,23 @@
         "پست فورواردی (احتمال تبادل/تبلیغ)"
       ],
       "snippet": "گیف مالیدن آلت❤️‍🔥"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "text",
-      "stage": "structural",
-      "ad_score": 0,
-      "reasons": [
-        "پست فورواردی (احتمال تبادل/تبلیغ)"
-      ],
-      "snippet": "گیف لاپایی 📦"
-    },
-    {
-      "timestamp_tehran": "2026-12-17T14:38:00+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "gif",
-      "stage": "structural",
-      "ad_score": 0,
-      "reasons": [
-        "پست فورواردی (احتمال تبادل/تبلیغ)"
-      ],
-      "snippet": "شرمنده گیفاش یکم زیادی سکسیه و ارضات میکنه😋🙈💜 @GIF-HOT"
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2026-12-30T15:35:05+03:30",
+      "timestamp_utc": "2026-12-30T12:05:05+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2026-12-30T16:00:00+03:30",
+      "duration_sec": 17.54,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 2,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-30T00:55:18+03:30",
       "timestamp_utc": "2026-12-29T21:25:18+00:00",
