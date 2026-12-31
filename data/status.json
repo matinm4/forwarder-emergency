@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2026-12-31T16:04:50+03:30",
-    "timestamp_utc": "2026-12-31T12:34:50+00:00",
+    "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+    "timestamp_utc": "2026-12-31T20:58:31+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2026-12-31T18:00:00+03:30",
-    "duration_sec": 38.68,
+    "next_scheduled_tehran": "2027-01-01T08:00:00+03:30",
+    "duration_sec": 8.75,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 4,
+    "rejected_candidates": 6,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-31T16:04:50+03:30",
+      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 26,
+      "total_bot_posts": 27,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-31T16:04:50+03:30",
+      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-31T16:04:50+03:30",
+        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
         "dest": "@DigiPashm",
-        "source_label": "چیزبرگرز",
-        "media_type": "video",
+        "source_label": "بدگرام",
+        "media_type": "text",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1696,
-        "msg_url": "https://t.me/DigiPashm/1696",
+        "footer_index": 2,
+        "msg_id": 1697,
+        "msg_url": "https://t.me/DigiPashm/1697",
         "dry_run": false,
-        "preview": "نامردا این چیه ساختین😂😂 💀 تا پشمات نریخته عضو شو: @DigiPashm"
+        "preview": "ترامپ سال ۲۰۲۷ رو \"اقتصاد مقاومتی در سایه‌ی محاصره‌ی دریایی\" نامگذاری کرد. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-31T16:04:50+03:30",
+      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 25,
+      "total_bot_posts": 26,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-31T16:04:50+03:30",
+      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-31T16:04:50+03:30",
+        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
         "media_type": "text",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 1976,
-        "msg_url": "https://t.me/PersiTweet/1976",
+        "footer_index": 1,
+        "msg_id": 1977,
+        "msg_url": "https://t.me/PersiTweet/1977",
         "dry_run": false,
-        "preview": "واقعا چرا ونک مترو نداره؟ با این همه تردد. و چرا پارک‌وی مترو نداره؟ چرا از مترو فاطمی تا ایستگاه تجریش، هیچ ایستگاه دیگه‌ای نساختن؟! واقعا عجیبه ونک، آرژانتین و جردن مترو نداره ولی مثلا نظام آباد ۵ تا ایستگاه مترو داره…"
+        "preview": "سال نوت مبارک عزیزم آرزو میکنم سال بعد خودم برات شورت قرمز بخرم و زیر میز انگور بذارم دهنت...😂 | Lidia ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-31T16:04:50+03:30",
+      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 26,
+      "total_bot_posts": 27,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-31T16:04:50+03:30",
+      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-31T16:04:50+03:30",
+        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
         "dest": "@GameGlitchIR",
-        "source_label": "گیم بد نیوز",
-        "media_type": "photo",
-        "ad_score": 30,
-        "footer_index": 1,
-        "msg_id": 384,
-        "msg_url": "https://t.me/GameGlitchIR/384",
+        "source_label": "گیمز دی‌ال",
+        "media_type": "text",
+        "ad_score": 0,
+        "footer_index": 2,
+        "msg_id": 385,
+        "msg_url": "https://t.me/GameGlitchIR/385",
         "dry_run": false,
-        "preview": "🧩 محبوب‌ترین بازی‌های جدید Steam تو 2026 مشخص شدن! طبق آمار Game Discovery Co.، فهرست 20 بازی جدید محبوب Steam تو 2026 بر اساس درآمد حاصل از فروش خود بازی‌ها منتشر شده، نکته مهم اینکه این رتبه‌بندی فقط قیمت نسخه اصلی با…"
+        "preview": "دول گیمز عالیه طرف نوشته \"آرزوم تو سال 2027 خرید یک کیلو گوجه\"🌟 ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-31T16:04:50+03:30",
+      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 25,
+      "total_bot_posts": 26,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2026-12-31T16:04:50+03:30",
+      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-31T16:04:50+03:30",
+        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
         "dest": "@CryptoNabze",
         "source_label": "ارزجو",
         "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 0,
-        "msg_id": 14538,
-        "msg_url": "https://t.me/CryptoNabze/14538",
+        "footer_index": 1,
+        "msg_id": 14539,
+        "msg_url": "https://t.me/CryptoNabze/14539",
         "dry_run": false,
-        "preview": "🔴ارزش بازار استیبل‌کوین USD1 متعلق به پروژه ورلد لیبرتی فایننشال، نسبت به اوج تاریخی خود در فوریه 2026، حدود 3.4 میلیارد دلار کاهش یافته است. #USD1 #WLFI #Stablecoin 📈 نبض لحظه‌ای بازار رمزارز: @CryptoNabze"
+        "preview": "💸بیت‌کوین در مسیر ثبت بدترین عملکرد سالانه خود از زمان سقوط صرافی FTX قرار گرفته است! ‼️سیاست‌های انقباضی فدرال رزرو، خروج بی‌سابقه سرمایه از صندوق‌های ETF و نگرانی‌ها درباره تهدید رایانه‌های کوانتومی، فشار بر بازار بیت…"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2026-12-31T16:04:50+03:30",
+      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 27,
+      "total_bot_posts": 28,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2026-12-31T16:04:50+03:30",
+      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2026-12-31T16:04:50+03:30",
+        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
         "dest": "@Matin_Work",
-        "source_label": "دِو توییتر",
-        "media_type": "photo",
-        "ad_score": 10,
-        "footer_index": 2,
-        "msg_id": 1223,
-        "msg_url": "https://t.me/Matin_Work/1223",
+        "source_label": "امنیت و کامپیوتر",
+        "media_type": "text",
+        "ad_score": 0,
+        "footer_index": 3,
+        "msg_id": 1224,
+        "msg_url": "https://t.me/Matin_Work/1224",
         "dry_run": false,
-        "preview": "با این نت تخمی اگه از این مودم های x28 دارین اینو اجرا کنید، کل دکل‌ها و سیگنال اطرافتونو تست می‌کنه تو چند ثانیه مودم رو توی تنظیمات بهتر لاک می‌کنه. https://github.com/alinajafi-source/zlt-modem-optimizer | <آقای تناق…"
+        "preview": "با این که نت رو ساییدن اکثر وی پی ان ها رو هواست نمیدونم این پیور به کجا وصله من دارم‌گیم میزنم باهاش 😂😐 شاتش رو داخل کامنتا میزارم 😁 🧠 هر روز یک قدم جلوتر در دنیای فناوری: @Matin_Work"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "بدگرام",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1697,
+      "msg_url": "https://t.me/DigiPashm/1697",
+      "dry_run": false,
+      "preview": "ترامپ سال ۲۰۲۷ رو \"اقتصاد مقاومتی در سایه‌ی محاصره‌ی دریایی\" نامگذاری کرد. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 1977,
+      "msg_url": "https://t.me/PersiTweet/1977",
+      "dry_run": false,
+      "preview": "سال نوت مبارک عزیزم آرزو میکنم سال بعد خودم برات شورت قرمز بخرم و زیر میز انگور بذارم دهنت...😂 | Lidia ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیمز دی‌ال",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 385,
+      "msg_url": "https://t.me/GameGlitchIR/385",
+      "dry_run": false,
+      "preview": "دول گیمز عالیه طرف نوشته \"آرزوم تو سال 2027 خرید یک کیلو گوجه\"🌟 ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 1,
+      "msg_id": 14539,
+      "msg_url": "https://t.me/CryptoNabze/14539",
+      "dry_run": false,
+      "preview": "💸بیت‌کوین در مسیر ثبت بدترین عملکرد سالانه خود از زمان سقوط صرافی FTX قرار گرفته است! ‼️سیاست‌های انقباضی فدرال رزرو، خروج بی‌سابقه سرمایه از صندوق‌های ETF و نگرانی‌ها درباره تهدید رایانه‌های کوانتومی، فشار بر بازار بیت…"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "امنیت و کامپیوتر",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1224,
+      "msg_url": "https://t.me/Matin_Work/1224",
+      "dry_run": false,
+      "preview": "با این که نت رو ساییدن اکثر وی پی ان ها رو هواست نمیدونم این پیور به کجا وصله من دارم‌گیم میزنم باهاش 😂😐 شاتش رو داخل کامنتا میزارم 😁 🧠 هر روز یک قدم جلوتر در دنیای فناوری: @Matin_Work"
+    },
     {
       "timestamp_tehran": "2026-12-31T16:04:50+03:30",
       "dest": "@DigiPashm",
@@ -822,69 +882,82 @@
       "msg_url": "https://t.me/Matin_Work/1212",
       "dry_run": false,
       "preview": "‌ 🔶هر بار که فایلی را روی فلش مموری یا SSD ذخیره می‌کنید، یکی از شگفت‌انگیزترین پدیده‌های فیزیک کوانتومی در ابعاد نانومتری رخ می‌دهد. در حافظه‌های فلش، میدان الکتریکی به الکترون‌ها امکان می‌دهد با استفاده از پدیده‌ای به…"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "بدگرام",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 1682,
-      "msg_url": "https://t.me/DigiPashm/1682",
-      "dry_run": false,
-      "preview": "🔴 فوری، علی الزیدی نخست وزیر جدید عراق: تا ۶ ماه آینده، حشدالشعبی و تمام گروه‌های وابسته به جمهوری اسلامی در عراق، به طور کامل خلع سلاح و جمع آوری میشن. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "پرشیا توییتر",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 1,
-      "msg_id": 1963,
-      "msg_url": "https://t.me/PersiTweet/1963",
-      "dry_run": false,
-      "preview": "گاهی اوقات چهره ی شخص هیچ یک از معیارهای شیک بودن رو نداره امااااااا رفتارش خداست رفتار و گفتارش اونقدر شیکه که میتونه مدتها میخکوبت کنه *zari☘️* ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
-      "dest": "@GameGlitchIR",
-      "source_label": "گیمز دی‌ال",
-      "media_type": "video",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 372,
-      "msg_url": "https://t.me/GameGlitchIR/372",
-      "dry_run": false,
-      "preview": "آغا یکی جلوی مادای 6️⃣ GTA رو بگیره.🤩 🏆 اینا دیگه رسما از کنترل خارج شدن.🌟 هر ماد از کرکتر های انیمه‌ای 🤩 رو آوردن حراج کردن.🤣 🟣#GTA #Meme 🤑 | دی ال گیمز✅ ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
-      "dest": "@CryptoNabze",
-      "source_label": "ارزجو",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 1,
-      "msg_id": 14527,
-      "msg_url": "https://t.me/CryptoNabze/14527",
-      "dry_run": false,
-      "preview": "💥 15 بلاکچین برتر از نظر درآمد در سال 2026 Canton، ترون، اتریوم، رابین‌هود، بیس، سولانا، پالیگان، BNB Chain، هایپرلیکویید، آربیتروم، اینجکتیو، آوالانچ، موناد، ICP و استارک‌نت. #Blockchain #Crypto #Revenue 🪙 تازه‌ترین خب…"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T15:11:40+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "آینده هوش مصنوعی",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 1211,
-      "msg_url": "https://t.me/Matin_Work/1211",
-      "dry_run": false,
-      "preview": "🔺 مجبور کردن هوش مصنوعی به شبیه‌سازی مکالمه واقعی قبل از جلسات مهم یا مصاحبه‌ها. 🔻 کلید طلایی امروز: هر وقت می‌خواهید برای یک جلسه مهم، مذاکره یا ارائه آماده شوید، این جمله را بنویسید: «نقش یک طرف مذاکره سخت‌گیر را بازی…"
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "سکس گروهی❤😍"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "فیلم چوچول خوری 😋"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "text",
+      "stage": "ad",
+      "ad_score": 100,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)"
+      ],
+      "snippet": "یه فیلم سوپر قبل انقلابی ببینیم🚶‍♀️🍑 مشاهده فیلم 🔞💦"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "photo",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "پست فورواردی (احتمال تبادل/تبلیغ)"
+      ],
+      "snippet": "🎮 گیم‌هایی که در سال 2027 منتشر خواهند شد 🔴The Witcher 3: Wild Hunt - Songs of the Past 🔴Intergalactic: The Heretic Prophet 🔴Tomb Raider: Legacy Of Atlantis 🔴A…"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 155,
+      "reasons": [
+        "کلیدواژه تبلیغاتی قطعی «برای خرید» (+100)",
+        "منشن آیدی ربات/فروش/ادمین @SWRVPN (+55)"
+      ],
+      "snippet": "🇩🇪 وایرگارد آلمان | SWRVPN 🇩🇪 دنبال یک اتصال سریع، پایدار و امن هستی؟ 🚀 با سرویس WireGuard آلمان از SWRVPN، بدون نگرانی از تمام شدن حجم اینترنت متصل باش! ✅ حجم…"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "sticker",
+      "stage": "structural",
+      "ad_score": 0,
+      "reasons": [
+        "نوع مدیای غیرمجاز: sticker"
+      ],
+      "snippet": ""
+    },
     {
       "timestamp_tehran": "2026-12-31T16:04:50+03:30",
       "dest": "@DigiPashm",
@@ -2325,83 +2398,23 @@
         "پست فورواردی (احتمال تبادل/تبلیغ)"
       ],
       "snippet": "فیلم خوردن باسن اوف: 🙃🔞"
-    },
-    {
-      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "text",
-      "stage": "structural",
-      "ad_score": 0,
-      "reasons": [
-        "پست فورواردی (احتمال تبادل/تبلیغ)"
-      ],
-      "snippet": "فیلم چوچول خوری 😋"
-    },
-    {
-      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "poll",
-      "stage": "structural",
-      "ad_score": 0,
-      "reasons": [
-        "نوع مدیای غیرمجاز: poll"
-      ],
-      "snippet": ""
-    },
-    {
-      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "text",
-      "stage": "ad",
-      "ad_score": 100,
-      "reasons": [
-        "لینک دعوت کانال/گروه دیگر (+100)"
-      ],
-      "snippet": "سکس تو مدرسه😐😂"
-    },
-    {
-      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "text",
-      "stage": "ad",
-      "ad_score": 100,
-      "reasons": [
-        "لینک دعوت کانال/گروه دیگر (+100)"
-      ],
-      "snippet": "انواع ساک😂"
-    },
-    {
-      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "photo",
-      "stage": "ad",
-      "ad_score": 170,
-      "reasons": [
-        "لینک دعوت کانال/گروه دیگر (+100)",
-        "منشن کانال/آیدی دیگر @jok_vahshi (+35)",
-        "منشن کانال/آیدی دیگر @jok_vahshi (+35)"
-      ],
-      "snippet": "جوک سکسی بخون ارضا شی🤤 @jok_vahshi @jok_vahshi"
-    },
-    {
-      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "توییتی چنل",
-      "media_type": "text",
-      "stage": "dedup",
-      "ad_score": 0,
-      "reasons": [
-        "محتوای تکراری بین کانال‌ها"
-      ],
-      "snippet": "دمتون گرم که شرکت کردید 🔥"
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+      "timestamp_utc": "2026-12-31T20:58:31+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2027-01-01T08:00:00+03:30",
+      "duration_sec": 8.75,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 6,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2026-12-31T16:04:50+03:30",
       "timestamp_utc": "2026-12-31T12:34:50+00:00",
