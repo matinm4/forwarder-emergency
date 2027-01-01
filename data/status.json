@@ -1,16 +1,16 @@
 {
   "last_run": {
-    "timestamp_tehran": "2027-01-01T00:28:31+03:30",
-    "timestamp_utc": "2026-12-31T20:58:31+00:00",
+    "timestamp_tehran": "2027-01-01T16:31:40+03:30",
+    "timestamp_utc": "2027-01-01T13:01:40+00:00",
     "trigger": "schedule",
     "dry_run": false,
     "quiet_hours_skipped": false,
-    "next_scheduled_tehran": "2027-01-01T08:00:00+03:30",
-    "duration_sec": 8.75,
+    "next_scheduled_tehran": "2027-01-01T18:00:00+03:30",
+    "duration_sec": 103.05,
     "checked": 5,
     "posted": 5,
     "healthy": 0,
-    "rejected_candidates": 6,
+    "rejected_candidates": 1,
     "errors": 0
   },
   "channels": {
@@ -21,26 +21,26 @@
       "category": "humor_18",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
+      "last_post_at_tehran": "2027-01-01T16:31:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 27,
+      "total_bot_posts": 28,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
+      "checked_at_tehran": "2027-01-01T16:31:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+        "timestamp_tehran": "2027-01-01T16:31:40+03:30",
         "dest": "@DigiPashm",
-        "source_label": "بدگرام",
-        "media_type": "text",
+        "source_label": "چیزبرگرز",
+        "media_type": "video",
         "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 1697,
-        "msg_url": "https://t.me/DigiPashm/1697",
+        "footer_index": 3,
+        "msg_id": 1698,
+        "msg_url": "https://t.me/DigiPashm/1698",
         "dry_run": false,
-        "preview": "ترامپ سال ۲۰۲۷ رو \"اقتصاد مقاومتی در سایه‌ی محاصره‌ی دریایی\" نامگذاری کرد. 🔥 خنده‌های بی‌پرده فقط اینجا: @DigiPashm"
+        "preview": "🔴تسلا ویدیوی تازه‌ای از ربات انسان‌نمای Optimus Gen 3 منتشر کرد: میتونن فوتبال بازی کنن، روی سطوح ناهموار راه می‌رن، مبل جابه‌جا می‌کنن و حتی وسایل خونه رو مرتب می‌کنن! نکته جالب‌تر اینکه تمام این کارها رو به‌صورت مستقل…"
       }
     },
     "@PersiTweet": {
@@ -50,26 +50,26 @@
       "category": "humor_tweet",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
+      "last_post_at_tehran": "2027-01-01T16:31:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 5,
-      "total_bot_posts": 26,
+      "total_bot_posts": 27,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
+      "checked_at_tehran": "2027-01-01T16:31:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+        "timestamp_tehran": "2027-01-01T16:31:40+03:30",
         "dest": "@PersiTweet",
         "source_label": "توییتی چنل",
-        "media_type": "text",
+        "media_type": "photo",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 1977,
-        "msg_url": "https://t.me/PersiTweet/1977",
+        "footer_index": 2,
+        "msg_id": 1978,
+        "msg_url": "https://t.me/PersiTweet/1978",
         "dry_run": false,
-        "preview": "سال نوت مبارک عزیزم آرزو میکنم سال بعد خودم برات شورت قرمز بخرم و زیر میز انگور بذارم دهنت...😂 | Lidia ✍️ بهترین توییت‌های روز رو اینجا بخون: @PersiTweet"
+        "preview": "🔴 بریم برا طهلیل : چرا جنگ نخواهد شد؟ آقا به پیر به پیغمبر تا مریخ تو دلو هستش جنگ نمیشه ساین جنگ تو نشان هواست… مریخ باید در ساین آتش باشه برای جنگ اون ترامپ یا هر احمق دیگه ای انرژی جهان رو بهتر از من و شما میشناسه زم…"
       }
     },
     "@GameGlitchIR": {
@@ -79,26 +79,26 @@
       "category": "gaming",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
+      "last_post_at_tehran": "2027-01-01T16:31:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 2,
-      "total_bot_posts": 27,
+      "total_bot_posts": 28,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
+      "checked_at_tehran": "2027-01-01T16:31:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+        "timestamp_tehran": "2027-01-01T16:31:40+03:30",
         "dest": "@GameGlitchIR",
-        "source_label": "گیمز دی‌ال",
-        "media_type": "text",
-        "ad_score": 0,
-        "footer_index": 2,
-        "msg_id": 385,
-        "msg_url": "https://t.me/GameGlitchIR/385",
+        "source_label": "گیم بد نیوز",
+        "media_type": "photo",
+        "ad_score": 10,
+        "footer_index": 3,
+        "msg_id": 386,
+        "msg_url": "https://t.me/GameGlitchIR/386",
         "dry_run": false,
-        "preview": "دول گیمز عالیه طرف نوشته \"آرزوم تو سال 2027 خرید یک کیلو گوجه\"🌟 ⚡ آپدیت لحظه‌ای دنیای بازی‌ها: @GameGlitchIR"
+        "preview": "New Year,New Me ✈️خرید اقساطی | نوبیکس شاپ 🎈 #Pennywise 💀 🔥 همه چیز از دنیای گیم: @GameGlitchIR"
       }
     },
     "@CryptoNabze": {
@@ -108,26 +108,26 @@
       "category": "crypto",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
+      "last_post_at_tehran": "2027-01-01T16:31:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 3,
-      "total_bot_posts": 26,
+      "total_bot_posts": 27,
       "signatures_enabled": false,
       "warnings": [],
       "last_error": null,
-      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
+      "checked_at_tehran": "2027-01-01T16:31:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+        "timestamp_tehran": "2027-01-01T16:31:40+03:30",
         "dest": "@CryptoNabze",
         "source_label": "ارزجو",
-        "media_type": "photo",
+        "media_type": "text",
         "ad_score": 0,
-        "footer_index": 1,
-        "msg_id": 14539,
-        "msg_url": "https://t.me/CryptoNabze/14539",
+        "footer_index": 2,
+        "msg_id": 14540,
+        "msg_url": "https://t.me/CryptoNabze/14540",
         "dry_run": false,
-        "preview": "💸بیت‌کوین در مسیر ثبت بدترین عملکرد سالانه خود از زمان سقوط صرافی FTX قرار گرفته است! ‼️سیاست‌های انقباضی فدرال رزرو، خروج بی‌سابقه سرمایه از صندوق‌های ETF و نگرانی‌ها درباره تهدید رایانه‌های کوانتومی، فشار بر بازار بیت…"
+        "preview": "⏺اینترنت همراه اول در برخی مناطق کشور دچار اختلال شدید شده! طبق گزارش ها ایرانسل هم ضعیف شده ولی نسبت به بقیه بهتره #Internet ⚡ رصد فوری بازار ارزهای دیجیتال: @CryptoNabze"
       }
     },
     "@Matin_Work": {
@@ -137,32 +137,92 @@
       "category": "tech_ai",
       "enabled": true,
       "inactivity_limit_hours": 4.0,
-      "last_post_at_tehran": "2027-01-01T00:28:31+03:30",
+      "last_post_at_tehran": "2027-01-01T16:31:40+03:30",
       "hours_since_last_post": 0.0,
       "sources_count": 6,
-      "total_bot_posts": 28,
+      "total_bot_posts": 29,
       "signatures_enabled": true,
       "warnings": [
         "گزینه «Sign messages» در تنظیمات این کانال روشن است و ممکن است نام ادمین زیر پست‌ها دیده شود."
       ],
       "last_error": null,
-      "checked_at_tehran": "2027-01-01T00:28:31+03:30",
+      "checked_at_tehran": "2027-01-01T16:31:40+03:30",
       "status": "posted",
       "last_bot_post": {
-        "timestamp_tehran": "2027-01-01T00:28:31+03:30",
+        "timestamp_tehran": "2027-01-01T16:31:40+03:30",
         "dest": "@Matin_Work",
         "source_label": "امنیت و کامپیوتر",
-        "media_type": "text",
-        "ad_score": 0,
-        "footer_index": 3,
-        "msg_id": 1224,
-        "msg_url": "https://t.me/Matin_Work/1224",
+        "media_type": "video",
+        "ad_score": 35,
+        "footer_index": 0,
+        "msg_id": 1225,
+        "msg_url": "https://t.me/Matin_Work/1225",
         "dry_run": false,
-        "preview": "با این که نت رو ساییدن اکثر وی پی ان ها رو هواست نمیدونم این پیور به کجا وصله من دارم‌گیم میزنم باهاش 😂😐 شاتش رو داخل کامنتا میزارم 😁 🧠 هر روز یک قدم جلوتر در دنیای فناوری: @Matin_Work"
+        "preview": "با این وضعیت اینترنت که اکثر vpnها از کار افتادن یا به شدت کند هستن پیور بدون کوچک ترین اختلالی وصله اینم فیلمش با نت مخابرات باهاش گیم هم میشه زد امروز تست کردم پینگ ۸۰ میده بدون پکت لاست کل لوکشن هاش وصل میشن ✅ انگار …"
       }
     }
   },
   "recent_posts": [
+    {
+      "timestamp_tehran": "2027-01-01T16:31:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "چیزبرگرز",
+      "media_type": "video",
+      "ad_score": 0,
+      "footer_index": 3,
+      "msg_id": 1698,
+      "msg_url": "https://t.me/DigiPashm/1698",
+      "dry_run": false,
+      "preview": "🔴تسلا ویدیوی تازه‌ای از ربات انسان‌نمای Optimus Gen 3 منتشر کرد: میتونن فوتبال بازی کنن، روی سطوح ناهموار راه می‌رن، مبل جابه‌جا می‌کنن و حتی وسایل خونه رو مرتب می‌کنن! نکته جالب‌تر اینکه تمام این کارها رو به‌صورت مستقل…"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T16:31:40+03:30",
+      "dest": "@PersiTweet",
+      "source_label": "توییتی چنل",
+      "media_type": "photo",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 1978,
+      "msg_url": "https://t.me/PersiTweet/1978",
+      "dry_run": false,
+      "preview": "🔴 بریم برا طهلیل : چرا جنگ نخواهد شد؟ آقا به پیر به پیغمبر تا مریخ تو دلو هستش جنگ نمیشه ساین جنگ تو نشان هواست… مریخ باید در ساین آتش باشه برای جنگ اون ترامپ یا هر احمق دیگه ای انرژی جهان رو بهتر از من و شما میشناسه زم…"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T16:31:40+03:30",
+      "dest": "@GameGlitchIR",
+      "source_label": "گیم بد نیوز",
+      "media_type": "photo",
+      "ad_score": 10,
+      "footer_index": 3,
+      "msg_id": 386,
+      "msg_url": "https://t.me/GameGlitchIR/386",
+      "dry_run": false,
+      "preview": "New Year,New Me ✈️خرید اقساطی | نوبیکس شاپ 🎈 #Pennywise 💀 🔥 همه چیز از دنیای گیم: @GameGlitchIR"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T16:31:40+03:30",
+      "dest": "@CryptoNabze",
+      "source_label": "ارزجو",
+      "media_type": "text",
+      "ad_score": 0,
+      "footer_index": 2,
+      "msg_id": 14540,
+      "msg_url": "https://t.me/CryptoNabze/14540",
+      "dry_run": false,
+      "preview": "⏺اینترنت همراه اول در برخی مناطق کشور دچار اختلال شدید شده! طبق گزارش ها ایرانسل هم ضعیف شده ولی نسبت به بقیه بهتره #Internet ⚡ رصد فوری بازار ارزهای دیجیتال: @CryptoNabze"
+    },
+    {
+      "timestamp_tehran": "2027-01-01T16:31:40+03:30",
+      "dest": "@Matin_Work",
+      "source_label": "امنیت و کامپیوتر",
+      "media_type": "video",
+      "ad_score": 35,
+      "footer_index": 0,
+      "msg_id": 1225,
+      "msg_url": "https://t.me/Matin_Work/1225",
+      "dry_run": false,
+      "preview": "با این وضعیت اینترنت که اکثر vpnها از کار افتادن یا به شدت کند هستن پیور بدون کوچک ترین اختلالی وصله اینم فیلمش با نت مخابرات باهاش گیم هم میشه زد امروز تست کردم پینگ ۸۰ میده بدون پکت لاست کل لوکشن هاش وصل میشن ✅ انگار …"
+    },
     {
       "timestamp_tehran": "2027-01-01T00:28:31+03:30",
       "dest": "@DigiPashm",
@@ -822,69 +882,22 @@
       "msg_url": "https://t.me/Matin_Work/1213",
       "dry_run": false,
       "preview": "🔥 پروژه WinRust ویندوز را متحول می‌کند؛ کاهش 87 درصدی مصرف رم و جستجوی 185 برابر سریع‌تر 🖥 پروژه متن‌باز WinRust با بازنویسی بخش‌هایی از رابط کاربری ویندوز به زبان Rust، قصد دارد مصرف منابع سیستم‌عامل مایکروسافت را کاهش…"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "بدگرام",
-      "media_type": "video",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 1683,
-      "msg_url": "https://t.me/DigiPashm/1683",
-      "dry_run": false,
-      "preview": "دغدغه مردم در زمان شاه؛ دارن اعتراض میکنن که روزی یه کیلو گوشت بیشتر نمیتونن بخرن! 🗿 دوز روزانه سم و طنز: @DigiPashm"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
-      "dest": "@PersiTweet",
-      "source_label": "توییتی چنل",
-      "media_type": "text",
-      "ad_score": 0,
-      "footer_index": 2,
-      "msg_id": 1964,
-      "msg_url": "https://t.me/PersiTweet/1964",
-      "dry_run": false,
-      "preview": "🔴 نفر اول کوییز جایزه داره 😄 حال خوب با توییت‌های فارسی: @PersiTweet"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
-      "dest": "@GameGlitchIR",
-      "source_label": "گیمز دی‌ال",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 3,
-      "msg_id": 373,
-      "msg_url": "https://t.me/GameGlitchIR/373",
-      "dry_run": false,
-      "preview": "🦹🦹 همیشه برای خلق یک شاشکار باید از یک شاهکار واقعی الهام گرفت: 🟣#Marvel #Shrek 🤑 | دی ال گیمز ✅ 🔥 همه چیز از دنیای گیم: @GameGlitchIR"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
-      "dest": "@CryptoNabze",
-      "source_label": "رمزارز نیوز",
-      "media_type": "photo",
-      "ad_score": 10,
-      "footer_index": 2,
-      "msg_id": 14528,
-      "msg_url": "https://t.me/CryptoNabze/14528",
-      "dry_run": false,
-      "preview": "📉 21Shares شش ETF کریپتویی آمریکا را جمع می‌کند شرکت 21Shares انحلال شش ETF فهرست‌شده در آمریکا را آغاز کرده است؛ از جمله سه صندوق اهرمی مرتبط با HYPE، سویی و دوج‌کوین، دو صندوق شاخص کریپتو و صندوق Canton Network. معامل…"
-    },
-    {
-      "timestamp_tehran": "2026-12-25T22:23:38+03:30",
-      "dest": "@Matin_Work",
-      "source_label": "امنیت و کامپیوتر",
-      "media_type": "photo",
-      "ad_score": 0,
-      "footer_index": 0,
-      "msg_id": 1212,
-      "msg_url": "https://t.me/Matin_Work/1212",
-      "dry_run": false,
-      "preview": "‌ 🔶هر بار که فایلی را روی فلش مموری یا SSD ذخیره می‌کنید، یکی از شگفت‌انگیزترین پدیده‌های فیزیک کوانتومی در ابعاد نانومتری رخ می‌دهد. در حافظه‌های فلش، میدان الکتریکی به الکترون‌ها امکان می‌دهد با استفاده از پدیده‌ای به…"
     }
   ],
   "recent_rejections": [
+    {
+      "timestamp_tehran": "2027-01-01T16:31:40+03:30",
+      "dest": "@DigiPashm",
+      "source_label": "دارکوب",
+      "media_type": "photo",
+      "stage": "ad",
+      "ad_score": 135,
+      "reasons": [
+        "لینک دعوت کانال/گروه دیگر (+100)",
+        "منشن کانال/آیدی دیگر @FuckClass (+35)"
+      ],
+      "snippet": "دخترای دهه نودی رفتن مدرسه از هم لب میگیرن قلیون بردن سر کلاس نمیدونم یکی سیگار میکشه یکی بچشو ب دنیا میاره یکی شیک میزنه یکی لخت میشه فیلم گرفتن از فضای کلاس …"
+    },
     {
       "timestamp_tehran": "2027-01-01T00:28:31+03:30",
       "dest": "@DigiPashm",
@@ -2386,21 +2399,23 @@
         "پست فورواردی (احتمال تبادل/تبلیغ)"
       ],
       "snippet": "ده پوزیشن خطرناک سکسی: 🔞"
-    },
-    {
-      "timestamp_tehran": "2026-12-18T14:11:59+03:30",
-      "dest": "@DigiPashm",
-      "source_label": "دارکوب",
-      "media_type": "text",
-      "stage": "structural",
-      "ad_score": 0,
-      "reasons": [
-        "پست فورواردی (احتمال تبادل/تبلیغ)"
-      ],
-      "snippet": "فیلم خوردن باسن اوف: 🙃🔞"
     }
   ],
   "run_history": [
+    {
+      "timestamp_tehran": "2027-01-01T16:31:40+03:30",
+      "timestamp_utc": "2027-01-01T13:01:40+00:00",
+      "trigger": "schedule",
+      "dry_run": false,
+      "quiet_hours_skipped": false,
+      "next_scheduled_tehran": "2027-01-01T18:00:00+03:30",
+      "duration_sec": 103.05,
+      "checked": 5,
+      "posted": 5,
+      "healthy": 0,
+      "rejected_candidates": 1,
+      "errors": 0
+    },
     {
       "timestamp_tehran": "2027-01-01T00:28:31+03:30",
       "timestamp_utc": "2026-12-31T20:58:31+00:00",
